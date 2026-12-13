@@ -1,0 +1,5 @@
+2026-12-13 22:34:11,764 [INFO] Validation passed=False | total=382 | ready=267 | pending_review=115 | already_uploaded=0 | invalid=0 | intra_dups=3 | cross_op_dups=0
+2026-12-14 00:06:08,363 [INFO] Validation passed=True | total=482 | ready=426 | pending_review=55 | already_uploaded=0 | invalid=0 | intra_dups=0 | cross_op_dups=0
+2026-12-14 00:19:12,754 [INFO] Validation passed=True | total=482 | ready=439 | pending_review=42 | already_uploaded=0 | invalid=0 | intra_dups=0 | cross_op_dups=0
+2026-12-14 00:20:44,826 [INFO] Validation passed=True | total=482 | ready=439 | pending_review=42 | already_uploaded=0 | invalid=0 | intra_dups=0 | cross_op_dups=0
+2026-12-14 00:22:22,748 [INFO] Validation passed=True | total=482 | ready=439 | pending_review=42 | already_uploaded=0 | invalid=0 | intra_dups=0 | cross_op_dups=0

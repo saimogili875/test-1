@@ -1,0 +1,90 @@
+[
+  {
+    "expression_id": "DE-PROTO-01-M1",
+    "differential_equation": {
+      "independent_variable": "x",
+      "dependent_variable": "y",
+      "order": 1,
+      "degree": 1,
+      "rhs_expression": "2*x",
+      "equation_latex": "\\frac{dy}{dx} = 2x"
+    },
+    "initial_conditions": { "x0": 0, "y0": 1 },
+    "solution": {
+      "general_solution": "x^2 + C",
+      "particular_solution": "x^2 + 1",
+      "integration_constants": ["C = 1"]
+    },
+    "method": "separation_of_variables"
+  },
+  {
+    "expression_id": "DE-PROTO-02-M1",
+    "differential_equation": {
+      "independent_variable": "x",
+      "dependent_variable": "y",
+      "order": 1,
+      "degree": 1,
+      "rhs_expression": "x + y",
+      "equation_latex": "\\frac{dy}{dx} = x + y"
+    },
+    "solution": {
+      "general_solution": "C*exp(x) - x - 1",
+      "integration_constants": ["C"]
+    },
+    "method": "integrating_factor"
+  },
+  {
+    "expression_id": "DE-PROTO-03-M1",
+    "differential_equation": {
+      "independent_variable": "x",
+      "dependent_variable": "y",
+      "order": 1,
+      "degree": 1,
+      "rhs_expression": "y",
+      "equation_latex": "\\frac{dy}{dx} = y"
+    },
+    "initial_conditions": { "x0": 0, "y0": 1 },
+    "solution": {
+      "general_solution": "C*exp(x)",
+      "particular_solution": "exp(x)",
+      "integration_constants": ["C = 1"]
+    },
+    "method": "separation_of_variables"
+  },
+  {
+    "expression_id": "DE-PROTO-04-M1",
+    "differential_equation": {
+      "independent_variable": "x",
+      "dependent_variable": "y",
+      "order": 1,
+      "degree": 1,
+      "rhs_expression": "-2*x*y",
+      "equation_latex": "\\frac{dy}{dx} = -2xy"
+    },
+    "initial_conditions": { "x0": 0, "y0": 2 },
+    "solution": {
+      "general_solution": "C*exp(-x^2)",
+      "particular_solution": "2*exp(-x^2)",
+      "integration_constants": ["C = 2"]
+    },
+    "method": "separation_of_variables"
+  },
+  {
+    "expression_id": "DE-PROTO-05-M1",
+    "differential_equation": {
+      "independent_variable": "x",
+      "dependent_variable": "y",
+      "order": 1,
+      "degree": 1,
+      "rhs_expression": "-0.5*y",
+      "equation_latex": "\\frac{dN}{dt} = -0.5N"
+    },
+    "initial_conditions": { "x0": 0, "y0": 100 },
+    "solution": {
+      "general_solution": "N_0*exp(-0.5*x)",
+      "particular_solution": "100*exp(-0.5*x)",
+      "integration_constants": ["N_0 = 100"]
+    },
+    "method": "separation_of_variables"
+  }
+]

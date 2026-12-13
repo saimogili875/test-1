@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CIRCLE-02",
+  "diagram_metadata": {
+    "chapter": "Circle",
+    "topic": "Tangent to a Circle",
+    "description": "Circle with a tangent at P and radius OP perpendicular to the tangent"
+  },
+  "canvas": {
+    "width": 520,
+    "height": 520,
+    "aspect_ratio": "1:1",
+    "padding": 48
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -5,
+    "x_max": 5,
+    "y_min": -5,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "circle_1",
+      "type": "circle",
+      "geometry": {
+        "center": [0, 0],
+        "radius": 3
+      },
+      "style": {
+        "stroke": "#38bdf8",
+        "stroke_width": 2.4,
+        "fill": "none"
+      },
+      "label": "x² + y² = 9"
+    },
+    {
+      "id": "center_o",
+      "type": "point",
+      "geometry": {
+        "coordinates": [0, 0]
+      },
+      "style": {
+        "fill": "#f8fafc",
+        "marker_radius": 4.5
+      },
+      "label": "O",
+      "label_position": "bottom-left"
+    },
+    {
+      "id": "point_p",
+      "type": "point",
+      "geometry": {
+        "coordinates": [1.8, 2.4]
+      },
+      "style": {
+        "fill": "#fbbf24",
+        "marker_radius": 5
+      },
+      "label": "P",
+      "label_position": "top-right"
+    },
+    {
+      "id": "radius_op",
+      "type": "segment",
+      "geometry": {
+        "from": "center_o",
+        "to": "point_p"
+      },
+      "style": {
+        "stroke": "#fbbf24",
+        "stroke_width": 2.2
+      },
+      "label": "OP"
+    },
+    {
+      "id": "tangent_at_p",
+      "type": "tangent",
+      "geometry": {
+        "circle_id": "circle_1",
+        "at_point": "point_p"
+      },
+      "style": {
+        "stroke": "#34d399",
+        "stroke_width": 2.2
+      },
+      "label": "Tangent",
+      "show_right_angle": true
+    }
+  ],
+  "constraints": [
+    {
+      "type": "point_on_circle",
+      "object_1": "point_p",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "tangent_to_circle",
+      "object_1": "tangent_at_p",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "perpendicular",
+      "object_1": "radius_op",
+      "object_2": "tangent_at_p",
+      "at": "point_p"
+    }
+  ],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

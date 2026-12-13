@@ -1,0 +1,73 @@
+{
+  "allPassed": true,
+  "generatedAt": "2026-12-12T18:40:57.879Z",
+  "expressions": [
+    {
+      "expression_id": "DE-PROTO-01-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "DE-PROTO-02-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "DE-PROTO-03-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "DE-PROTO-04-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "DE-PROTO-05-M1",
+      "valid": true,
+      "errors": []
+    }
+  ],
+  "graphs": [
+    {
+      "diagram_id": "PROTO-DE-01",
+      "valid": true,
+      "curves": 1,
+      "segments": 0,
+      "points": 1,
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-DE-01.svg"
+    },
+    {
+      "diagram_id": "PROTO-DE-02",
+      "valid": true,
+      "curves": 0,
+      "segments": 225,
+      "points": 0,
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-DE-02.svg"
+    },
+    {
+      "diagram_id": "PROTO-DE-03",
+      "valid": true,
+      "curves": 5,
+      "segments": 0,
+      "points": 1,
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-DE-03.svg"
+    },
+    {
+      "diagram_id": "PROTO-DE-04",
+      "valid": true,
+      "curves": 1,
+      "segments": 0,
+      "points": 1,
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-DE-04.svg"
+    },
+    {
+      "diagram_id": "PROTO-DE-05",
+      "valid": true,
+      "curves": 1,
+      "segments": 0,
+      "points": 2,
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-DE-05.svg"
+    }
+  ]
+}

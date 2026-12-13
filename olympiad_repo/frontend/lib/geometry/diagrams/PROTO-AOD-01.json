@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-AOD-01",
+  "diagram_metadata": {
+    "chapter": "Application of Derivative",
+    "topic": "Tangent to a Parabola",
+    "description": "Parabola y = x^2 with its tangent y = 4x - 4 at P(2, 4)"
+  },
+  "canvas": {
+    "width": 640,
+    "height": 460,
+    "aspect_ratio": "32:23",
+    "padding": 44
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -2,
+    "x_max": 4.5,
+    "y_min": -2,
+    "y_max": 12,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "parabola",
+      "type": "function_graph",
+      "function": "x^2",
+      "domain": [-2, 3.4],
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.5 },
+      "label": "y = x²"
+    },
+    {
+      "id": "tangent_at_2",
+      "type": "curve_tangent",
+      "geometry": {
+        "function_id": "parabola",
+        "at_x": 2
+      },
+      "style": { "stroke": "#34d399", "stroke_width": 2.2 },
+      "label": "y = 4x - 4",
+      "show_contact_point": true
+    },
+    {
+      "id": "point_p",
+      "type": "point",
+      "geometry": { "coordinates": [2, 4] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "P (2, 4)",
+      "label_position": "top-left"
+    }
+  ],
+  "constraints": [],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

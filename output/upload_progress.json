@@ -96,7 +96,7 @@
       "topic": "Cubes and Dice",
       "source_q": 12,
       "question_type": "NUMERICAL",
-      "question_text": "Study the given four different positions of a dice. Find the difference between the maximum and the minimum sum of the numbers on the opposite faces of the given dices."
+      "question_text": "Study the given four different positions of a die. Find the difference between the maximum and the minimum sums of the numbers on opposite faces."
     },
     {
       "chapter": 20,
@@ -1363,7 +1363,7 @@
       "topic": "Diagrammatic Puzzles",
       "source_q": 10,
       "question_type": "NUMERICAL",
-      "question_text": "Diagram Puzzle 10: How many squares are there in the given figure? [Note: book key gives 15]"
+      "question_text": "Diagram Puzzle 10: How many squares are there in the given figure?"
     },
     {
       "chapter": 19,
@@ -1384,140 +1384,140 @@
       "topic": "Water Images",
       "source_q": 16,
       "question_type": "SINGLE",
-      "question_text": "Water Image 16: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 1: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 17,
       "question_type": "SINGLE",
-      "question_text": "Water Image 17: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 2: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 18,
       "question_type": "SINGLE",
-      "question_text": "Water Image 18: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 3: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 19,
       "question_type": "SINGLE",
-      "question_text": "Water Image 19: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 4: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 20,
       "question_type": "SINGLE",
-      "question_text": "Water Image 20: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 5: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 21,
       "question_type": "SINGLE",
-      "question_text": "Water Image 21: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 6: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 22,
       "question_type": "SINGLE",
-      "question_text": "Water Image 22: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 7: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 23,
       "question_type": "SINGLE",
-      "question_text": "Water Image 23: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 8: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 24,
       "question_type": "SINGLE",
-      "question_text": "Water Image 24: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 9: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 21,
       "topic": "Water Images",
       "source_q": 25,
       "question_type": "SINGLE",
-      "question_text": "Water Image 25: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+      "question_text": "Water Image 10: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 16,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 16: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 1: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 17,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 17: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 2: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 18,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 18: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 3: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 19,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 19: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 4: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 20,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 20: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 5: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 21,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 21: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 6: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 22,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 22: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 7: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 23,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 23: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 8: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 24,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 24: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 9: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 22,
       "topic": "Mirror Images",
       "source_q": 25,
       "question_type": "SINGLE",
-      "question_text": "Mirror Image 25: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+      "question_text": "Mirror Image 10: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
     },
     {
       "chapter": 23,
@@ -1587,7 +1587,7 @@
       "topic": "Incomplete Figures",
       "source_q": 11,
       "question_type": "SINGLE",
-      "question_text": "Incomplete Figure 11: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+      "question_text": "Incomplete Figure 2: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
     },
     {
       "chapter": 24,
@@ -1868,6 +1868,1917 @@
       "source_q": 10,
       "question_type": "SINGLE",
       "question_text": "Non-Verbal Puzzle 10: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 66, 36, 18, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 61, 67, 71, 73, 79, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 24, 46, 68, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 1, 1, 8, 4, 27, 9, 64, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 4, 3, 16, 9, 64, 27, 256, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 6, 8, 11, ?, 20, 26"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 12, 17, 22, 27, 32, 37, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 5, 11, 25, 55, 117, 243, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 23, 35, 57, 711, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number in the series: 7, 20, 59, 176, 527, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: AB, BA, ABC, CBA, ABCD, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing terms in the series: W, V, T, S, Q, P, N, M, ?, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: AGQ, YEO, WCM, UAK, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: FLP, INS, LPV, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing letter in the series: Z, U, Q, ?, L"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing pair in the series: CX, FU, IR, ?, OL, RI"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing pair in the series: AD, EH, IL, ?, QT"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing pair in the series: AZ, GT, MN, ?, YB"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing pair in the series: EQ, AM, ?, SE, OA"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: MHZ, NIW, OKT, PNQ, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing letter in the series: B, G, ?, S, Z"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: AZY, EYT, ?, OWH, UVA"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing pair in the series: AZ, ?, FU, JQ"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1014,
+      "question_type": "SINGLE",
+      "question_text": "Find the two missing letters to complete the third term in the series: ABC, BFL, _J_"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1015,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: CAT, FDW, IGZ, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1016,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the series: DEB, EFA, FGZ, GHY, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1017,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing letters in the sequence: pqstwxb _ _ i"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1018,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the alpha-numeric series: Z26, Y25, W23, T20, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1019,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the alpha-numeric series: A2, D8, G14, J20, ?"
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "source_q": 1020,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing term in the alpha-numeric series: V4, S10, P7, M4, ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "War : Death :: Smoke : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Grapes : Wine :: Wheat : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Newspaper : Editor :: Film : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Cobbler : Shoe :: Carpenter : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Ear : Hear :: Eye : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Book : Library :: Flower : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Crop : Pesticide :: Wound : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Cub : Tiger :: Kitten : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Yolk : Egg :: Nucleus : ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "TB : Lungs :: Cataract : ?"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Tulip, Lotus, Rose, Daisy"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Green, Blue, Black, Yellow"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Chemistry, Physics, Zoology, Mathematics"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Tiger, Lion, Leopard, Wolf"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Bridge, Ladder, Staircase, Escalator"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Root, Tree, Leaf, Flower"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Triangle, Cube, Circle, Rhombus"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Crocodile, Snake, Lizard, Duck"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: Tonnes, Litres, Grams, Quintals"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Choose the odd word out: TIN, END, ARM, OWL"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Ruchi started walking towards south for 4 km, then turned to her right and walked 3 km. She again turned right and walked 4 km. At this point she turned left and walked for 2 km. How far and in what direction is she from the starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Mr. X went 15 metres to the north. He then turned west and covered 10 metres. He again turned south and covered 5 metres, and then turned east and covered 10 metres. In which direction is he now from his house?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "At my house I am facing east, then I turn left and walk 10 m. I again turn right and walk 5 m. Again I go 5 m to the south and from there I walk 5 m to the west. In which direction am I from my house?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "While facing east you turn to your left and walk 10 metres, then turn to your left and walk 10 metres, and now you turn $45^\\circ$ towards your right and walk straight to cover 25 metres. Now in which direction are you from your starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "If South-East becomes North, North-East becomes West and so on, what will West become?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Neha started walking and turned left after walking 20 m; she walked 15 m and turned left and then walked 20 m. Now she is in the east direction with respect to her starting point. In which direction did she start walking?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "I went 15 m north from my house, then turned south and covered 5 m, and then turned east and covered 10 m. In which direction am I from my house?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "B is to the South-West of A, C is to the East of B and South-East of A, and D is to the North of C in line with B and A. In which direction of A is D located?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "A man is facing south-west. He turns $90^\\circ$ in the clockwise direction, then another $180^\\circ$ in the same direction, and then $225^\\circ$ in the anti-clockwise direction. Which direction is he facing now?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Honey faces towards south. Turning to his left, he walks 20 metres. He then turns to his left and walks 30 metres. Next, he moves 35 metres to his right. He then turns to his right again and walks 55 metres. Finally, he turns to the right and moves 40 metres. In which direction is he now from his starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "Neha moved a distance of 90 metres towards the north. She then turned to the left and walked for about 25 metres, turned left again and walked 100 metres. Finally, she turned to the right at an angle of $45^\\circ$. In which direction was she finally moving?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "Swapnil walks 12 km towards north. From there he walks 6 km towards south. Then he walks 8 km towards east. How far and in which direction is he with reference to his starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "Amrit left for his office in his car. He drove 15 km towards north and then 10 km towards west. He then turned to the south and covered 5 km. Further he turned to the east and moved 8 km. Finally, he turned right and drove 10 km. How far and in which direction is he from his starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 1014,
+      "question_type": "SINGLE",
+      "question_text": "If 'north-east' is called 'east', 'south-west' is called 'west', 'south-east' is called 'south' and so on, what will 'north' be called?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "If 42573 stands for WORLD, then 7253 stands for what word?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "If 87654 stands for GREAT, then 754 stands for what word?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "If 75310 stands for SWEAT, then 710 stands for what word?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code, EXPLAINING is written as PXEALNIGNI. How is PRODUCED written in that code?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "If in a certain language, MYSTIFY is coded as NZTUJGZ, how is NEMESIS coded in that language?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code, 'LOYAL' is coded as 'JOWAJ', then 'PRONE' is coded as:"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code, 'CLOCK' is written as 'KCOLC'. How is 'STEPS' written in that code?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code, 'SEQUENCE' is coded as 'HVJFVMXV'. How is 'CHILDREN' coded in that code?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code language, 'TELEPHONE' is written as 'ENOHPELET'. How is 'ALIGATOR' written in that code?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "In a certain code language, 'TEACHER' is written as 'VGCEJGT'. How is 'CHILDREN' written in that code?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "A man pointing to a photograph says, \"The lady in the photograph is my nephew's maternal grandmother.\" How is the lady in the photograph related to the man's sister who has no other sister or brother?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Introducing a man to her husband, a woman said, \"His brother's father is the only son of my grandfather.\" How is the woman related to the man?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "If Sunder says that his mother is the only daughter of Mohit's mother, how is Mohit related to Sunder?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Showing a lady in the park, Ramesh said, \"She is the daughter of my grandfather's only son.\" How is Ramesh related to that lady?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "A lady said to a man, \"The daughter of your only sister is the sister of my husband.\" What is the relationship of the man's sister to the lady?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Deepak is the brother of Ravi. Rekha is the sister of Atul. Ravi is the son of Rekha. How is Deepak related to Rekha?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P = R + Q$ mean?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P \\times R \\div Q$ mean?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P = R \\div Q$ mean?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Who is the mother of $B$?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Who is the wife of $E$?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Which of the following is a pair of females?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "If $A + B$ means $A$ is the daughter of $B$, $A - B$ means $A$ is the husband of $B$, and $A \\times B$ means $A$ is the brother of $B$, which of the following is true if $P \\times Q + R$?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1014,
+      "question_type": "SINGLE",
+      "question_text": "If $A + B$ means $A$ is the daughter of $B$, $A - B$ means $A$ is the husband of $B$, and $A \\times B$ means $A$ is the brother of $B$, which of the following is true if $P + Q \\times R$?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1015,
+      "question_type": "SINGLE",
+      "question_text": "If $P + Q$ means $P$ is the husband of $Q$, $P \\div Q$ means $P$ is the sister of $Q$, and $P \\times Q$ means $P$ is the son of $Q$, which expression shows that $A$ is the daughter of $B$?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1016,
+      "question_type": "SINGLE",
+      "question_text": "Saraswati and Ashok have two children, Sarita and Sangam. Sangam is married to Preet, who is the son of Yamuna and Paschim. Harsh is the son of Preet. Pragati, who is Preet's sister, is married to Vasant and has two sons, Prashant and Anand. Anand is the grandson of Yamuna and Paschim. How is Vasant related to Paschim?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1017,
+      "question_type": "SINGLE",
+      "question_text": "Saraswati and Ashok have two children, Sarita and Sangam. Sangam is married to Preet, who is the son of Yamuna and Paschim. Harsh is the son of Preet. Pragati, who is Preet's sister, is married to Vasant and has two sons, Prashant and Anand. Anand is the grandson of Yamuna and Paschim. Which of the following statements is definitely true?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 1018,
+      "question_type": "SINGLE",
+      "question_text": "Pointing to a photograph, a woman says, \"The man's son's sister is my mother-in-law.\" How is the woman's husband related to the man in the photograph?"
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All painters are spoilt.\n(B) Some writers are painters.\nConclusions:\nI. All spoilt writers are painters.\nII. Some writers are spoilt."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All men are horses.\n(B) All horses are bananas.\nConclusions:\nI. All men are bananas.\nII. All bananas are men."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All dogs are monkeys.\n(B) No monkey is a cat.\nConclusions:\nI. No dog is a cat.\nII. No cat is a dog."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All rivers are mountains.\n(B) Some rivers are deserts.\nConclusions:\nI. Some mountains are deserts.\nII. Some deserts are not mountains."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some phones are watches.\n(B) All watches are cats.\nConclusions:\nI. All cats are watches.\nII. Some cats are phones."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some pots are thin.\n(B) No thin is tall.\nConclusions:\nI. Some pots are tall.\nII. No pots are tall."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some apples are nuts.\n(B) Some nuts are fruits.\nConclusions:\nI. Some apples are fruits.\nII. No fruits are apples."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some doctors are magicians.\n(B) Some butchers are magicians.\nConclusions:\nI. All magicians are doctors.\nII. Some magicians are butchers."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All ants are hard working.\n(B) Some ants are lazy.\nConclusions:\nI. All lazy are hard working.\nII. Some hard working are lazy."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some dogs are geniuses.\n(B) No beetle is a genius.\nConclusions:\nI. Some beetles are dogs.\nII. No beetles are dogs."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All cups are cats.\n(B) All cats are tops.\nConclusions:\nI. All cats are cups.\nII. All tops are cats.\nIII. No cups are tops.\nIV. No tops are cups."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some bats are mangoes.\n(B) All mangoes are apples.\nConclusions:\nI. All apples are mangoes.\nII. All bats are apples.\nIII. Some bats are apples.\nIV. Some mangoes are not bats."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All stars are moons.\n(B) All moons are trees.\nConclusions:\nI. All moons are stars.\nII. All stars are trees.\nIII. All trees are moons.\nIV. Some trees are stars."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1014,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All cups are paper.\n(B) All papers are water.\nConclusions:\nI. All cups are water.\nII. All water are cups.\nIII. Some water are cups.\nIV. Some water are paper."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1015,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All boxes are balls.\n(B) No ball is a fan.\nConclusions:\nI. No box is a fan.\nII. Some boxes are fans.\nIII. All balls are boxes.\nIV. Some fans are boxes."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1016,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) Some pets are reptiles.\n(B) All reptiles are mammals.\nConclusions:\nI. Some pets are not mammals.\nII. Some pets are mammals."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1017,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All computers are machines.\n(B) No computer is a man.\nConclusions:\nI. Some machines are not computers.\nII. No machine is a man.\nIII. Some machines are not men.\nIV. No man is a computer."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1018,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) No water is black.\n(B) All goods are green.\n(C) All black are goods.\nConclusions:\nI. Some green are not water.\nII. Some green are black.\nIII. Some black are water.\nIV. All black are green."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1019,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All cats are elephants.\n(B) Some elephants are camels.\n(C) No rabbit is a camel.\nConclusions:\nI. Some elephants are not rabbits.\nII. Some camels are not cats.\nIII. Some rabbits are cats.\nIV. No camel is a rabbit."
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "source_q": 1020,
+      "question_type": "SINGLE",
+      "question_text": "Statements:\n(A) All cells are pagers.\n(B) Some pagers are fax.\n(C) All faxes are digital.\nConclusions:\nI. All cells are digital.\nII. Some pagers are digital.\nIII. All digital are pagers.\nIV. No fax is a cell."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "If $-$ means $\\div$, $+$ means $\\times$, $\\div$ means $-$, and $\\times$ means $+$, then which of the following equations is correct?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "If $+$ stands for 'division', $\\times$ stands for 'addition', $-$ stands for 'multiplication', and $\\div$ stands for 'subtraction', then which of the following equations is correct?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Two signs in the equation $5 \\div 4 \\times 3 - 2 + 1 = 15$ have been interchanged. Which pair of signs should be swapped to make the equation correct?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Two signs in the equation $3 \\times 4 \\div 2 - 6 + 1 = 11$ have been interchanged. Which pair of signs should be swapped to make the equation correct?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "In the equation $36 \\div 2 + 36 \\div 6 - 2 \\times 1 = 14$, two signs need to be interchanged to make it correct. Choose the correct pair of signs."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "If $*$ means $+$, $\\#$ means $-$, $@$ means $=$, $\\$$ means $\\times$, and $\\&$ means $\\div$, then which of the following statements is true?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "If $'0'$ stands for 'multiply and halve' and $*$ stands for 'add and double the sum', then what is the value of $(3 * 1) * (3 \\text{ '0' } 4)$?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "If $+$ means $\\times$, $\\div$ means $-$, $-$ means $\\div$, and $\\times$ means $+$, then find the value of $123 - 41 + 4 \\times 13 \\div 5$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "If $+$ means $\\times$, $\\div$ means $-$, $-$ means $\\div$, and $\\times$ means $+$, then find the value of $2 + 2^2 - 2 \\times 2^2 \\div 2$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Using the symbol meanings: $A \\$ B$ means '$A$ is greater than $B$', $A @ B$ means '$A$ is either greater than or equal to $B$', $A = B$ means '$A$ is equal to $B$', $A \\# B$ means '$A$ is either smaller than or equal to $B$', and $A < B$ means '$A$ is smaller than $B$':\nStatements: $P @ Q$, $M \\# N$, $N = Q$\nConclusions: I. $P \\$ M$   II. $N \\# P$\nWhich conclusion follows?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Ram and Shyam are ranked 13th and 14th respectively from the first in a class of 23. What are their ranks from the last respectively?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "If you take the 21st letter from the end of the English alphabet and the 20th letter from the beginning, which letter will appear exactly in the middle of the segment of letters between them (inclusive)?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "In a line of boys, Mayank is 12th from the left and Rajesh is 14th from the right. If there are 5 boys between them (without overlapping), how many boys are there in the line?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "In a row, Rohan's rank is 17th from the left and Raj's rank is 10th from the right. If there are 5 students sitting between them, what is the total strength of the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Roshan ranked 11th from the top and 31st from the bottom in a class. How many students are there in the class?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "In a row of boys, Suresh is 7th from the left and Rohit is 12th from the right. If they interchange their positions, Suresh becomes 22nd from the left. How many boys are there in the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "In a row of trees, a banyan tree is 19th from either end of the row. How many trees are there in the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "In a row of boys facing North, Amit is 16th from the left end and Vikas is 18th from the right end. If there are 4 boys sitting between them, what is the maximum number of boys in the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "In a row of students, Priya is 15th from the front and Karan is 20th from the back. If they interchange their positions, Karan becomes 27th from the back. How many students are there in the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "In a class of 45 students, Rekha's rank from the top is 18th and Mohan is 7 ranks below Rekha. What is Mohan's rank from the bottom?"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Arrange the given words in alphabetical order and choose the one that comes second: Music, Milk, Motel, Monster"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Arrange the given words in alphabetical order and choose the one that comes last: Write, Wrinkle, Wretch, Worth"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Find the word that cannot be formed using only the letters of the given word: REFRIGERATE"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Find the word that cannot be formed using only the letters of the given word: INTERNATIONAL"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Find the word that cannot be formed using only the letters of the given word: REPRESENTATIVES"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "If it is possible to form a meaningful word using the 1st, 4th, 7th, and 10th letters of the word 'SUPERFLOUS', find the first letter of that word (otherwise choose N)."
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Considering the English alphabet from A to Z, which letter is 4th to the left of the letter that is 6th to the right of I?"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Considering the English alphabet from A to Z, which letter is 6th to the right of the letter that is 10th to the left of R?"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Considering the English alphabet from A to Z, which letter is 4th to the right of the letter that is 7th to the right of H?"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Considering all letters of the English alphabet written in reverse order from Z to A (Z on the left, A on the right), what is the 7th letter to the left of the letter which is 7th to the left of J?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Six students A, B, C, D, E, and F are sitting in a field. A and B are from Delhi while the rest are from Bengaluru. D and F are tall while others are short. A, C, and D are girls while others are boys. Which is the tall girl from Bengaluru?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Five persons A, B, C, D, and E are sitting in a row facing you such that (with respect to you) D is on the left of C and B is on the right of E. A is on the right of C and B is on the left of D. Who is sitting in the centre?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Mr. A, Miss B, Mr. C, and Miss D are sitting around a square table discussing their trades: (i) Mr. A sits opposite the cook; (ii) Miss B sits to the right of the barber; (iii) the washerman sits on the left of the tailor; (iv) Miss D sits opposite Mr. C. What are the trades of A and B respectively?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "A, B, C, D, E, and F, not necessarily in that order, are sitting on six chairs regularly placed around a round table. A is between D and F, C is opposite D, and D and E are not on neighbouring chairs. Which of the following pairs must be sitting on neighbouring chairs?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Shekhar is taller than Kunal. Atul is taller than Pawan but not as tall as Kunal. Prashant is taller than Shekhar. Who among them is the shortest?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Compare the knowledge of X, Y, Z, A, B, and C: (a) X knows more than A; (b) Y knows as much as B; (c) Z knows less than C; (d) A knows more than Y; (e) B knows more than C. Who is the most knowledgeable person?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "There are five different houses A to E in a row. A is to the right of B, and E is to the left of C and right of A. B is to the right of D. Which house is in the middle?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "If $A * B$ means $A$ and $B$ are of the same age, $A - B$ means $B$ is younger than $A$, and $A + B$ means $A$ is younger than $B$, then what does $\\text{Sachin} * \\text{Madan} - \\text{Reena}$ mean?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Five people sit in a row in front of a camera. Mr. X is on the left of the person sitting in the centre, and on the right of Mr. Y. Mr. P is on the right of Mr. Z, and Mr. R is on the right of Mr. P. Mr. R is the second person from the person sitting in the centre. Who is sitting in the centre?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "A group of eight members sits in a circle. D is between A and F and is opposite G. E is to the right of A and to the left of C, whose right-hand neighbour is G. B enjoys having H to his left. Which member is diagonally opposite A?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "In a march-past, seven persons are standing in a row. Q is standing left of R and right of P. O is standing right of N and left of P. Similarly, S is standing right of R and left of T. Who is standing in the middle?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "Hitesh is richer than Jaya, whereas Mohan is richer than Pritam. Lalit is as rich as Jaya. Amit is richer than Hitesh. Which conclusion definitely follows?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "A is elder than B, while C and D are elder than E, who lies between A and C. If C is elder than B, which statement is necessarily true?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "If the day before yesterday was Saturday, what will be the day after tomorrow?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "If the day before yesterday was Thursday, when will Sunday be?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "If the day before yesterday was Friday, when will Sunday be?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "If the third day of a month is Monday, which day will fall on the 5th day from the 21st of that month?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "If the seventh day of a month is 3 days earlier than Friday, which day will fall on the nineteenth day of that month?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "A bus for Delhi leaves every 30 minutes from a bus stand. An enquiry clerk told a passenger that the bus had already left 10 minutes ago and the next bus will leave at 9:35 am. At what time did the enquiry clerk give this information?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "A monkey climbs 5 metres at the beginning of each minute and slips back 2 metres in the next minute before starting to climb again. If it starts ascending at 8:00 am, at what time will it first touch a flag 17 metres above the ground?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Manish left home for the bus stop 15 minutes earlier than usual. It takes 10 minutes to reach the bus stop, and he arrived there at 8:40 am. At what time does he usually leave home for the bus stop?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "If the third day of a month is Monday, which day will fall on the fourth day from the 21st of that month?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Sarika was born on 18th November 1986, and Shiny was born 7 days before Sarika. If Children's Day (14th November) of that year fell on Sunday, on which day was Shiny's birthday?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1011,
+      "question_type": "SINGLE",
+      "question_text": "What was the day of the week on 15th August 1947?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1012,
+      "question_type": "SINGLE",
+      "question_text": "What day of the week will 1st March 2018 fall on?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 1013,
+      "question_type": "SINGLE",
+      "question_text": "At what time between 9 and 10 o'clock will the hands of a clock be in the same straight line but opposite (not together)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 11: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 12: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 13: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 14: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 15: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 16: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 17: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 18: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 19: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 20: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 11: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 12: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 13: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 14: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 15: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 16: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 17: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 18: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 19: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 20: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 11: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 12: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 13: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 14: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 15: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 16: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 17: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 18: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 19: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 20: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 16: How many straight line segments are used in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 17: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1003,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 18: How many squares are there in the given $3\\times 3$ grid?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1004,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 19: How many squares are there in the given $4\\times 3$ grid?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1005,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 20: How many rectangles (including squares) are there in the given $4\\times 3$ grid?"
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 11: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 12: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 13: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 14: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 15: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 16: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 17: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 18: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 19: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 20: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 11: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 12: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 13: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 14: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 15: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 16: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 17: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 18: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 19: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 20: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 11: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 12: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 13: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 14: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 15: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 16: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 17: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 18: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 19: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 20: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 11: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 12: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 13: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 14: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 15: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 16: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 17: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 18: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 19: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 20: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 9: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 12: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 13: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 14: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 15: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 16: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 17: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 18: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 19: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 20: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 11: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 12: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 13: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 14: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 15: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 16: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 17: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 18: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 19: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 20: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1001,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 11: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1002,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 12: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1003,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 13: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1004,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 14: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1005,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 15: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1006,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 16: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1007,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 17: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1008,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 18: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1009,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 19: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1010,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 20: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4)."
     }
   ]
 }

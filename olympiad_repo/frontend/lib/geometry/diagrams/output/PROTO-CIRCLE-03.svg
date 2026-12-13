@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;max-width:100%;display:block;" role="img" aria-label="Circle with chord AB and its perpendicular bisector OM from centre O">
+<defs>
+    <marker id="axis-arrow-PROTO-CIRCLE-03" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+  </defs>
+<rect x="0" y="0" width="520" height="520" rx="12" fill="#0b1120" />
+<g class="geometry-grid">
+<line x1="48.00" y1="48.00" x2="48.00" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="90.40" y1="48.00" x2="90.40" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="132.80" y1="48.00" x2="132.80" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="175.20" y1="48.00" x2="175.20" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="217.60" y1="48.00" x2="217.60" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="260.00" y1="48.00" x2="260.00" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="302.40" y1="48.00" x2="302.40" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="344.80" y1="48.00" x2="344.80" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="387.20" y1="48.00" x2="387.20" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="429.60" y1="48.00" x2="429.60" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="472.00" y1="48.00" x2="472.00" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="472.00" x2="472.00" y2="472.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="429.60" x2="472.00" y2="429.60" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="387.20" x2="472.00" y2="387.20" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="344.80" x2="472.00" y2="344.80" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="302.40" x2="472.00" y2="302.40" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="260.00" x2="472.00" y2="260.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="217.60" x2="472.00" y2="217.60" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="175.20" x2="472.00" y2="175.20" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="132.80" x2="472.00" y2="132.80" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="90.40" x2="472.00" y2="90.40" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="48.00" x2="472.00" y2="48.00" stroke="#1e293b" stroke-width="1" />
+</g>
+<g class="geometry-axes">
+<line x1="48.00" y1="260.00" x2="472.00" y2="260.00" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CIRCLE-03)" />
+<text x="482.00" y="264.00" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">x</text>
+<line x1="260.00" y1="472.00" x2="260.00" y2="48.00" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CIRCLE-03)" />
+<text x="268.00" y="42.00" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">y</text>
+</g>
+<g class="geometry-shaded-regions">
+</g>
+<g class="geometry-circles">
+<circle cx="260.00" cy="260.00" r="169.60" stroke="#38bdf8" stroke-width="2.4" fill="none" />
+<text x="387.93" y="132.07" fill="#38bdf8" font-size="13" font-weight="600" font-family="ui-sans-serif, system-ui, sans-serif">C</text>
+</g>
+<g class="geometry-arcs">
+</g>
+<g class="geometry-lines">
+</g>
+<g class="geometry-segments">
+<line x1="124.32" y1="158.24" x2="395.68" y2="158.24" stroke="#f472b6" stroke-width="2.4" />
+<text x="260.00" y="150.24" fill="#f8fafc" font-size="12" font-weight="600" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif">Chord AB</text>
+<line x1="260.00" y1="260.00" x2="260.00" y2="158.24" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+</g>
+<g class="geometry-angles">
+<polyline points="260.00,177.32 279.08,177.32 279.08,158.24" fill="none" stroke="#94a3b8" stroke-width="1.5" />
+</g>
+<g class="geometry-points">
+<circle cx="260.00" cy="260.00" r="4.5" fill="#f8fafc" stroke="#0b1120" stroke-width="1.5" />
+<text x="250.00" y="276.00" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="end" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">O</text>
+<circle cx="124.32" cy="158.24" r="5" fill="#f472b6" stroke="#0b1120" stroke-width="1.5" />
+<text x="114.32" y="148.24" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="end" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">A</text>
+<circle cx="395.68" cy="158.24" r="5" fill="#f472b6" stroke="#0b1120" stroke-width="1.5" />
+<text x="405.68" y="148.24" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">B</text>
+<circle cx="260.00" cy="158.24" r="3.5" fill="#f59e0b" stroke="#0b1120" stroke-width="1.5" />
+<text x="270.00" y="174.24" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">M</text>
+</g>
+</svg>

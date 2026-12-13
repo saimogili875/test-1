@@ -309,18 +309,6 @@
         "class_name": "Class 8"
       },
       {
-        "id": "d28714b0-9ac3-45d9-aa90-efac8e451920",
-        "name": "Application of Derivative",
-        "slug": "application-of-derivative",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "e0fc7f61-e121-458d-b92f-76f40a9fd7db",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 12 \u00b7 Mathematics",
-        "class_id": "49430e08-85af-4642-8648-6de255b8c48f",
-        "class_name": "Class 12"
-      },
-      {
         "id": "78b4be2f-907b-4606-a86f-16e15a6be4da",
         "name": "Application of Derivative",
         "slug": "application-of-derivative",
@@ -331,6 +319,18 @@
         "subject_label": "Dropper \u00b7 Mathematics",
         "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
         "class_name": "Dropper"
+      },
+      {
+        "id": "d28714b0-9ac3-45d9-aa90-efac8e451920",
+        "name": "Application of Derivative",
+        "slug": "application-of-derivative",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "e0fc7f61-e121-458d-b92f-76f40a9fd7db",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 12 \u00b7 Mathematics",
+        "class_id": "49430e08-85af-4642-8648-6de255b8c48f",
+        "class_name": "Class 12"
       },
       {
         "id": "7f0e6e97-8613-4fd4-a81a-5622ed1c3333",
@@ -393,18 +393,6 @@
         "class_name": "Class 11"
       },
       {
-        "id": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
-        "name": "Binomial Theorem",
-        "slug": "binomial-theorem",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
-      },
-      {
         "id": "1bc65482-a974-4408-a2cf-2c161fcb3859",
         "name": "Binomial Theorem",
         "slug": "binomial-theorem",
@@ -417,9 +405,33 @@
         "class_name": "Class 11"
       },
       {
+        "id": "c4af5d2e-8adf-4f74-802f-ef2d949cab87",
+        "name": "Binomial Theorem",
+        "slug": "binomial-theorem",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
+        "subject_name": "Mathematics",
+        "subject_label": "Dropper \u00b7 Mathematics",
+        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+        "class_name": "Dropper"
+      },
+      {
         "id": "b812a666-7373-438b-bc29-586f5a4484eb",
         "name": "Calculus",
         "slug": "calculus",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 11 \u00b7 Mathematics",
+        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
+        "class_name": "Class 11"
+      },
+      {
+        "id": "e177ea8a-c93d-4aab-9736-aff41dadef33",
+        "name": "Circle",
+        "slug": "circle",
         "category_id": null,
         "category_name": null,
         "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
@@ -441,16 +453,16 @@
         "class_name": "Dropper"
       },
       {
-        "id": "e177ea8a-c93d-4aab-9736-aff41dadef33",
-        "name": "Circle",
-        "slug": "circle",
+        "id": "c7fb0efc-883e-47ee-89cc-8cab639fb7f4",
+        "name": "Circles",
+        "slug": "circles",
         "category_id": null,
         "category_name": null,
-        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
+        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
         "subject_name": "Mathematics",
-        "subject_label": "Class 11 \u00b7 Mathematics",
-        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
-        "class_name": "Class 11"
+        "subject_label": "Class 9 \u00b7 Mathematics",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
       },
       {
         "id": "561d9eed-318d-4a78-ba8e-0379668da7a2",
@@ -463,18 +475,6 @@
         "subject_label": "Class 10 \u00b7 Mathematics",
         "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
         "class_name": "Class 10"
-      },
-      {
-        "id": "c7fb0efc-883e-47ee-89cc-8cab639fb7f4",
-        "name": "Circles",
-        "slug": "circles",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 9 \u00b7 Mathematics",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
       },
       {
         "id": "7f5dc187-7fb7-4d16-8313-e8e968494193",
@@ -861,18 +861,6 @@
         "class_name": "Class 7"
       },
       {
-        "id": "f49d012f-be2a-45d2-bf04-a81cec1aec0e",
-        "name": "Limits Continuity Derivability",
-        "slug": "limits-continuity-derivability",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
-      },
-      {
         "id": "71b28878-88b2-45d6-ab0b-23bc94470721",
         "name": "Limits Continuity Derivability",
         "slug": "limits-continuity-derivability",
@@ -883,6 +871,18 @@
         "subject_label": "Class 12 \u00b7 Mathematics",
         "class_id": "49430e08-85af-4642-8648-6de255b8c48f",
         "class_name": "Class 12"
+      },
+      {
+        "id": "f49d012f-be2a-45d2-bf04-a81cec1aec0e",
+        "name": "Limits Continuity Derivability",
+        "slug": "limits-continuity-derivability",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
+        "subject_name": "Mathematics",
+        "subject_label": "Dropper \u00b7 Mathematics",
+        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+        "class_name": "Dropper"
       },
       {
         "id": "d2a7c5e2-f771-4742-8204-410579b5c1f3",
@@ -909,18 +909,6 @@
         "class_name": "Class 9"
       },
       {
-        "id": "6ddf35e7-126a-4eb1-921c-8535a5fd664e",
-        "name": "Lines and Angles",
-        "slug": "lines-and-angles",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 9 \u00b7 Mathematics",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
-      },
-      {
         "id": "51d731f6-93f0-47b9-940c-f07eb4656b04",
         "name": "Lines and Angles",
         "slug": "lines-and-angles",
@@ -931,6 +919,18 @@
         "subject_label": "Class 6 \u00b7 Mathematics",
         "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
         "class_name": "Class 6"
+      },
+      {
+        "id": "6ddf35e7-126a-4eb1-921c-8535a5fd664e",
+        "name": "Lines and Angles",
+        "slug": "lines-and-angles",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 9 \u00b7 Mathematics",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
       },
       {
         "id": "ecdd8334-b6af-4dae-b33f-b599627b40be",
@@ -957,18 +957,6 @@
         "class_name": "Class 8"
       },
       {
-        "id": "c10b9df3-6933-4da8-9d5d-3442ad69bc47",
-        "name": "Method of Differentiation",
-        "slug": "method-of-differentiation",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "e0fc7f61-e121-458d-b92f-76f40a9fd7db",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 12 \u00b7 Mathematics",
-        "class_id": "49430e08-85af-4642-8648-6de255b8c48f",
-        "class_name": "Class 12"
-      },
-      {
         "id": "88adfded-f40a-48b5-8e96-c0fe78c6ef1d",
         "name": "Method of Differentiation",
         "slug": "method-of-differentiation",
@@ -979,6 +967,18 @@
         "subject_label": "Dropper \u00b7 Mathematics",
         "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
         "class_name": "Dropper"
+      },
+      {
+        "id": "c10b9df3-6933-4da8-9d5d-3442ad69bc47",
+        "name": "Method of Differentiation",
+        "slug": "method-of-differentiation",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "e0fc7f61-e121-458d-b92f-76f40a9fd7db",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 12 \u00b7 Mathematics",
+        "class_id": "49430e08-85af-4642-8648-6de255b8c48f",
+        "class_name": "Class 12"
       },
       {
         "id": "421c8f0f-ebfa-4b27-be2a-2de1a69c25cc",
@@ -1077,18 +1077,6 @@
         "class_name": "Class 6"
       },
       {
-        "id": "4e48cad2-5da1-46cb-8429-90c014382017",
-        "name": "Permutation and Combination",
-        "slug": "permutation-and-combination",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 11 \u00b7 Mathematics",
-        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
-        "class_name": "Class 11"
-      },
-      {
         "id": "5ca3779d-8df9-407e-a2e7-95aeb6323185",
         "name": "Permutation and Combination",
         "slug": "permutation-and-combination",
@@ -1099,6 +1087,18 @@
         "subject_label": "Dropper \u00b7 Mathematics",
         "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
         "class_name": "Dropper"
+      },
+      {
+        "id": "4e48cad2-5da1-46cb-8429-90c014382017",
+        "name": "Permutation and Combination",
+        "slug": "permutation-and-combination",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 11 \u00b7 Mathematics",
+        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
+        "class_name": "Class 11"
       },
       {
         "id": "93ab4f18-cf9b-4db1-ad86-c49ecf4e69bf",
@@ -1113,18 +1113,6 @@
         "class_name": "Class 6"
       },
       {
-        "id": "4323c73e-bc09-4e1e-89f7-a37c02f30908",
-        "name": "Polynomials",
-        "slug": "polynomials",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 9 \u00b7 Mathematics",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
-      },
-      {
         "id": "a80112e7-2112-48d6-acd7-b0c9ac76b8ef",
         "name": "Polynomials",
         "slug": "polynomials",
@@ -1137,6 +1125,18 @@
         "class_name": "Class 10"
       },
       {
+        "id": "4323c73e-bc09-4e1e-89f7-a37c02f30908",
+        "name": "Polynomials",
+        "slug": "polynomials",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 9 \u00b7 Mathematics",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
+      },
+      {
         "id": "91b9861a-c107-4014-a5b2-8854f6afdbc3",
         "name": "Prime Time",
         "slug": "prime-time",
@@ -1147,6 +1147,18 @@
         "subject_label": "Class 6 \u00b7 Mathematics",
         "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
         "class_name": "Class 6"
+      },
+      {
+        "id": "856cfae9-957a-4cac-a665-058910a0ceb2",
+        "name": "Probability",
+        "slug": "probability",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "f9562d4c-62f7-4004-91e3-f87b18d6c5d9",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 10 \u00b7 Mathematics",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
       },
       {
         "id": "fa063607-e3cb-4d1c-b5d6-664fa966d56e",
@@ -1173,16 +1185,16 @@
         "class_name": "Dropper"
       },
       {
-        "id": "856cfae9-957a-4cac-a665-058910a0ceb2",
-        "name": "Probability",
-        "slug": "probability",
+        "id": "33c49222-566c-4c07-80b6-309c00fd09cd",
+        "name": "Quadratic Equation",
+        "slug": "quadratic-equation",
         "category_id": null,
         "category_name": null,
-        "subject_id": "f9562d4c-62f7-4004-91e3-f87b18d6c5d9",
+        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
         "subject_name": "Mathematics",
-        "subject_label": "Class 10 \u00b7 Mathematics",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
+        "subject_label": "Dropper \u00b7 Mathematics",
+        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+        "class_name": "Dropper"
       },
       {
         "id": "d5d0cdd9-dde0-48d9-9fc7-f6055dbd65fd",
@@ -1195,18 +1207,6 @@
         "subject_label": "Class 11 \u00b7 Mathematics",
         "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
         "class_name": "Class 11"
-      },
-      {
-        "id": "33c49222-566c-4c07-80b6-309c00fd09cd",
-        "name": "Quadratic Equation",
-        "slug": "quadratic-equation",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
       },
       {
         "id": "7e23115b-4ca0-4586-acc9-474b8c59a9d0",
@@ -1353,28 +1353,16 @@
         "class_name": "Class 8"
       },
       {
-        "id": "ef1f6302-f990-4b95-87f5-c3c879262680",
+        "id": "32ff5417-61e9-4d8d-9bea-a51bf093812f",
         "name": "Statistics",
         "slug": "statistics",
         "category_id": null,
         "category_name": null,
-        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
+        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
         "subject_name": "Mathematics",
-        "subject_label": "Class 11 \u00b7 Mathematics",
-        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
-        "class_name": "Class 11"
-      },
-      {
-        "id": "c1c7ade0-6e13-4cce-b1b3-e275c182b8a7",
-        "name": "Statistics",
-        "slug": "statistics",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
+        "subject_label": "Class 9 \u00b7 Mathematics",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
       },
       {
         "id": "36ebbf5f-7523-4ee0-a8eb-3326e1b1bbbe",
@@ -1389,16 +1377,28 @@
         "class_name": "Class 10"
       },
       {
-        "id": "32ff5417-61e9-4d8d-9bea-a51bf093812f",
+        "id": "c1c7ade0-6e13-4cce-b1b3-e275c182b8a7",
         "name": "Statistics",
         "slug": "statistics",
         "category_id": null,
         "category_name": null,
-        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
+        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
         "subject_name": "Mathematics",
-        "subject_label": "Class 9 \u00b7 Mathematics",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
+        "subject_label": "Dropper \u00b7 Mathematics",
+        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
+        "class_name": "Dropper"
+      },
+      {
+        "id": "ef1f6302-f990-4b95-87f5-c3c879262680",
+        "name": "Statistics",
+        "slug": "statistics",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "5d523b84-48e7-4d17-888a-32d40ab34da9",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 11 \u00b7 Mathematics",
+        "class_id": "d44145a8-6c3a-423f-9753-fd2469246f22",
+        "class_name": "Class 11"
       },
       {
         "id": "0c183d31-e025-4db7-931d-27d7ca201e46",
@@ -1425,18 +1425,6 @@
         "class_name": "Class 11"
       },
       {
-        "id": "f8fb3168-dff8-46fb-97e1-e5f7f53fe7c6",
-        "name": "Surface Areas and Volumes",
-        "slug": "surface-areas-and-volumes",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
-        "subject_name": "Mathematics",
-        "subject_label": "Class 9 \u00b7 Mathematics",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
-      },
-      {
         "id": "0b8262dd-9e2d-4dea-be7a-b33d5bc40ce1",
         "name": "Surface Areas and Volumes",
         "slug": "surface-areas-and-volumes",
@@ -1447,6 +1435,18 @@
         "subject_label": "Class 10 \u00b7 Mathematics",
         "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
         "class_name": "Class 10"
+      },
+      {
+        "id": "f8fb3168-dff8-46fb-97e1-e5f7f53fe7c6",
+        "name": "Surface Areas and Volumes",
+        "slug": "surface-areas-and-volumes",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "dcfd0105-975b-4089-888f-453361e3a6dc",
+        "subject_name": "Mathematics",
+        "subject_label": "Class 9 \u00b7 Mathematics",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
       },
       {
         "id": "5dcc51ce-1cfd-4e52-98c1-4010ab922a32",
@@ -1569,52 +1569,16 @@
         "class_name": "Class 7"
       },
       {
-        "id": "cbd41d29-e528-4751-a1f2-3a1c1c8b896d",
-        "name": "Quartic Equations",
-        "slug": "quartic-equations",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
-      },
-      {
-        "id": "b8da2065-0df0-4b44-82fb-44f81efd116d",
-        "name": "Vector & Three Dimensional Geometry",
-        "slug": "vector-three-dimensional-geometry",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "4fc94ed1-4578-431a-b942-416c650eea61",
-        "subject_name": "Mathematics",
-        "subject_label": "Dropper \u00b7 Mathematics",
-        "class_id": "80c0e8fb-cbea-41b4-8ceb-3343d57abdf1",
-        "class_name": "Dropper"
-      },
-      {
-        "id": "97b2df7f-3d0e-4769-9006-8cdea3588d7d",
+        "id": "eb87b8eb-7c6d-47b4-809d-bffba761e651",
         "name": "Number Series",
         "slug": "number-series",
         "category_id": null,
         "category_name": null,
-        "subject_id": "1bbe2183-fc5d-4d22-8e34-10cc036a57f9",
+        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
         "subject_name": "Mental Ability",
-        "subject_label": "Class 10 \u00b7 Mental Ability",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
-        "id": "55b25cee-1ee1-4a3c-8a3d-89344a5433f4",
-        "name": "Number Series",
-        "slug": "number-series",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
+        "subject_label": "Class 7 \u00b7 Mental Ability",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
       },
       {
         "id": "0ace5b2c-25eb-448b-b25c-c4c7d5de2a83",
@@ -1629,16 +1593,28 @@
         "class_name": "Class 9"
       },
       {
-        "id": "eb87b8eb-7c6d-47b4-809d-bffba761e651",
+        "id": "55b25cee-1ee1-4a3c-8a3d-89344a5433f4",
         "name": "Number Series",
         "slug": "number-series",
         "category_id": null,
         "category_name": null,
-        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
         "subject_name": "Mental Ability",
-        "subject_label": "Class 7 \u00b7 Mental Ability",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
+      },
+      {
+        "id": "97b2df7f-3d0e-4769-9006-8cdea3588d7d",
+        "name": "Number Series",
+        "slug": "number-series",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "1bbe2183-fc5d-4d22-8e34-10cc036a57f9",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 10 \u00b7 Mental Ability",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
       },
       {
         "id": "7f15b42a-2182-41f5-b20c-e36945737071",
@@ -1653,18 +1629,6 @@
         "class_name": "Class 8"
       },
       {
-        "id": "ec9a7822-a654-40f7-a8a2-3e2cf5ec6541",
-        "name": "Alphabetical and Alphanumeric Series",
-        "slug": "alphabetical-and-alphanumeric-series",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 7 \u00b7 Mental Ability",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
-      },
-      {
         "id": "17a377aa-72d5-4f75-8931-a262e3677a93",
         "name": "Alphabetical and Alphanumeric Series",
         "slug": "alphabetical-and-alphanumeric-series",
@@ -1675,6 +1639,18 @@
         "subject_label": "Class 6 \u00b7 Mental Ability",
         "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
         "class_name": "Class 6"
+      },
+      {
+        "id": "ec9a7822-a654-40f7-a8a2-3e2cf5ec6541",
+        "name": "Alphabetical and Alphanumeric Series",
+        "slug": "alphabetical-and-alphanumeric-series",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 7 \u00b7 Mental Ability",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
       },
       {
         "id": "d8daf812-fbfd-4b92-a8a9-ce2a7102e89d",
@@ -1893,30 +1869,6 @@
         "class_name": "Class 10"
       },
       {
-        "id": "7ad2afbf-d762-4709-858a-bbae6839f3ed",
-        "name": "Coding-Decoding",
-        "slug": "coding-decoding",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 7 \u00b7 Mental Ability",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
-      },
-      {
-        "id": "2ca3afda-2298-410a-bc9c-5368f0e964e2",
-        "name": "Coding-Decoding",
-        "slug": "coding-decoding",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "1bbe2183-fc5d-4d22-8e34-10cc036a57f9",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 10 \u00b7 Mental Ability",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
         "id": "c4fe9641-f4be-4b67-97dd-15667f74b64d",
         "name": "Coding-Decoding",
         "slug": "coding-decoding",
@@ -1941,6 +1893,30 @@
         "class_name": "Class 9"
       },
       {
+        "id": "7ad2afbf-d762-4709-858a-bbae6839f3ed",
+        "name": "Coding-Decoding",
+        "slug": "coding-decoding",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 7 \u00b7 Mental Ability",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
+      },
+      {
+        "id": "2ca3afda-2298-410a-bc9c-5368f0e964e2",
+        "name": "Coding-Decoding",
+        "slug": "coding-decoding",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "1bbe2183-fc5d-4d22-8e34-10cc036a57f9",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 10 \u00b7 Mental Ability",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
+      },
+      {
         "id": "9efa7e7a-bf44-4db7-8254-bfef8161095d",
         "name": "Direction Sense Test",
         "slug": "direction-sense-test",
@@ -1951,6 +1927,18 @@
         "subject_label": "Class 8 \u00b7 Mental Ability",
         "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
         "class_name": "Class 8"
+      },
+      {
+        "id": "c7236f3e-e0ca-490c-ad13-903c42f6af5b",
+        "name": "Blood Relation",
+        "slug": "blood-relation",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "d7ce86f5-69b0-4da0-98c2-c0499fcd2b85",
@@ -1975,18 +1963,6 @@
         "subject_label": "Class 7 \u00b7 Mental Ability",
         "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
         "class_name": "Class 7"
-      },
-      {
-        "id": "c7236f3e-e0ca-490c-ad13-903c42f6af5b",
-        "name": "Blood Relation",
-        "slug": "blood-relation",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
       },
       {
         "id": "d7d22f61-3954-41be-a384-b8c504670871",
@@ -2037,18 +2013,6 @@
         "class_name": "Class 9"
       },
       {
-        "id": "d8095282-905f-4159-9631-30decdd47e0c",
-        "name": "Venn Diagram",
-        "slug": "venn-diagram",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
-      },
-      {
         "id": "1f234348-41dd-4fec-9d12-735acb334ff3",
         "name": "Venn Diagram",
         "slug": "venn-diagram",
@@ -2073,6 +2037,18 @@
         "class_name": "Class 10"
       },
       {
+        "id": "d8095282-905f-4159-9631-30decdd47e0c",
+        "name": "Venn Diagram",
+        "slug": "venn-diagram",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
+      },
+      {
         "id": "9ee192d5-fb87-4756-aab9-ebe5d1d3def8",
         "name": "Analytical Reasoning",
         "slug": "analytical-reasoning",
@@ -2085,18 +2061,6 @@
         "class_name": "Class 9"
       },
       {
-        "id": "548328d8-787f-4554-8aa8-304540df0a8f",
-        "name": "Mathematical Operations",
-        "slug": "mathematical-operations",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
-      },
-      {
         "id": "8242d0e8-2114-49df-8c18-997ad45dc931",
         "name": "Mathematical Operations",
         "slug": "mathematical-operations",
@@ -2107,6 +2071,18 @@
         "subject_label": "Class 7 \u00b7 Mental Ability",
         "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
         "class_name": "Class 7"
+      },
+      {
+        "id": "548328d8-787f-4554-8aa8-304540df0a8f",
+        "name": "Mathematical Operations",
+        "slug": "mathematical-operations",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "90e032e6-aba6-412f-a37e-4edcb2618cac",
@@ -2169,18 +2145,6 @@
         "class_name": "Class 10"
       },
       {
-        "id": "9251998c-0e0d-46da-9778-9c641410f0d0",
-        "name": "Ranking Test",
-        "slug": "ranking-test",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 7 \u00b7 Mental Ability",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
-      },
-      {
         "id": "be62edd2-c799-4285-a8c4-9c67a25eeeff",
         "name": "Ranking Test",
         "slug": "ranking-test",
@@ -2191,6 +2155,18 @@
         "subject_label": "Class 6 \u00b7 Mental Ability",
         "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
         "class_name": "Class 6"
+      },
+      {
+        "id": "9251998c-0e0d-46da-9778-9c641410f0d0",
+        "name": "Ranking Test",
+        "slug": "ranking-test",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 7 \u00b7 Mental Ability",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
       },
       {
         "id": "eb67409f-b46f-43f9-a295-9a9bc3851a4f",
@@ -2253,18 +2229,6 @@
         "class_name": "Class 9"
       },
       {
-        "id": "fb506339-3c4b-4caa-9091-607fc9b21763",
-        "name": "Analytical Reasoning",
-        "slug": "analytical-reasoning",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 7 \u00b7 Mental Ability",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
-      },
-      {
         "id": "eb3f9162-d923-4214-aeda-e741fbe9708e",
         "name": "Analytical Reasoning",
         "slug": "analytical-reasoning",
@@ -2275,6 +2239,18 @@
         "subject_label": "Class 6 \u00b7 Mental Ability",
         "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
         "class_name": "Class 6"
+      },
+      {
+        "id": "fb506339-3c4b-4caa-9091-607fc9b21763",
+        "name": "Analytical Reasoning",
+        "slug": "analytical-reasoning",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "708b104f-99b5-4f6c-84e6-e8ff5de0df48",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 7 \u00b7 Mental Ability",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
       },
       {
         "id": "7b50d19a-4181-4b48-9820-c6988c3f4624",
@@ -2337,18 +2313,6 @@
         "class_name": "Class 7"
       },
       {
-        "id": "88a6ec37-4a62-46a2-b0f5-710791ed0635",
-        "name": "Cubes and Dice",
-        "slug": "cubes-and-dice",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
-      },
-      {
         "id": "3ca03b74-6379-4021-a5c2-6d654e761970",
         "name": "Cubes and Dice",
         "slug": "cubes-and-dice",
@@ -2359,6 +2323,18 @@
         "subject_label": "Class 9 \u00b7 Mental Ability",
         "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
         "class_name": "Class 9"
+      },
+      {
+        "id": "88a6ec37-4a62-46a2-b0f5-710791ed0635",
+        "name": "Cubes and Dice",
+        "slug": "cubes-and-dice",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "c2d3eb7e-fc6b-4ca3-b8f3-435f0f8f1598",
@@ -2409,18 +2385,6 @@
         "class_name": "Class 7"
       },
       {
-        "id": "73db5fc7-78d7-4f46-b385-0b31d5b88465",
-        "name": "Logical Sequence",
-        "slug": "logical-sequence",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
-        "subject_name": "Mental Ability",
-        "subject_label": "Class 6 \u00b7 Mental Ability",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
-      },
-      {
         "id": "54540a2f-dca6-4d65-a044-c5a3d42aa9eb",
         "name": "Logical Sequence",
         "slug": "logical-sequence",
@@ -2431,6 +2395,18 @@
         "subject_label": "Class 7 \u00b7 Mental Ability",
         "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
         "class_name": "Class 7"
+      },
+      {
+        "id": "73db5fc7-78d7-4f46-b385-0b31d5b88465",
+        "name": "Logical Sequence",
+        "slug": "logical-sequence",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "8085446c-5548-4fac-ac16-0db36e278967",
+        "subject_name": "Mental Ability",
+        "subject_label": "Class 6 \u00b7 Mental Ability",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "cc3bda2e-d88d-4f95-8e08-d1d790d95189",
@@ -2673,6 +2649,42 @@
         "class_name": "Class 10"
       },
       {
+        "id": "b17f643e-6ade-4377-90e0-715805e5efbd",
+        "name": "Sets",
+        "slug": "sets",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 8 \u00b7 Olympiad",
+        "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
+        "class_name": "Class 8"
+      },
+      {
+        "id": "0639909c-ef52-415e-b92f-bddd5ec8c03c",
+        "name": "Sets",
+        "slug": "sets",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 7 \u00b7 Olympiad",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
+      },
+      {
+        "id": "5997d491-d78b-4e12-9964-1452e9cfcbe5",
+        "name": "Sets",
+        "slug": "sets",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 6 \u00b7 Olympiad",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
+      },
+      {
         "id": "34153705-b12b-4e72-96b6-feb8344633ce",
         "name": "Sets",
         "slug": "sets",
@@ -2697,9 +2709,9 @@
         "class_name": "Class 10"
       },
       {
-        "id": "5997d491-d78b-4e12-9964-1452e9cfcbe5",
-        "name": "Sets",
-        "slug": "sets",
+        "id": "31a9a41e-2b8b-417f-9c6b-ceb73ef73a8b",
+        "name": "Number Theory",
+        "slug": "number-theory",
         "category_id": null,
         "category_name": null,
         "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
@@ -2709,21 +2721,33 @@
         "class_name": "Class 6"
       },
       {
-        "id": "0639909c-ef52-415e-b92f-bddd5ec8c03c",
-        "name": "Sets",
-        "slug": "sets",
+        "id": "425878f0-859e-434f-8dc2-92a7ce5f2bc4",
+        "name": "Number Theory",
+        "slug": "number-theory",
         "category_id": null,
         "category_name": null,
-        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
+        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
         "subject_name": "Olympiad",
-        "subject_label": "Class 7 \u00b7 Olympiad",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
+        "subject_label": "Class 10 \u00b7 Olympiad",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
       },
       {
-        "id": "b17f643e-6ade-4377-90e0-715805e5efbd",
-        "name": "Sets",
-        "slug": "sets",
+        "id": "ce54bb31-c2dc-4cb7-a809-016cfa6345f0",
+        "name": "Number Theory",
+        "slug": "number-theory",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "b83bdc6e-04da-4e4c-a818-eda5a650b1e7",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 9 \u00b7 Olympiad",
+        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
+        "class_name": "Class 9"
+      },
+      {
+        "id": "51b825a1-38e2-4307-83e2-db0328d3fd32",
+        "name": "Number Theory",
+        "slug": "number-theory",
         "category_id": null,
         "category_name": null,
         "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
@@ -2745,33 +2769,9 @@
         "class_name": "Class 7"
       },
       {
-        "id": "ce54bb31-c2dc-4cb7-a809-016cfa6345f0",
-        "name": "Number Theory",
-        "slug": "number-theory",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "b83bdc6e-04da-4e4c-a818-eda5a650b1e7",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 9 \u00b7 Olympiad",
-        "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
-        "class_name": "Class 9"
-      },
-      {
-        "id": "425878f0-859e-434f-8dc2-92a7ce5f2bc4",
-        "name": "Number Theory",
-        "slug": "number-theory",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 10 \u00b7 Olympiad",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
-        "id": "51b825a1-38e2-4307-83e2-db0328d3fd32",
-        "name": "Number Theory",
-        "slug": "number-theory",
+        "id": "b64a1b5a-4403-4c03-af4b-0f60e1d34b3b",
+        "name": "Polynomials",
+        "slug": "polynomials",
         "category_id": null,
         "category_name": null,
         "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
@@ -2779,42 +2779,6 @@
         "subject_label": "Class 8 \u00b7 Olympiad",
         "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
         "class_name": "Class 8"
-      },
-      {
-        "id": "31a9a41e-2b8b-417f-9c6b-ceb73ef73a8b",
-        "name": "Number Theory",
-        "slug": "number-theory",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 6 \u00b7 Olympiad",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
-      },
-      {
-        "id": "e50ebfb7-0936-4058-983a-cb46539d55b3",
-        "name": "Polynomials",
-        "slug": "polynomials",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 10 \u00b7 Olympiad",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
-        "id": "ffd53468-3b1e-4310-844f-47e19e7de205",
-        "name": "Polynomials",
-        "slug": "polynomials",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 7 \u00b7 Olympiad",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
       },
       {
         "id": "85685d73-dd2d-4f27-9df9-81e80b8bcb7c",
@@ -2841,21 +2805,21 @@
         "class_name": "Class 9"
       },
       {
-        "id": "b64a1b5a-4403-4c03-af4b-0f60e1d34b3b",
+        "id": "ffd53468-3b1e-4310-844f-47e19e7de205",
         "name": "Polynomials",
         "slug": "polynomials",
         "category_id": null,
         "category_name": null,
-        "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
+        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
         "subject_name": "Olympiad",
-        "subject_label": "Class 8 \u00b7 Olympiad",
-        "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
-        "class_name": "Class 8"
+        "subject_label": "Class 7 \u00b7 Olympiad",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
       },
       {
-        "id": "73b4a9aa-ec5b-45a8-888c-c54f70a9b2e4",
-        "name": "Geometry",
-        "slug": "geometry",
+        "id": "e50ebfb7-0936-4058-983a-cb46539d55b3",
+        "name": "Polynomials",
+        "slug": "polynomials",
         "category_id": null,
         "category_name": null,
         "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
@@ -2863,6 +2827,18 @@
         "subject_label": "Class 10 \u00b7 Olympiad",
         "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
         "class_name": "Class 10"
+      },
+      {
+        "id": "9c053382-30f3-4f54-9084-a47d73a27c61",
+        "name": "Geometry",
+        "slug": "geometry",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 6 \u00b7 Olympiad",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "2c1efd6c-9f13-4a65-967d-7a1055d0c8af",
@@ -2877,6 +2853,18 @@
         "class_name": "Class 9"
       },
       {
+        "id": "73b4a9aa-ec5b-45a8-888c-c54f70a9b2e4",
+        "name": "Geometry",
+        "slug": "geometry",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 10 \u00b7 Olympiad",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
+      },
+      {
         "id": "aaf17f09-6944-4eb5-8759-d77960b27096",
         "name": "Geometry",
         "slug": "geometry",
@@ -2887,18 +2875,6 @@
         "subject_label": "Class 8 \u00b7 Olympiad",
         "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
         "class_name": "Class 8"
-      },
-      {
-        "id": "9c053382-30f3-4f54-9084-a47d73a27c61",
-        "name": "Geometry",
-        "slug": "geometry",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 6 \u00b7 Olympiad",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
       },
       {
         "id": "12b3c69d-469d-4699-8526-2523c7f83d32",
@@ -2937,18 +2913,6 @@
         "class_name": "Class 9"
       },
       {
-        "id": "7a5c7113-b9f7-4a53-af32-f4aec769f339",
-        "name": "Trigonometry",
-        "slug": "trigonometry",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 10 \u00b7 Olympiad",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
         "id": "2c500a79-1cab-42b8-bb81-a2367bd093f8",
         "name": "Trigonometry",
         "slug": "trigonometry",
@@ -2973,6 +2937,18 @@
         "class_name": "Class 6"
       },
       {
+        "id": "7a5c7113-b9f7-4a53-af32-f4aec769f339",
+        "name": "Trigonometry",
+        "slug": "trigonometry",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 10 \u00b7 Olympiad",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
+      },
+      {
         "id": "ba6a6d2a-760c-4a43-a695-e68f090b4e6f",
         "name": "Combinatorics",
         "slug": "combinatorics",
@@ -2983,18 +2959,6 @@
         "subject_label": "Class 8 \u00b7 Olympiad",
         "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
         "class_name": "Class 8"
-      },
-      {
-        "id": "b76a478a-4de7-40f0-bc0f-b154a6979865",
-        "name": "Combinatorics",
-        "slug": "combinatorics",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 6 \u00b7 Olympiad",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
       },
       {
         "id": "4b63cc51-3e1e-46b4-9f03-0549be128fe8",
@@ -3009,6 +2973,18 @@
         "class_name": "Class 9"
       },
       {
+        "id": "942fac7e-648c-45ed-bedf-15876d9cf733",
+        "name": "Combinatorics",
+        "slug": "combinatorics",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 7 \u00b7 Olympiad",
+        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
+        "class_name": "Class 7"
+      },
+      {
         "id": "75ff14f2-8467-4951-b60d-897e986f51dc",
         "name": "Combinatorics",
         "slug": "combinatorics",
@@ -3021,9 +2997,21 @@
         "class_name": "Class 10"
       },
       {
-        "id": "942fac7e-648c-45ed-bedf-15876d9cf733",
+        "id": "b76a478a-4de7-40f0-bc0f-b154a6979865",
         "name": "Combinatorics",
         "slug": "combinatorics",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 6 \u00b7 Olympiad",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
+      },
+      {
+        "id": "c266adf8-4995-4c88-bd65-aae1e012b36c",
+        "name": "Sequence and Series",
+        "slug": "sequence-and-series",
         "category_id": null,
         "category_name": null,
         "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
@@ -3031,6 +3019,18 @@
         "subject_label": "Class 7 \u00b7 Olympiad",
         "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
         "class_name": "Class 7"
+      },
+      {
+        "id": "13b3002b-7557-40ff-aa01-631eb443a950",
+        "name": "Sequence and Series",
+        "slug": "sequence-and-series",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 10 \u00b7 Olympiad",
+        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
+        "class_name": "Class 10"
       },
       {
         "id": "354e97fa-e6b3-4916-9304-14f67b635054",
@@ -3057,18 +3057,6 @@
         "class_name": "Class 8"
       },
       {
-        "id": "13b3002b-7557-40ff-aa01-631eb443a950",
-        "name": "Sequence and Series",
-        "slug": "sequence-and-series",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "92da55a9-770d-4d05-b15a-105da7f43290",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 10 \u00b7 Olympiad",
-        "class_id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
-        "class_name": "Class 10"
-      },
-      {
         "id": "dc63fea6-9f8c-417b-b3e4-8c09611e02a8",
         "name": "Sequence and Series",
         "slug": "sequence-and-series",
@@ -3079,30 +3067,6 @@
         "subject_label": "Class 9 \u00b7 Olympiad",
         "class_id": "125be979-21f0-40ad-83cf-b853ab77c2ba",
         "class_name": "Class 9"
-      },
-      {
-        "id": "c266adf8-4995-4c88-bd65-aae1e012b36c",
-        "name": "Sequence and Series",
-        "slug": "sequence-and-series",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "2207181d-5cc6-4ed3-aa83-a4b71c4461cf",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 7 \u00b7 Olympiad",
-        "class_id": "8b95e82e-4692-46f9-8631-42973c35d656",
-        "class_name": "Class 7"
-      },
-      {
-        "id": "9dd33437-2ae3-418d-9bac-3a13a942abde",
-        "name": "Probability",
-        "slug": "probability",
-        "category_id": null,
-        "category_name": null,
-        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
-        "subject_name": "Olympiad",
-        "subject_label": "Class 6 \u00b7 Olympiad",
-        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
-        "class_name": "Class 6"
       },
       {
         "id": "4f70a16e-2e65-47dd-b93c-0210be5929dc",
@@ -3117,6 +3081,18 @@
         "class_name": "Class 10"
       },
       {
+        "id": "8ea24082-3ac5-44c1-98a3-1be5d5c34b82",
+        "name": "Probability",
+        "slug": "probability",
+        "category_id": null,
+        "category_name": null,
+        "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
+        "subject_name": "Olympiad",
+        "subject_label": "Class 8 \u00b7 Olympiad",
+        "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
+        "class_name": "Class 8"
+      },
+      {
         "id": "249fe1b8-8b5b-4480-b699-3b9949205c05",
         "name": "Probability",
         "slug": "probability",
@@ -3129,16 +3105,16 @@
         "class_name": "Class 9"
       },
       {
-        "id": "8ea24082-3ac5-44c1-98a3-1be5d5c34b82",
+        "id": "9dd33437-2ae3-418d-9bac-3a13a942abde",
         "name": "Probability",
         "slug": "probability",
         "category_id": null,
         "category_name": null,
-        "subject_id": "08cd3643-b531-46f8-b357-a19a7d3da4c8",
+        "subject_id": "c11bbb2b-1ebf-4a7a-80e2-0d7db3aaaa4e",
         "subject_name": "Olympiad",
-        "subject_label": "Class 8 \u00b7 Olympiad",
-        "class_id": "45dac5a4-be7e-4f49-94ab-09f018c711b3",
-        "class_name": "Class 8"
+        "subject_label": "Class 6 \u00b7 Olympiad",
+        "class_id": "d09ee638-2d2b-4eb5-a579-be09bfd6cf0f",
+        "class_name": "Class 6"
       },
       {
         "id": "df3e0e64-dfba-4414-9885-cdf7ded6d9b5",
@@ -10124,16 +10100,6 @@
                 "id": "e6749871-2d08-4883-b826-4d559d77243c",
                 "name": "Vector and 3D",
                 "slug": "vector-and-3d"
-              },
-              {
-                "id": "cbd41d29-e528-4751-a1f2-3a1c1c8b896d",
-                "name": "Quartic Equations",
-                "slug": "quartic-equations"
-              },
-              {
-                "id": "b8da2065-0df0-4b44-82fb-44f81efd116d",
-                "name": "Vector & Three Dimensional Geometry",
-                "slug": "vector-three-dimensional-geometry"
               }
             ]
           }
@@ -11529,7 +11495,7 @@
               "id": "33c49222-566c-4c07-80b6-309c00fd09cd",
               "name": "Quadratic Equation",
               "slug": "quadratic-equation",
-              "questions_count": 15
+              "questions_count": 20
             },
             {
               "id": "bdb6bf40-7150-410e-9865-096fc40c4628",
@@ -11572,18 +11538,6 @@
               "name": "Vector and 3D",
               "slug": "vector-and-3d",
               "questions_count": 20
-            },
-            {
-              "id": "cbd41d29-e528-4751-a1f2-3a1c1c8b896d",
-              "name": "Quartic Equations",
-              "slug": "quartic-equations",
-              "questions_count": 5
-            },
-            {
-              "id": "b8da2065-0df0-4b44-82fb-44f81efd116d",
-              "name": "Vector & Three Dimensional Geometry",
-              "slug": "vector-three-dimensional-geometry",
-              "questions_count": 0
             }
           ]
         }
@@ -12573,7 +12527,7 @@
       "id": "f6eb0d33-a546-4b7b-ab5f-90775a0669f9",
       "name": "Class 10",
       "slug": "class-10",
-      "questions_count": 197,
+      "questions_count": 435,
       "subjects": [
         {
           "id": "f9562d4c-62f7-4004-91e3-f87b18d6c5d9",
@@ -12671,49 +12625,49 @@
           "id": "1bbe2183-fc5d-4d22-8e34-10cc036a57f9",
           "name": "Mental Ability",
           "slug": "mental-ability",
-          "questions_count": 197,
+          "questions_count": 435,
           "chapters": [
             {
               "id": "97b2df7f-3d0e-4769-9006-8cdea3588d7d",
               "name": "Number Series",
               "slug": "number-series",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "d8daf812-fbfd-4b92-a8a9-ce2a7102e89d",
               "name": "Alphabetical and Alphanumeric Series",
               "slug": "alphabetical-and-alphanumeric-series",
-              "questions_count": 0
+              "questions_count": 20
             },
             {
               "id": "7672ec8a-54e3-4321-8b09-0d851ca4a9c9",
               "name": "Analogy",
               "slug": "analogy",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "48dde3a9-190a-4069-bc55-ddd63dd47eeb",
               "name": "Classification",
               "slug": "classification",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "fca51f67-db7a-493d-96d8-14a35098772e",
               "name": "Direction Test",
               "slug": "direction-test",
-              "questions_count": 6
+              "questions_count": 20
             },
             {
               "id": "2ca3afda-2298-410a-bc9c-5368f0e964e2",
               "name": "Coding-Decoding",
               "slug": "coding-decoding",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "d7d22f61-3954-41be-a384-b8c504670871",
               "name": "Blood Relation",
               "slug": "blood-relation",
-              "questions_count": 2
+              "questions_count": 20
             },
             {
               "id": "e2b88ad7-08ca-4545-a6cf-8b8d656685de",
@@ -12725,37 +12679,37 @@
               "id": "b37a7d8f-14a9-42b1-afe0-d7bebb3a25be",
               "name": "Syllogism",
               "slug": "syllogism",
-              "questions_count": 0
+              "questions_count": 20
             },
             {
               "id": "979a710d-4ef3-4dd1-ac8c-eb4d2141d483",
               "name": "Mathematical Operations",
               "slug": "mathematical-operations",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "5edf4184-2a7b-45e8-a692-b5f57a089602",
               "name": "Ranking Test",
               "slug": "ranking-test",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "2168e4c4-49bd-4180-bb6d-8fc4f2d6927f",
               "name": "Number and Alphabet Test",
               "slug": "number-and-alphabet-test",
-              "questions_count": 10
+              "questions_count": 20
             },
             {
               "id": "da5890bc-3dd0-4179-9420-2c2941b87ff3",
               "name": "Analytical Reasoning",
               "slug": "analytical-reasoning",
-              "questions_count": 7
+              "questions_count": 20
             },
             {
               "id": "c2d3eb7e-fc6b-4ca3-b8f3-435f0f8f1598",
               "name": "Calendar, Clock and Time",
               "slug": "calendar-clock-and-time",
-              "questions_count": 7
+              "questions_count": 20
             },
             {
               "id": "ab99a972-96e5-41b8-b951-3857e9b1084f",
@@ -12797,43 +12751,43 @@
               "id": "c100f63c-8ee4-4a66-80e6-5719a3146b28",
               "name": "Water Images",
               "slug": "water-images",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "6c3c17da-5420-4719-9a6a-5a2515967761",
               "name": "Mirror Images",
               "slug": "mirror-images",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "c51a3a6a-d5c3-4a5b-9114-c2b7caaf3513",
               "name": "Incomplete Figures",
               "slug": "incomplete-figures",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "a50fb4ce-9063-42b9-9cbd-97e8c12db8c3",
               "name": "Embedded Figures",
               "slug": "embedded-figures",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "efd4581a-cef1-4278-8b91-62ab49da49fd",
               "name": "Transparent Paper Folding",
               "slug": "transparent-paper-folding",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "59d350d0-7c37-4645-8315-6bb81c97ab1f",
               "name": "Paper Folding and Cutting",
               "slug": "paper-folding-and-cutting",
-              "questions_count": 0
+              "questions_count": 10
             },
             {
               "id": "d07b16ea-8bc5-46a7-a494-8e0bf9e81cf5",
               "name": "Non Verbal Reasoning Miscelleneous",
               "slug": "non-verbal-reasoning-miscelleneous",
-              "questions_count": 0
+              "questions_count": 10
             }
           ]
         },

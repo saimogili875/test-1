@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-DE-02",
+  "diagram_metadata": {
+    "chapter": "Differential Equation",
+    "topic": "Slope Field",
+    "description": "Slope field for dy/dx = x + y sampled on a 15×15 grid"
+  },
+  "canvas": { "width": 560, "height": 460, "aspect_ratio": "28:23", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 3,
+    "y_min": -3,
+    "y_max": 3,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "slope_field_1",
+      "type": "slope_field",
+      "geometry": {
+        "expression": "x + y",
+        "independent_variable": "x",
+        "dependent_variable": "y",
+        "x_points": 15,
+        "y_points": 15
+      },
+      "style": { "stroke": "#38bdf8", "stroke_width": 1.5 },
+      "label": "dy/dx = x + y"
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

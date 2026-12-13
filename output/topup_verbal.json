@@ -1,0 +1,4450 @@
+{
+  "topics": [
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 66, 36, 18, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "9",
+              "is_correct": false
+            },
+            {
+              "option_text": "3",
+              "is_correct": false
+            },
+            {
+              "option_text": "6",
+              "is_correct": false
+            },
+            {
+              "option_text": "8",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Each term after the first is the product of the digits of the previous term: $6\\times 6 = 36$, $3\\times 6 = 18$, and $1\\times 8 = 8$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 61, 67, 71, 73, 79, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "81",
+              "is_correct": false
+            },
+            {
+              "option_text": "82",
+              "is_correct": false
+            },
+            {
+              "option_text": "83",
+              "is_correct": true
+            },
+            {
+              "option_text": "85",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "The terms are consecutive prime numbers starting from $61$: $61, 67, 71, 73, 79, 83$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 24, 46, 68, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "801",
+              "is_correct": false
+            },
+            {
+              "option_text": "89",
+              "is_correct": false
+            },
+            {
+              "option_text": "86",
+              "is_correct": false
+            },
+            {
+              "option_text": "810",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Splitting each term into two parts (first digit / remaining part): $2|4 \\to 4|6 \\to 6|8$, increasing each part by $2$ gives $8|10$, so the next term is $810$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 1, 1, 8, 4, 27, 9, 64, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "4",
+              "is_correct": false
+            },
+            {
+              "option_text": "12",
+              "is_correct": false
+            },
+            {
+              "option_text": "19",
+              "is_correct": false
+            },
+            {
+              "option_text": "16",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "There are two alternating series: odd positions are cubes $1^3, 2^3, 3^3, 4^3$ and even positions are squares $1^2, 2^2, 3^2, 4^2$. Thus the missing term is $4^2 = 16$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 4, 3, 16, 9, 64, 27, 256, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "64",
+              "is_correct": false
+            },
+            {
+              "option_text": "81",
+              "is_correct": true
+            },
+            {
+              "option_text": "243",
+              "is_correct": false
+            },
+            {
+              "option_text": "128",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Odd positions follow powers of $4$ ($4^1, 4^2, 4^3, 4^4$) and even positions follow powers of $3$ ($3^1, 3^2, 3^3, 3^4$). Hence the missing term is $3^4 = 81$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 6, 8, 11, ?, 20, 26",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "15",
+              "is_correct": true
+            },
+            {
+              "option_text": "17",
+              "is_correct": false
+            },
+            {
+              "option_text": "21",
+              "is_correct": false
+            },
+            {
+              "option_text": "25",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Successive differences increase by $1$: $+2, +3, +4, +5, +6$. Therefore $11 + 4 = 15$ (and $15 + 5 = 20$)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 12, 17, 22, 27, 32, 37, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "42",
+              "is_correct": true
+            },
+            {
+              "option_text": "40",
+              "is_correct": false
+            },
+            {
+              "option_text": "39",
+              "is_correct": false
+            },
+            {
+              "option_text": "43",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Each term increases by $5$: $37 + 5 = 42$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 5, 11, 25, 55, 117, 243, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "511",
+              "is_correct": false
+            },
+            {
+              "option_text": "499",
+              "is_correct": false
+            },
+            {
+              "option_text": "498",
+              "is_correct": false
+            },
+            {
+              "option_text": "497",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Rule: $\\times 2 + 1$, $\\times 2 + 3$, $\\times 2 + 5$, $\\times 2 + 7$, $\\times 2 + 9$, so the next term is $243\\times 2 + 11 = 497$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 23, 35, 57, 711, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "713",
+              "is_correct": false
+            },
+            {
+              "option_text": "911",
+              "is_correct": false
+            },
+            {
+              "option_text": "913",
+              "is_correct": false
+            },
+            {
+              "option_text": "1113",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Each term concatenates two consecutive prime numbers: $(2,3)\\to 23$, $(3,5)\\to 35$, $(5,7)\\to 57$, $(7,11)\\to 711$, so the next pair is $(11,13)\\to 1113$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 7, 20, 59, 176, 527, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "1580",
+              "is_correct": true
+            },
+            {
+              "option_text": "999",
+              "is_correct": false
+            },
+            {
+              "option_text": "863",
+              "is_correct": false
+            },
+            {
+              "option_text": "1001",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Each term follows $T_{n} = 3T_{n-1} - 1$: $7\\times 3 - 1 = 20$, ..., $527\\times 3 - 1 = 1580$."
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "topic": "Alphabetical and Alphanumeric Series",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the series: AB, BA, ABC, CBA, ABCD, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "BACD",
+              "is_correct": false
+            },
+            {
+              "option_text": "CABD",
+              "is_correct": false
+            },
+            {
+              "option_text": "DBAC",
+              "is_correct": false
+            },
+            {
+              "option_text": "DCBA",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Each block of consecutive letters is followed by its exact reversal: $\\text{AB} \\to \\text{BA}$, $\\text{ABC} \\to \\text{CBA}$, so $\\text{ABCD} \\to \\text{DCBA}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing terms in the series: W, V, T, S, Q, P, N, M, ?, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "I, J",
+              "is_correct": false
+            },
+            {
+              "option_text": "J, I",
+              "is_correct": false
+            },
+            {
+              "option_text": "J, K",
+              "is_correct": false
+            },
+            {
+              "option_text": "K, J",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Positions shift alternately by $-1$ and $-2$: $W(23)\\xrightarrow{-1}V(22)\\xrightarrow{-2}T(20)\\xrightarrow{-1}S(19)\\xrightarrow{-2}Q(17)\\xrightarrow{-1}P(16)\\xrightarrow{-2}N(14)\\xrightarrow{-1}M(13)\\xrightarrow{-2}K(11)\\xrightarrow{-1}J(10)$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing term in the series: AGQ, YEO, WCM, UAK, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "RXH",
+              "is_correct": false
+            },
+            {
+              "option_text": "SYI",
+              "is_correct": true
+            },
+            {
+              "option_text": "SXH",
+              "is_correct": false
+            },
+            {
+              "option_text": "RYE",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Each letter shifts backward by $2$ positions cyclically: $U - 2 = S$, $A - 2 = Y$, $K - 2 = I$, giving $\\text{SYI}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the series: FLP, INS, LPV, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "ORY",
+              "is_correct": true
+            },
+            {
+              "option_text": "UXZ",
+              "is_correct": false
+            },
+            {
+              "option_text": "VXY",
+              "is_correct": false
+            },
+            {
+              "option_text": "SVW",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Each letter shifts forward by $3$: $L + 3 = O$, $P + 3 = R$, $V + 3 = Y$, giving $\\text{ORY}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing letter in the series: Z, U, Q, ?, L",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "I",
+              "is_correct": false
+            },
+            {
+              "option_text": "K",
+              "is_correct": false
+            },
+            {
+              "option_text": "M",
+              "is_correct": false
+            },
+            {
+              "option_text": "N",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Alphabetical positions decrease by $5, 4, 3, 2$: $Z(26) \\to U(21) \\to Q(17) \\to N(14) \\to L(12)$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing pair in the series: CX, FU, IR, ?, OL, RI",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "LO",
+              "is_correct": true
+            },
+            {
+              "option_text": "MN",
+              "is_correct": false
+            },
+            {
+              "option_text": "NO",
+              "is_correct": false
+            },
+            {
+              "option_text": "OP",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "First letters move forward by $3$ ($C, F, I, L, O, R$) while second letters move backward by $3$ ($X, U, R, O, L, I$), giving $\\text{LO}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing pair in the series: AD, EH, IL, ?, QT",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "LM",
+              "is_correct": false
+            },
+            {
+              "option_text": "MN",
+              "is_correct": false
+            },
+            {
+              "option_text": "MP",
+              "is_correct": true
+            },
+            {
+              "option_text": "OM",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Both letters move forward by $4$ positions: $I(9)+4 = M(13)$ and $L(12)+4 = P(16)$, giving $\\text{MP}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing pair in the series: AZ, GT, MN, ?, YB",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "KF",
+              "is_correct": false
+            },
+            {
+              "option_text": "RX",
+              "is_correct": false
+            },
+            {
+              "option_text": "SH",
+              "is_correct": true
+            },
+            {
+              "option_text": "TS",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "First letters increase by $6$ ($A(1), G(7), M(13), S(19), Y(25)$) and second letters decrease by $6$ ($Z(26), T(20), N(14), H(8), B(2)$), giving $\\text{SH}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing pair in the series: EQ, AM, ?, SE, OA",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "VH",
+              "is_correct": false
+            },
+            {
+              "option_text": "VI",
+              "is_correct": false
+            },
+            {
+              "option_text": "WI",
+              "is_correct": true
+            },
+            {
+              "option_text": "UF",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Both letters shift backward by $4$ cyclically: $A(1) - 4 = W(23)$ and $M(13) - 4 = I(9)$, giving $\\text{WI}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing term in the series: MHZ, NIW, OKT, PNQ, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "QRN",
+              "is_correct": true
+            },
+            {
+              "option_text": "QRM",
+              "is_correct": false
+            },
+            {
+              "option_text": "QQN",
+              "is_correct": false
+            },
+            {
+              "option_text": "QRP",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "First letter moves $+1$ ($M, N, O, P, Q$), second letter increases by $+1, +2, +3, +4$ ($H\\to I\\to K\\to N\\to R$), and third letter moves $-3$ ($Z, W, T, Q, N$), giving $\\text{QRN}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing letter in the series: B, G, ?, S, Z",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "U",
+              "is_correct": false
+            },
+            {
+              "option_text": "T",
+              "is_correct": false
+            },
+            {
+              "option_text": "L",
+              "is_correct": true
+            },
+            {
+              "option_text": "W",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "The alphabetical positions follow increments $+5, +5, +7, +7$: $B(2) \\to G(7) \\to L(12) \\to S(19) \\to Z(26)$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Find the missing term in the series: AZY, EYT, ?, OWH, UVA",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "IXN",
+              "is_correct": false
+            },
+            {
+              "option_text": "IXO",
+              "is_correct": true
+            },
+            {
+              "option_text": "HXN",
+              "is_correct": false
+            },
+            {
+              "option_text": "HWO",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "Positions shift as follows: first letter $+4, +4, +6, +6$ ($A, E, I, O, U$); second letter $-1$ ($Z, Y, X, W, V$); third letter $-5, -5, -7, -7$ ($Y, T, O, H, A$). Hence the missing term is $\\text{IXO}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing pair in the series: AZ, ?, FU, JQ",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "DW",
+              "is_correct": false
+            },
+            {
+              "option_text": "CW",
+              "is_correct": false
+            },
+            {
+              "option_text": "DX",
+              "is_correct": false
+            },
+            {
+              "option_text": "CX",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "First letters follow $+2, +3, +4$ ($A\\to C\\to F\\to J$) and second letters follow $-2, -3, -4$ ($Z\\to X\\to U\\to Q$), giving $\\text{CX}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the two missing letters to complete the third term in the series: ABC, BFL, _J_",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "CU",
+              "is_correct": true
+            },
+            {
+              "option_text": "CY",
+              "is_correct": false
+            },
+            {
+              "option_text": "CW",
+              "is_correct": false
+            },
+            {
+              "option_text": "CO",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1014,
+          "solution_text": "First letters shift by $+1$ ($A, B, C$), middle letters by $+4$ ($B, F, J$), and third letters by $+9$ ($C(3), L(12), U(21)$). Thus the missing outer letters are $C$ and $U$ ($\\text{CU}$)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the series: CAT, FDW, IGZ, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "KJA",
+              "is_correct": false
+            },
+            {
+              "option_text": "KTC",
+              "is_correct": false
+            },
+            {
+              "option_text": "LHD",
+              "is_correct": false
+            },
+            {
+              "option_text": "LJC",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1015,
+          "solution_text": "Each letter shifts forward by $3$ cyclically: $I+3=L$, $G+3=J$, and $Z+3=C$, yielding $\\text{LJC}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the series: DEB, EFA, FGZ, GHY, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "HJA",
+              "is_correct": false
+            },
+            {
+              "option_text": "HJW",
+              "is_correct": false
+            },
+            {
+              "option_text": "HIX",
+              "is_correct": true
+            },
+            {
+              "option_text": "HIY",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1016,
+          "solution_text": "First letters advance $+1$ ($D, E, F, G, H$), second letters advance $+1$ ($E, F, G, H, I$), and third letters move $-1$ ($B, A, Z, Y, X$), giving $\\text{HIX}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Find the missing letters in the sequence: pqstwxb _ _ i",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "ce",
+              "is_correct": false
+            },
+            {
+              "option_text": "gh",
+              "is_correct": false
+            },
+            {
+              "option_text": "ch",
+              "is_correct": true
+            },
+            {
+              "option_text": "dh",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1017,
+          "solution_text": "Pairs of consecutive letters are separated by gaps increasing by $1$: $(p,q)$ skip $r$, $(s,t)$ skip $u,v$, $(w,x)$ skip $y,z,a$, $(b,c)$ skip $d,e,f,g$, followed by $(h,i)$. Thus the blanks are $c$ and $h$ ($\\text{ch}$)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the alpha-numeric series: Z26, Y25, W23, T20, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P16",
+              "is_correct": true
+            },
+            {
+              "option_text": "16P",
+              "is_correct": false
+            },
+            {
+              "option_text": "Q16",
+              "is_correct": false
+            },
+            {
+              "option_text": "Q17",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1018,
+          "solution_text": "Letter positions and their numerical values decrease by $1, 2, 3, 4$: $Z(26) \\to Y(25) \\to W(23) \\to T(20) \\to P(16)$, giving $\\text{P16}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the missing term in the alpha-numeric series: A2, D8, G14, J20, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "M24",
+              "is_correct": false
+            },
+            {
+              "option_text": "M26",
+              "is_correct": true
+            },
+            {
+              "option_text": "N26",
+              "is_correct": false
+            },
+            {
+              "option_text": "N28",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1019,
+          "solution_text": "Letters shift by $+3$ ($A, D, G, J, M$) and numbers increase by $+6$ ($2, 8, 14, 20, 26$), giving $\\text{M26}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing term in the alpha-numeric series: V4, S10, P7, M4, ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "I9",
+              "is_correct": false
+            },
+            {
+              "option_text": "J10",
+              "is_correct": false
+            },
+            {
+              "option_text": "J1",
+              "is_correct": true
+            },
+            {
+              "option_text": "I1",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1020,
+          "solution_text": "Letters decrease by $3$ positions each step: $V(22)\\to S(19)\\to P(16)\\to M(13)\\to J(10)$. From the second term onward, the numbers decrease by $3$ ($10\\to 7\\to 4\\to 1$), giving $\\text{J1}$."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "War : Death :: Smoke : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Fire",
+              "is_correct": false
+            },
+            {
+              "option_text": "Coal",
+              "is_correct": false
+            },
+            {
+              "option_text": "Health",
+              "is_correct": false
+            },
+            {
+              "option_text": "Pollution",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "War results in death; similarly, smoke results in pollution."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Grapes : Wine :: Wheat : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Grain",
+              "is_correct": false
+            },
+            {
+              "option_text": "Rice",
+              "is_correct": false
+            },
+            {
+              "option_text": "Bread",
+              "is_correct": true
+            },
+            {
+              "option_text": "Maize",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Wine is made from grapes; similarly, bread is made from wheat."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Newspaper : Editor :: Film : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Actor",
+              "is_correct": false
+            },
+            {
+              "option_text": "Audience",
+              "is_correct": false
+            },
+            {
+              "option_text": "Director",
+              "is_correct": true
+            },
+            {
+              "option_text": "Storywriter",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "An editor oversees the production of a newspaper; similarly, a director oversees the making of a film."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Cobbler : Shoe :: Carpenter : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Furniture",
+              "is_correct": true
+            },
+            {
+              "option_text": "Gold",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wood",
+              "is_correct": false
+            },
+            {
+              "option_text": "Iron",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "A cobbler makes shoes; similarly, a carpenter makes furniture."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Ear : Hear :: Eye : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Man",
+              "is_correct": false
+            },
+            {
+              "option_text": "See",
+              "is_correct": true
+            },
+            {
+              "option_text": "Smell",
+              "is_correct": false
+            },
+            {
+              "option_text": "Head",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "An ear is the sensory organ used to hear; similarly, an eye is the sensory organ used to see."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Book : Library :: Flower : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Petal",
+              "is_correct": false
+            },
+            {
+              "option_text": "Stall",
+              "is_correct": false
+            },
+            {
+              "option_text": "Garland",
+              "is_correct": true
+            },
+            {
+              "option_text": "Decoration",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "A collection of books forms a library; similarly, flowers are grouped together to form a garland."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Crop : Pesticide :: Wound : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Bandage",
+              "is_correct": false
+            },
+            {
+              "option_text": "Antibiotic",
+              "is_correct": false
+            },
+            {
+              "option_text": "Antiseptic",
+              "is_correct": true
+            },
+            {
+              "option_text": "Bleeding",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "A pesticide protects crops from harmful pests and infection; similarly, an antiseptic protects a wound from infection."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Cub : Tiger :: Kitten : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Dog",
+              "is_correct": false
+            },
+            {
+              "option_text": "Elephant",
+              "is_correct": false
+            },
+            {
+              "option_text": "Cat",
+              "is_correct": true
+            },
+            {
+              "option_text": "Fox",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "A cub is the young one of a tiger; similarly, a kitten is the young one of a cat."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Yolk : Egg :: Nucleus : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Electrons",
+              "is_correct": false
+            },
+            {
+              "option_text": "Protons",
+              "is_correct": false
+            },
+            {
+              "option_text": "Neutron",
+              "is_correct": false
+            },
+            {
+              "option_text": "Atom",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "The yolk is the central core of an egg; similarly, the nucleus is the central core of an atom."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "TB : Lungs :: Cataract : ?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Ear",
+              "is_correct": false
+            },
+            {
+              "option_text": "Eye",
+              "is_correct": true
+            },
+            {
+              "option_text": "Skin",
+              "is_correct": false
+            },
+            {
+              "option_text": "Nose",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Tuberculosis (TB) is a disease affecting the lungs; similarly, cataract is a disease affecting the eye."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Tulip, Lotus, Rose, Daisy",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tulip",
+              "is_correct": false
+            },
+            {
+              "option_text": "Lotus",
+              "is_correct": true
+            },
+            {
+              "option_text": "Rose",
+              "is_correct": false
+            },
+            {
+              "option_text": "Daisy",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Lotus grows in water, whereas tulip, rose, and daisy grow on land."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Green, Blue, Black, Yellow",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Green",
+              "is_correct": false
+            },
+            {
+              "option_text": "Blue",
+              "is_correct": false
+            },
+            {
+              "option_text": "Black",
+              "is_correct": true
+            },
+            {
+              "option_text": "Yellow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Green, blue, and yellow are colours of the rainbow spectrum (VIBGYOR), whereas black is not."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Chemistry, Physics, Zoology, Mathematics",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Chemistry",
+              "is_correct": false
+            },
+            {
+              "option_text": "Physics",
+              "is_correct": false
+            },
+            {
+              "option_text": "Zoology",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mathematics",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Chemistry, physics, and zoology are branches of natural science, whereas mathematics is a formal quantitative discipline."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Tiger, Lion, Leopard, Wolf",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tiger",
+              "is_correct": false
+            },
+            {
+              "option_text": "Lion",
+              "is_correct": false
+            },
+            {
+              "option_text": "Leopard",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wolf",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Tiger, lion, and leopard belong to the cat family (Felidae), whereas a wolf belongs to the dog family (Canidae)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Bridge, Ladder, Staircase, Escalator",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Bridge",
+              "is_correct": true
+            },
+            {
+              "option_text": "Ladder",
+              "is_correct": false
+            },
+            {
+              "option_text": "Staircase",
+              "is_correct": false
+            },
+            {
+              "option_text": "Escalator",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "A ladder, staircase, and escalator are used to climb upward or downward vertically, whereas a bridge is used to cross horizontally."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Root, Tree, Leaf, Flower",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Root",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tree",
+              "is_correct": true
+            },
+            {
+              "option_text": "Leaf",
+              "is_correct": false
+            },
+            {
+              "option_text": "Flower",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Root, leaf, and flower are parts of a tree, whereas tree denotes the whole plant."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Triangle, Cube, Circle, Rhombus",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Triangle",
+              "is_correct": false
+            },
+            {
+              "option_text": "Cube",
+              "is_correct": true
+            },
+            {
+              "option_text": "Circle",
+              "is_correct": false
+            },
+            {
+              "option_text": "Rhombus",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Triangle, circle, and rhombus are two-dimensional plane figures, whereas a cube is a three-dimensional solid."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Crocodile, Snake, Lizard, Duck",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Crocodile",
+              "is_correct": false
+            },
+            {
+              "option_text": "Snake",
+              "is_correct": false
+            },
+            {
+              "option_text": "Lizard",
+              "is_correct": false
+            },
+            {
+              "option_text": "Duck",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Crocodile, snake, and lizard are reptiles, whereas a duck is a bird."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: Tonnes, Litres, Grams, Quintals",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tonnes",
+              "is_correct": false
+            },
+            {
+              "option_text": "Litres",
+              "is_correct": true
+            },
+            {
+              "option_text": "Grams",
+              "is_correct": false
+            },
+            {
+              "option_text": "Quintals",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Tonnes, grams, and quintals are units of mass, whereas litres measure volume."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Choose the odd word out: TIN, END, ARM, OWL",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "TIN",
+              "is_correct": true
+            },
+            {
+              "option_text": "END",
+              "is_correct": false
+            },
+            {
+              "option_text": "ARM",
+              "is_correct": false
+            },
+            {
+              "option_text": "OWL",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "END, ARM, and OWL each begin with a vowel, whereas TIN begins with a consonant."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Ruchi started walking towards south for 4 km, then turned to her right and walked 3 km. She again turned right and walked 4 km. At this point she turned left and walked for 2 km. How far and in what direction is she from the starting point?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "5 km : West",
+              "is_correct": true
+            },
+            {
+              "option_text": "3 km : South",
+              "is_correct": false
+            },
+            {
+              "option_text": "2 km : East",
+              "is_correct": false
+            },
+            {
+              "option_text": "1 km : East",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "South $4\\text{ km} \\to$ right (West) $3\\text{ km} \\to$ right (North) $4\\text{ km} \\to$ left (West) $2\\text{ km}$. The South and North $4\\text{ km}$ segments cancel out, leaving her $3 + 2 = 5\\text{ km}$ West of the starting point."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Mr. X went 15 metres to the north. He then turned west and covered 10 metres. He again turned south and covered 5 metres, and then turned east and covered 10 metres. In which direction is he now from his house?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "North",
+              "is_correct": true
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            },
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "West",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "West $10\\text{ m}$ and East $10\\text{ m}$ cancel out horizontally. Net vertical displacement is $15 - 5 = 10\\text{ m}$ North, so he is North of his house."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "At my house I am facing east, then I turn left and walk 10 m. I again turn right and walk 5 m. Again I go 5 m to the south and from there I walk 5 m to the west. In which direction am I from my house?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "West",
+              "is_correct": false
+            },
+            {
+              "option_text": "North",
+              "is_correct": true
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Starting east, turning left goes North $10\\text{ m}$, right goes East $5\\text{ m}$, then South $5\\text{ m}$ and West $5\\text{ m}$. East and West cancel ($5 - 5 = 0$), leaving $10 - 5 = 5\\text{ m}$ North."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "While facing east you turn to your left and walk 10 metres, then turn to your left and walk 10 metres, and now you turn $45^\\circ$ towards your right and walk straight to cover 25 metres. Now in which direction are you from your starting point?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "North-East",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-West",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-East",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-West",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Facing east, left turns lead $10\\text{ m}$ North then $10\\text{ m}$ West (putting you North-West of the start). Turning $45^\\circ$ right from West faces North-West and walking $25\\text{ m}$ keeps you in the North-West direction from the starting point."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If South-East becomes North, North-East becomes West and so on, what will West become?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "North-East",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-East",
+              "is_correct": true
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-West",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "On the compass, moving from South-East to North and from North-East to West each represents a $135^\\circ$ counter-clockwise rotation. Rotating West by $135^\\circ$ counter-clockwise lands on South-East."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Neha started walking and turned left after walking 20 m; she walked 15 m and turned left and then walked 20 m. Now she is in the east direction with respect to her starting point. In which direction did she start walking?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "West",
+              "is_correct": false
+            },
+            {
+              "option_text": "North",
+              "is_correct": false
+            },
+            {
+              "option_text": "South",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Turning left twice reverses her initial direction and brings her back to the perpendicular line $15\\text{ m}$ from the start along the direction of her first left turn. Since that $15\\text{ m}$ displacement is East, her first left turn from the initial direction went East, meaning she started walking South."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "I went 15 m north from my house, then turned south and covered 5 m, and then turned east and covered 10 m. In which direction am I from my house?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "West",
+              "is_correct": false
+            },
+            {
+              "option_text": "North",
+              "is_correct": false
+            },
+            {
+              "option_text": "None of these",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Net North displacement is $15 - 5 = 10\\text{ m}$ and net East displacement is $10\\text{ m}$. Hence I am in the North-East direction, which is not among East, West, or North."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "B is to the South-West of A, C is to the East of B and South-East of A, and D is to the North of C in line with B and A. In which direction of A is D located?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "North",
+              "is_correct": false
+            },
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-East",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-East",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Since $B$ is South-West of $A$ and $D$ lies in line with $B$ and $A$ north of $C$ (which is South-East of $A$), the ray from $B$ through $A$ continues to $D$ in the North-East direction from $A$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "A man is facing south-west. He turns $90^\\circ$ in the clockwise direction, then another $180^\\circ$ in the same direction, and then $225^\\circ$ in the anti-clockwise direction. Which direction is he facing now?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "South",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-west",
+              "is_correct": false
+            },
+            {
+              "option_text": "West",
+              "is_correct": true
+            },
+            {
+              "option_text": "South-west",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Net rotation $= 90^\\circ + 180^\\circ - 225^\\circ = 45^\\circ$ clockwise. Turning $45^\\circ$ clockwise from South-West gives West."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Honey faces towards south. Turning to his left, he walks 20 metres. He then turns to his left and walks 30 metres. Next, he moves 35 metres to his right. He then turns to his right again and walks 55 metres. Finally, he turns to the right and moves 40 metres. In which direction is he now from his starting point?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "South-west",
+              "is_correct": false
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-west",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-east",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "From South: left gives $20\\text{ m}$ East; left gives $30\\text{ m}$ North; right gives $35\\text{ m}$ East; right gives $55\\text{ m}$ South; right gives $40\\text{ m}$ West. Net East $= 20 + 35 - 40 = 15\\text{ m}$ and net North $= 30 - 55 = -25\\text{ m}$ ($25\\text{ m}$ South), so he is South-East of the start."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Neha moved a distance of 90 metres towards the north. She then turned to the left and walked for about 25 metres, turned left again and walked 100 metres. Finally, she turned to the right at an angle of $45^\\circ$. In which direction was she finally moving?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "North-east",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-west",
+              "is_correct": false
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            },
+            {
+              "option_text": "South-west",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "North $\\to$ left (West) $\\to$ left (South). Turning $45^\\circ$ right from South turns toward South-West."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Swapnil walks 12 km towards north. From there he walks 6 km towards south. Then he walks 8 km towards east. How far and in which direction is he with reference to his starting point?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "5 km west",
+              "is_correct": false
+            },
+            {
+              "option_text": "7 km west",
+              "is_correct": false
+            },
+            {
+              "option_text": "7 km east",
+              "is_correct": false
+            },
+            {
+              "option_text": "10 km north-east",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "Net North displacement $= 12 - 6 = 6\\text{ km}$ and East displacement $= 8\\text{ km}$. Straight distance $= \\sqrt{6^2 + 8^2} = 10\\text{ km}$ in the North-East direction."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Amrit left for his office in his car. He drove 15 km towards north and then 10 km towards west. He then turned to the south and covered 5 km. Further he turned to the east and moved 8 km. Finally, he turned right and drove 10 km. How far and in which direction is he from his starting point?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "2 km west",
+              "is_correct": true
+            },
+            {
+              "option_text": "5 km east",
+              "is_correct": false
+            },
+            {
+              "option_text": "3 km north",
+              "is_correct": false
+            },
+            {
+              "option_text": "6 km south",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "Net North-South displacement $= 15 - 5 - 10 = 0\\text{ km}$. Net East-West displacement $= 8 - 10 = -2\\text{ km}$, meaning $2\\text{ km}$ West of the starting point."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If 'north-east' is called 'east', 'south-west' is called 'west', 'south-east' is called 'south' and so on, what will 'north' be called?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "East",
+              "is_correct": false
+            },
+            {
+              "option_text": "North-east",
+              "is_correct": true
+            },
+            {
+              "option_text": "North-west",
+              "is_correct": false
+            },
+            {
+              "option_text": "South",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1014,
+          "solution_text": "Each direction is renamed as the direction $45^\\circ$ clockwise from it (e.g., $\\text{NE} \\to \\text{E}$, $\\text{SW} \\to \\text{W}$, $\\text{SE} \\to \\text{S}$). Hence North is called North-East."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If 42573 stands for WORLD, then 7253 stands for what word?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "DOLR",
+              "is_correct": false
+            },
+            {
+              "option_text": "ROLD",
+              "is_correct": false
+            },
+            {
+              "option_text": "LORD",
+              "is_correct": true
+            },
+            {
+              "option_text": "OLRD",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "From $\\text{WORLD} = 42573$, we get $L=7, O=2, R=5, D=3$. Therefore $7253$ stands for LORD."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If 87654 stands for GREAT, then 754 stands for what word?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "GET",
+              "is_correct": false
+            },
+            {
+              "option_text": "TEA",
+              "is_correct": false
+            },
+            {
+              "option_text": "EAT",
+              "is_correct": false
+            },
+            {
+              "option_text": "RAT",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "From $\\text{GREAT} = 87654$, we get $R=7, A=5, T=4$. Therefore $754$ stands for RAT."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If 75310 stands for SWEAT, then 710 stands for what word?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "SET",
+              "is_correct": false
+            },
+            {
+              "option_text": "SAT",
+              "is_correct": true
+            },
+            {
+              "option_text": "EAT",
+              "is_correct": false
+            },
+            {
+              "option_text": "TEA",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "From $\\text{SWEAT} = 75310$, we get $S=7, A=1, T=0$. Therefore $710$ stands for SAT."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In a certain code, EXPLAINING is written as PXEALNIGNI. How is PRODUCED written in that code?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "ORPDUDEC",
+              "is_correct": false
+            },
+            {
+              "option_text": "ROPUDECD",
+              "is_correct": false
+            },
+            {
+              "option_text": "ORPUDDEC",
+              "is_correct": true
+            },
+            {
+              "option_text": "DORPDECU",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Grouping into blocks and reversing each block ($\\text{EXP}|\\text{LA}|\\text{IN}|\\text{ING} \\to \\text{PXE}|\\text{AL}|\\text{NI}|\\text{GNI}$), applying $(3)(2)(3)$ reversal to PRODUCED gives $\\text{PRO}|\\text{DU}|\\text{CED} \\to \\text{ORP}|\\text{UD}|\\text{DEC} = \\text{ORPUDDEC}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If in a certain language, MYSTIFY is coded as NZTUJGZ, how is NEMESIS coded in that language?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "MDLHRDR",
+              "is_correct": false
+            },
+            {
+              "option_text": "OFNFTJT",
+              "is_correct": true
+            },
+            {
+              "option_text": "ODNHTDR",
+              "is_correct": false
+            },
+            {
+              "option_text": "PGOKUGU",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Each letter is shifted forward by $1$ position ($+1$). Shifting NEMESIS by $+1$ gives OFNFTJT."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In a certain code, 'LOYAL' is coded as 'JOWAJ', then 'PRONE' is coded as:",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "ORMNC",
+              "is_correct": false
+            },
+            {
+              "option_text": "NRMND",
+              "is_correct": false
+            },
+            {
+              "option_text": "QRPNE",
+              "is_correct": false
+            },
+            {
+              "option_text": "NRMNC",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Alternating letters shift by $-2$ and $0$: $L(-2)=J$, $O(0)=O$, $Y(-2)=W$, $A(0)=A$, $L(-2)=J$. Applying $-2, 0, -2, 0, -2$ to PRONE gives NRMNC."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a certain code, 'CLOCK' is written as 'KCOLC'. How is 'STEPS' written in that code?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "SPEST",
+              "is_correct": false
+            },
+            {
+              "option_text": "SPSET",
+              "is_correct": false
+            },
+            {
+              "option_text": "SEPTS",
+              "is_correct": false
+            },
+            {
+              "option_text": "SPETS",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "The letters of the word are written in reverse order. Reversing STEPS gives SPETS."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In a certain code, 'SEQUENCE' is coded as 'HVJFVMXV'. How is 'CHILDREN' coded in that code?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "XSRMWIVM",
+              "is_correct": false
+            },
+            {
+              "option_text": "XSROWIVM",
+              "is_correct": true
+            },
+            {
+              "option_text": "DSROWIUN",
+              "is_correct": false
+            },
+            {
+              "option_text": "MVIWORSX",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Each letter is replaced by its opposite pair in the alphabet ($A\\leftrightarrow Z, B\\leftrightarrow Y, \\dots$, sum of positions $= 27$): $C\\to X, H\\to S, I\\to R, L\\to O, D\\to W, R\\to I, E\\to V, N\\to M$, giving XSROWIVM."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a certain code language, 'TELEPHONE' is written as 'ENOHPELET'. How is 'ALIGATOR' written in that code?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "ROTAGILE",
+              "is_correct": false
+            },
+            {
+              "option_text": "ROTAGILA",
+              "is_correct": true
+            },
+            {
+              "option_text": "ROTEGILA",
+              "is_correct": false
+            },
+            {
+              "option_text": "ROTAGIAL",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "The code reverses the order of all letters in the word. Reversing ALIGATOR gives ROTAGILA."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a certain code language, 'TEACHER' is written as 'VGCEJGT'. How is 'CHILDREN' written in that code?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "EJKNFHTP",
+              "is_correct": false
+            },
+            {
+              "option_text": "EJKNFITP",
+              "is_correct": false
+            },
+            {
+              "option_text": "EJKNEGTP",
+              "is_correct": false
+            },
+            {
+              "option_text": "EJKNFTGP",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Each letter moves forward by $2$ positions ($+2$). Shifting CHILDREN by $+2$ gives EJKNFTGP."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "A man pointing to a photograph says, \"The lady in the photograph is my nephew's maternal grandmother.\" How is the lady in the photograph related to the man's sister who has no other sister or brother?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Cousin",
+              "is_correct": false
+            },
+            {
+              "option_text": "Sister-in-law",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mother",
+              "is_correct": true
+            },
+            {
+              "option_text": "Mother-in-law",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Since the man has only one sister, his nephew is his sister's son. The nephew's maternal grandmother is the mother of the man's sister."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Introducing a man to her husband, a woman said, \"His brother's father is the only son of my grandfather.\" How is the woman related to the man?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Aunt",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mother",
+              "is_correct": false
+            },
+            {
+              "option_text": "Daughter",
+              "is_correct": false
+            },
+            {
+              "option_text": "Sister",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "The only son of the woman's grandfather is her father. Since he is also the man's brother's father, he is the man's father too. Therefore the woman is the man's sister."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If Sunder says that his mother is the only daughter of Mohit's mother, how is Mohit related to Sunder?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Son",
+              "is_correct": false
+            },
+            {
+              "option_text": "Father",
+              "is_correct": false
+            },
+            {
+              "option_text": "Brother",
+              "is_correct": false
+            },
+            {
+              "option_text": "Uncle",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "The only daughter of Mohit's mother is Mohit's sister. Since she is Sunder's mother, Mohit is Sunder's maternal uncle."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Showing a lady in the park, Ramesh said, \"She is the daughter of my grandfather's only son.\" How is Ramesh related to that lady?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Brother",
+              "is_correct": true
+            },
+            {
+              "option_text": "Nephew",
+              "is_correct": false
+            },
+            {
+              "option_text": "Father",
+              "is_correct": false
+            },
+            {
+              "option_text": "Uncle",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Ramesh's grandfather's only son is Ramesh's father, whose daughter is Ramesh's sister. Thus Ramesh is her brother."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "A lady said to a man, \"The daughter of your only sister is the sister of my husband.\" What is the relationship of the man's sister to the lady?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Mother",
+              "is_correct": false
+            },
+            {
+              "option_text": "Sister",
+              "is_correct": false
+            },
+            {
+              "option_text": "Sister-in-law",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mother-in-law",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "The sister of the lady's husband is the daughter of the man's sister, so the man's sister is the mother of the lady's husband—i.e., the lady's mother-in-law."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Deepak is the brother of Ravi. Rekha is the sister of Atul. Ravi is the son of Rekha. How is Deepak related to Rekha?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Son",
+              "is_correct": true
+            },
+            {
+              "option_text": "Brother",
+              "is_correct": false
+            },
+            {
+              "option_text": "Nephew",
+              "is_correct": false
+            },
+            {
+              "option_text": "Father",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Since Ravi is Rekha's son and Deepak is Ravi's brother, Deepak is also the son of Rekha."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P = R + Q$ mean?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P is the aunt of Q",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the daughter of Q",
+              "is_correct": true
+            },
+            {
+              "option_text": "P is the niece of Q",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the sister of Q",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "$P = R$ means $P$ is the sister of $R$, and $R + Q$ means $R$ is the son of $Q$. Therefore $P$ is the daughter of $Q$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P \\times R \\div Q$ mean?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P is the uncle of R",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the father of Q",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the uncle of Q",
+              "is_correct": true
+            },
+            {
+              "option_text": "P is the nephew of Q",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "$P \\times R$ means $P$ is the brother of $R$, and $R \\div Q$ means $R$ is the mother of $Q$. Hence $P$ is the maternal uncle of $Q$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $A + B$ means $A$ is the son of $B$, $A - B$ means $A$ is the wife of $B$, $A \\times B$ means $A$ is the brother of $B$, $A \\div B$ means $A$ is the mother of $B$, and $A = B$ means $A$ is the sister of $B$, what does $P = R \\div Q$ mean?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P is the aunt of Q",
+              "is_correct": true
+            },
+            {
+              "option_text": "P is the sister of Q",
+              "is_correct": false
+            },
+            {
+              "option_text": "Q is the niece of P",
+              "is_correct": false
+            },
+            {
+              "option_text": "Q is the daughter of P",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "$P = R$ means $P$ is the sister of $R$, and $R \\div Q$ means $R$ is the mother of $Q$. Hence $P$ is the maternal aunt of $Q$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Who is the mother of $B$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "D",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "E",
+              "is_correct": false
+            },
+            {
+              "option_text": "A",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Since $B$ is the son of $C$ and $C$ is not the mother, $C$ must be the father. Because $A$ and $C$ are married, $A$ is the mother of $B$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Who is the wife of $E$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "Can't be determined",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "$E$ is the brother of $C$, and the remaining members ($A, B, D, F$) are $C$'s wife and children. No information is given about $E$'s spouse, so it cannot be determined."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "All six members of a family $A, B, C, D, E,$ and $F$ are travelling together. $B$ is the son of $C$, but $C$ is not the mother of $B$. $A$ and $C$ are a married couple. $E$ is the brother of $C$, $D$ is the daughter of $A$, and $F$ is the brother of $B$. Which of the following is a pair of females?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A, E",
+              "is_correct": false
+            },
+            {
+              "option_text": "B, D",
+              "is_correct": false
+            },
+            {
+              "option_text": "D, F",
+              "is_correct": false
+            },
+            {
+              "option_text": "A, D",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "$A$ is the mother (female) and $D$ is the daughter (female), whereas $B, C, E,$ and $F$ are all male."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $A + B$ means $A$ is the daughter of $B$, $A - B$ means $A$ is the husband of $B$, and $A \\times B$ means $A$ is the brother of $B$, which of the following is true if $P \\times Q + R$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P is the brother of R",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the uncle of R",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the son of R",
+              "is_correct": true
+            },
+            {
+              "option_text": "P is the father of R",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "$P \\times Q$ means $P$ is the brother of $Q$, and $Q + R$ means $Q$ is the daughter of $R$. Hence $P$ is the son of $R$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $A + B$ means $A$ is the daughter of $B$, $A - B$ means $A$ is the husband of $B$, and $A \\times B$ means $A$ is the brother of $B$, which of the following is true if $P + Q \\times R$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P is the niece of R",
+              "is_correct": true
+            },
+            {
+              "option_text": "P is the daughter of R",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the cousin of R",
+              "is_correct": false
+            },
+            {
+              "option_text": "P is the daughter-in-law of R",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1014,
+          "solution_text": "$P + Q$ means $P$ is the daughter of $Q$, and $Q \\times R$ means $Q$ is the brother of $R$. Thus $P$ is the niece of $R$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $P + Q$ means $P$ is the husband of $Q$, $P \\div Q$ means $P$ is the sister of $Q$, and $P \\times Q$ means $P$ is the son of $Q$, which expression shows that $A$ is the daughter of $B$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$C \\times B \\div A$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$B \\div C \\times A$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$D \\times B + C \\div A$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$A \\div D \\times B$",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1015,
+          "solution_text": "In $A \\div D \\times B$, $A \\div D$ means $A$ is the sister of $D$, and $D \\times B$ means $D$ is the son of $B$. Hence $A$ is the daughter of $B$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Saraswati and Ashok have two children, Sarita and Sangam. Sangam is married to Preet, who is the son of Yamuna and Paschim. Harsh is the son of Preet. Pragati, who is Preet's sister, is married to Vasant and has two sons, Prashant and Anand. Anand is the grandson of Yamuna and Paschim. How is Vasant related to Paschim?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Son",
+              "is_correct": false
+            },
+            {
+              "option_text": "Brother",
+              "is_correct": false
+            },
+            {
+              "option_text": "Son-in-Law",
+              "is_correct": true
+            },
+            {
+              "option_text": "Father-in-law",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1016,
+          "solution_text": "Pragati is the daughter of Paschim (sister of his son Preet), and Vasant is Pragati's husband. Therefore Vasant is the son-in-law of Paschim."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Saraswati and Ashok have two children, Sarita and Sangam. Sangam is married to Preet, who is the son of Yamuna and Paschim. Harsh is the son of Preet. Pragati, who is Preet's sister, is married to Vasant and has two sons, Prashant and Anand. Anand is the grandson of Yamuna and Paschim. Which of the following statements is definitely true?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Anand is son of Sarita",
+              "is_correct": false
+            },
+            {
+              "option_text": "Yamuna is mother-in-law of Vasant",
+              "is_correct": true
+            },
+            {
+              "option_text": "Harsh is cousin of Pragati",
+              "is_correct": false
+            },
+            {
+              "option_text": "All of these are true",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1017,
+          "solution_text": "Pragati is Yamuna's daughter and is married to Vasant, so Yamuna is definitely Vasant's mother-in-law. Anand is Pragati's son (not Sarita's) and Pragati is Harsh's aunt."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Pointing to a photograph, a woman says, \"The man's son's sister is my mother-in-law.\" How is the woman's husband related to the man in the photograph?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Grandson",
+              "is_correct": true
+            },
+            {
+              "option_text": "Son",
+              "is_correct": false
+            },
+            {
+              "option_text": "Son-in-law",
+              "is_correct": false
+            },
+            {
+              "option_text": "Nephew",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1018,
+          "solution_text": "The man's son's sister is the man's daughter. Since she is the woman's mother-in-law, she is the mother of the woman's husband. Hence the woman's husband is the man's grandson."
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) All painters are spoilt.\n(B) Some writers are painters.\nConclusions:\nI. All spoilt writers are painters.\nII. Some writers are spoilt.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Since some writers are painters and all painters are spoilt, those writers who are painters must be spoilt. Thus only conclusion II follows."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) All men are horses.\n(B) All horses are bananas.\nConclusions:\nI. All men are bananas.\nII. All bananas are men.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Since $\\text{Men} \\subseteq \\text{Horses} \\subseteq \\text{Bananas}$, all men are bananas (I follows), while all bananas need not be men (II does not follow)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) All dogs are monkeys.\n(B) No monkey is a cat.\nConclusions:\nI. No dog is a cat.\nII. No cat is a dog.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Since all dogs are monkeys and monkeys are disjoint from cats, no dog is a cat (I) and equivalently no cat is a dog (II). Both follow."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) All rivers are mountains.\n(B) Some rivers are deserts.\nConclusions:\nI. Some mountains are deserts.\nII. Some deserts are not mountains.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Because some rivers are deserts and every river is a mountain, those rivers are both mountains and deserts, so conclusion I follows. Conclusion II need not hold if all deserts are mountains."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) Some phones are watches.\n(B) All watches are cats.\nConclusions:\nI. All cats are watches.\nII. Some cats are phones.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Since some phones are watches and all watches are cats, there are phones that are cats, so some cats are phones (conclusion II). Conclusion I does not follow."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) Some pots are thin.\n(B) No thin is tall.\nConclusions:\nI. Some pots are tall.\nII. No pots are tall.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Neither 'some pots are tall' nor 'no pots are tall' is forced alone, but together they form a complementary pair, so either I or II follows."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) Some apples are nuts.\n(B) Some nuts are fruits.\nConclusions:\nI. Some apples are fruits.\nII. No fruits are apples.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Neither conclusion follows individually because apples and fruits may or may not overlap, but together 'some are' and 'none are' are complementary, so either I or II follows."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) Some doctors are magicians.\n(B) Some butchers are magicians.\nConclusions:\nI. All magicians are doctors.\nII. Some magicians are butchers.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "From statement (B), converting 'some butchers are magicians' directly yields 'some magicians are butchers' (conclusion II). Conclusion I does not follow."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) All ants are hard working.\n(B) Some ants are lazy.\nConclusions:\nI. All lazy are hard working.\nII. Some hard working are lazy.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Since some ants are lazy and all ants are hard working, those lazy ants are hard working, so some hard working are lazy (II). Conclusion I is too strong."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) Some dogs are geniuses.\n(B) No beetle is a genius.\nConclusions:\nI. Some beetles are dogs.\nII. No beetles are dogs.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "If only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If only conclusion II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "If either I or II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "If both I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Beetles cannot be geniuses, but whether some beetles are non-genius dogs or none are dogs is undetermined; hence complementary pair I and II gives either I or II."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) All cups are cats.\n(B) All cats are tops.\nConclusions:\nI. All cats are cups.\nII. All tops are cats.\nIII. No cups are tops.\nIV. No tops are cups.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only III and IV follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I and II follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "All are correct",
+              "is_correct": false
+            },
+            {
+              "option_text": "None of these",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "The statements imply all cups are tops, so III and IV are false, while reverse universal inclusions I and II do not necessarily follow. Thus none of the listed conclusions follow."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) Some bats are mangoes.\n(B) All mangoes are apples.\nConclusions:\nI. All apples are mangoes.\nII. All bats are apples.\nIII. Some bats are apples.\nIV. Some mangoes are not bats.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only I and II follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only II and III follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only III follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "All conclusions follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "Since some bats are mangoes and all mangoes are apples, some bats must be apples (III). None of I, II, or IV necessarily holds."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) All stars are moons.\n(B) All moons are trees.\nConclusions:\nI. All moons are stars.\nII. All stars are trees.\nIII. All trees are moons.\nIV. Some trees are stars.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only I, III and IV follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I and III follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "All follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only II and IV follow",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "Since $\\text{Stars} \\subseteq \\text{Moons} \\subseteq \\text{Trees}$, all stars are trees (II) and therefore some trees are stars (IV)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) All cups are paper.\n(B) All papers are water.\nConclusions:\nI. All cups are water.\nII. All water are cups.\nIII. Some water are cups.\nIV. Some water are paper.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "All follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I, III and IV follow",
+              "is_correct": true
+            },
+            {
+              "option_text": "Only II, III and IV follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I and IV follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1014,
+          "solution_text": "Since $\\text{Cups} \\subseteq \\text{Paper} \\subseteq \\text{Water}$, I, III, and IV follow, while II ('All water are cups') does not."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) All boxes are balls.\n(B) No ball is a fan.\nConclusions:\nI. No box is a fan.\nII. Some boxes are fans.\nIII. All balls are boxes.\nIV. Some fans are boxes.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only I follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "Only III follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only II and III follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "None of these",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1015,
+          "solution_text": "Every box is a ball, and no ball is a fan, so no box can be a fan (only I follows)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Statements:\n(A) Some pets are reptiles.\n(B) All reptiles are mammals.\nConclusions:\nI. Some pets are not mammals.\nII. Some pets are mammals.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only conclusion I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only conclusion II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "Both conclusions I and II follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Neither I nor II follows",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1016,
+          "solution_text": "Since some pets are reptiles and all reptiles are mammals, those pets must be mammals, so only conclusion II follows."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Statements:\n(A) All computers are machines.\n(B) No computer is a man.\nConclusions:\nI. Some machines are not computers.\nII. No machine is a man.\nIII. Some machines are not men.\nIV. No man is a computer.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only II follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only III and IV follow",
+              "is_correct": true
+            },
+            {
+              "option_text": "Only IV follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I and II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1017,
+          "solution_text": "All computers are machines and none of them are men, so those machines that are computers are not men (III follows). Also 'no computer is a man' converts directly to 'no man is a computer' (IV follows)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Statements:\n(A) No water is black.\n(B) All goods are green.\n(C) All black are goods.\nConclusions:\nI. Some green are not water.\nII. Some green are black.\nIII. Some black are water.\nIV. All black are green.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Both II & IV follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "I, III & IV follow",
+              "is_correct": false
+            },
+            {
+              "option_text": "I, II & IV follow",
+              "is_correct": true
+            },
+            {
+              "option_text": "Either I or II follows",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1018,
+          "solution_text": "Since $\\text{Black} \\subseteq \\text{Goods} \\subseteq \\text{Green}$, all black are green (IV) and some green are black (II). Since no black is water, those green elements that are black are not water (I)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Statements:\n(A) All cats are elephants.\n(B) Some elephants are camels.\n(C) No rabbit is a camel.\nConclusions:\nI. Some elephants are not rabbits.\nII. Some camels are not cats.\nIII. Some rabbits are cats.\nIV. No camel is a rabbit.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only III follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only IV follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only I & IV follow",
+              "is_correct": true
+            },
+            {
+              "option_text": "Both I & II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1019,
+          "solution_text": "From (C), no camel is a rabbit (IV). From (B) and (C), the elephants that are camels cannot be rabbits, so some elephants are not rabbits (I)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Statements:\n(A) All cells are pagers.\n(B) Some pagers are fax.\n(C) All faxes are digital.\nConclusions:\nI. All cells are digital.\nII. Some pagers are digital.\nIII. All digital are pagers.\nIV. No fax is a cell.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only I follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only II follows",
+              "is_correct": true
+            },
+            {
+              "option_text": "Only III follows",
+              "is_correct": false
+            },
+            {
+              "option_text": "Both I & II follow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1020,
+          "solution_text": "From (B) and (C), since some pagers are faxes and all faxes are digital, some pagers must be digital (only II follows)."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $-$ means $\\div$, $+$ means $\\times$, $\\div$ means $-$, and $\\times$ means $+$, then which of the following equations is correct?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$52 \\div 4 + 5 \\times 8 - 2 = 36$",
+              "is_correct": true
+            },
+            {
+              "option_text": "$43 \\times 7 \\div 5 + 4 - 8 = 25$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$36 \\times 4 - 12 + 5 \\div 3 = 420$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$36 - 12 \\times 6 \\div 3 + 4 = 60$",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Substituting the symbols into the first equation gives $52 - 4 \\times 5 + 8 \\div 2 = 52 - 20 + 4 = 36$, which is true."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $+$ stands for 'division', $\\times$ stands for 'addition', $-$ stands for 'multiplication', and $\\div$ stands for 'subtraction', then which of the following equations is correct?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$36 \\times 6 + 7 \\div 2 - 6 = 20$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$36 \\div 6 + 3 \\times 5 - 3 = 45$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$36 + 6 - 3 \\times 5 \\div 3 = 24$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$36 - 6 + 3 \\times 5 \\div 3 = 74$",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Substituting the symbols into the fourth equation gives $36 \\times 6 \\div 3 + 5 - 3 = 72 + 5 - 3 = 74$, which is true."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Two signs in the equation $5 \\div 4 \\times 3 - 2 + 1 = 15$ have been interchanged. Which pair of signs should be swapped to make the equation correct?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$+$ and $-$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$+$ and $\\div$",
+              "is_correct": true
+            },
+            {
+              "option_text": "$\\div$ and $\\times$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$\\times$ and $\\div$",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Interchanging $+$ and $\\div$ gives $5 + 4 \\times 3 - 2 \\div 1 = 5 + 12 - 2 = 15$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Two signs in the equation $3 \\times 4 \\div 2 - 6 + 1 = 11$ have been interchanged. Which pair of signs should be swapped to make the equation correct?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$\\times$ and $+$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$\\div$ and $-$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$\\times$ and $\\div$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$-$ and $+$",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Interchanging $-$ and $+$ gives $3 \\times 4 \\div 2 + 6 - 1 = 6 + 6 - 1 = 11$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the equation $36 \\div 2 + 36 \\div 6 - 2 \\times 1 = 14$, two signs need to be interchanged to make it correct. Choose the correct pair of signs.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$+$ and $-$",
+              "is_correct": true
+            },
+            {
+              "option_text": "$\\div$ and $\\times$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$+$ and $\\times$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$-$ and $\\div$",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Interchanging $+$ and $-$ gives $36 \\div 2 - 36 \\div 6 + 2 \\times 1 = 18 - 6 + 2 = 14$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $*$ means $+$, $\\#$ means $-$, $@$ means $=$, $\\$$ means $\\times$, and $\\&$ means $\\div$, then which of the following statements is true?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$(7 \\# 2) \\& 5 @ 10 \\$ 1$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$(81 \\# 80) * 2 \\& 3 * 4 @ 3$",
+              "is_correct": false
+            },
+            {
+              "option_text": "$(70 \\& 10) * 3 \\# 5 @ 10 \\# 5$",
+              "is_correct": true
+            },
+            {
+              "option_text": "$(12 \\& 3) \\# 12 \\$ 5 @ 76 \\$ 1$",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Evaluating the third option: $(70 \\div 10) + 3 - 5 = 7 + 3 - 5 = 5$, and the right-hand side is $10 - 5 = 5$. Thus $5 = 5$ is true."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If $'0'$ stands for 'multiply and halve' and $*$ stands for 'add and double the sum', then what is the value of $(3 * 1) * (3 \\text{ '0' } 4)$?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "28",
+              "is_correct": true
+            },
+            {
+              "option_text": "30",
+              "is_correct": false
+            },
+            {
+              "option_text": "31",
+              "is_correct": false
+            },
+            {
+              "option_text": "32",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Evaluating left to right: $3 * 1 = 2(3 + 1) = 8$, and $3 \\text{ '0' } 4 = \\frac{3\\times 4}{2} = 6$. Then $8 * 6 = 2(8 + 6) = 28$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If $+$ means $\\times$, $\\div$ means $-$, $-$ means $\\div$, and $\\times$ means $+$, then find the value of $123 - 41 + 4 \\times 13 \\div 5$.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "10",
+              "is_correct": false
+            },
+            {
+              "option_text": "20",
+              "is_correct": true
+            },
+            {
+              "option_text": "15",
+              "is_correct": false
+            },
+            {
+              "option_text": "17",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Replacing the symbols gives $123 \\div 41 \\times 4 + 13 - 5 = 3 \\times 4 + 13 - 5 = 12 + 13 - 5 = 20$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If $+$ means $\\times$, $\\div$ means $-$, $-$ means $\\div$, and $\\times$ means $+$, then find the value of $2 + 2^2 - 2 \\times 2^2 \\div 2$.",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "6",
+              "is_correct": true
+            },
+            {
+              "option_text": "8",
+              "is_correct": false
+            },
+            {
+              "option_text": "10",
+              "is_correct": false
+            },
+            {
+              "option_text": "5",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Replacing the symbols gives $2 \\times 4 \\div 2 + 4 - 2 = 4 + 4 - 2 = 6$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Using the symbol meanings: $A \\$ B$ means '$A$ is greater than $B$', $A @ B$ means '$A$ is either greater than or equal to $B$', $A = B$ means '$A$ is equal to $B$', $A \\# B$ means '$A$ is either smaller than or equal to $B$', and $A < B$ means '$A$ is smaller than $B$':\nStatements: $P @ Q$, $M \\# N$, $N = Q$\nConclusions: I. $P \\$ M$   II. $N \\# P$\nWhich conclusion follows?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Only I is true",
+              "is_correct": false
+            },
+            {
+              "option_text": "Only II is true",
+              "is_correct": true
+            },
+            {
+              "option_text": "Both I and II are true",
+              "is_correct": false
+            },
+            {
+              "option_text": "Neither I nor II is true",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Translating the statements gives $P \\ge Q = N \\ge M$. Conclusion I ($P > M$) is not always true since all four could be equal, whereas Conclusion II ($N \\le P$) always holds because $P \\ge Q = N$."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Ram and Shyam are ranked 13th and 14th respectively from the first in a class of 23. What are their ranks from the last respectively?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "10th ; 11th",
+              "is_correct": false
+            },
+            {
+              "option_text": "11th ; 12th",
+              "is_correct": false
+            },
+            {
+              "option_text": "11th ; 10th",
+              "is_correct": true
+            },
+            {
+              "option_text": "9th ; 10th",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Rank from the last $= \\text{Total} - \\text{Rank from first} + 1$. Thus Ram's rank $= 23 - 13 + 1 = 11\\text{th}$ and Shyam's rank $= 23 - 14 + 1 = 10\\text{th}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If you take the 21st letter from the end of the English alphabet and the 20th letter from the beginning, which letter will appear exactly in the middle of the segment of letters between them (inclusive)?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "N",
+              "is_correct": false
+            },
+            {
+              "option_text": "L",
+              "is_correct": false
+            },
+            {
+              "option_text": "K",
+              "is_correct": false
+            },
+            {
+              "option_text": "M",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "The 21st letter from the end ($Z$) is $26 - 21 + 1 = 6\\text{th}$ from $A$ ($F$), and the 20th letter from $A$ is $T$. The middle position between $6$ and $20$ is $\\frac{6+20}{2} = 13$, which is $M$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a line of boys, Mayank is 12th from the left and Rajesh is 14th from the right. If there are 5 boys between them (without overlapping), how many boys are there in the line?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "29",
+              "is_correct": false
+            },
+            {
+              "option_text": "32",
+              "is_correct": false
+            },
+            {
+              "option_text": "30",
+              "is_correct": false
+            },
+            {
+              "option_text": "31",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "With no overlap, total boys $= 12 + 14 + 5 = 31$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In a row, Rohan's rank is 17th from the left and Raj's rank is 10th from the right. If there are 5 students sitting between them, what is the total strength of the row?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "33",
+              "is_correct": false
+            },
+            {
+              "option_text": "32",
+              "is_correct": false
+            },
+            {
+              "option_text": "20",
+              "is_correct": false
+            },
+            {
+              "option_text": "Either 32 or 20",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Without overlap, strength $= 17 + 10 + 5 = 32$. With overlap, minimum strength $= 17 + 10 - 5 - 2 = 20$. Hence it can be either $32$ or $20$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Roshan ranked 11th from the top and 31st from the bottom in a class. How many students are there in the class?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "42",
+              "is_correct": false
+            },
+            {
+              "option_text": "43",
+              "is_correct": false
+            },
+            {
+              "option_text": "41",
+              "is_correct": true
+            },
+            {
+              "option_text": "40",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Total students $= 11 + 31 - 1 = 41$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a row of boys, Suresh is 7th from the left and Rohit is 12th from the right. If they interchange their positions, Suresh becomes 22nd from the left. How many boys are there in the row?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "19",
+              "is_correct": false
+            },
+            {
+              "option_text": "31",
+              "is_correct": false
+            },
+            {
+              "option_text": "33",
+              "is_correct": true
+            },
+            {
+              "option_text": "35",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Suresh's new position ($22\\text{nd}$ from the left) equals Rohit's original position ($12\\text{th}$ from the right), so total boys $= 22 + 12 - 1 = 33$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a row of trees, a banyan tree is 19th from either end of the row. How many trees are there in the row?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "36",
+              "is_correct": false
+            },
+            {
+              "option_text": "37",
+              "is_correct": true
+            },
+            {
+              "option_text": "38",
+              "is_correct": false
+            },
+            {
+              "option_text": "39",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Total trees in the row $= 19 + 19 - 1 = 37$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a row of boys facing North, Amit is 16th from the left end and Vikas is 18th from the right end. If there are 4 boys sitting between them, what is the maximum number of boys in the row?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "34",
+              "is_correct": false
+            },
+            {
+              "option_text": "38",
+              "is_correct": true
+            },
+            {
+              "option_text": "30",
+              "is_correct": false
+            },
+            {
+              "option_text": "36",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Maximum strength occurs when they do not overlap: $16 + 18 + 4 = 38$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a row of students, Priya is 15th from the front and Karan is 20th from the back. If they interchange their positions, Karan becomes 27th from the back. How many students are there in the row?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "39",
+              "is_correct": false
+            },
+            {
+              "option_text": "41",
+              "is_correct": true
+            },
+            {
+              "option_text": "42",
+              "is_correct": false
+            },
+            {
+              "option_text": "43",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Karan's new position ($27\\text{th}$ from the back) was Priya's original position ($15\\text{th}$ from the front), so total students $= 15 + 27 - 1 = 41$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In a class of 45 students, Rekha's rank from the top is 18th and Mohan is 7 ranks below Rekha. What is Mohan's rank from the bottom?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "20th",
+              "is_correct": false
+            },
+            {
+              "option_text": "21st",
+              "is_correct": true
+            },
+            {
+              "option_text": "22nd",
+              "is_correct": false
+            },
+            {
+              "option_text": "23rd",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Mohan's rank from the top is $18 + 7 = 25\\text{th}$. Therefore his rank from the bottom $= 45 - 25 + 1 = 21\\text{st}$."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Arrange the given words in alphabetical order and choose the one that comes second: Music, Milk, Motel, Monster",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Music",
+              "is_correct": false
+            },
+            {
+              "option_text": "Milk",
+              "is_correct": false
+            },
+            {
+              "option_text": "Motel",
+              "is_correct": false
+            },
+            {
+              "option_text": "Monster",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Alphabetical order is Milk, Monster, Motel, Music; hence Monster comes second."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Arrange the given words in alphabetical order and choose the one that comes last: Write, Wrinkle, Wretch, Worth",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Write",
+              "is_correct": true
+            },
+            {
+              "option_text": "Wrinkle",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wretch",
+              "is_correct": false
+            },
+            {
+              "option_text": "Worth",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Alphabetical order is Worth, Wretch, Wrinkle, Write; hence Write comes last."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the word that cannot be formed using only the letters of the given word: REFRIGERATE",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "REFER",
+              "is_correct": false
+            },
+            {
+              "option_text": "FREE",
+              "is_correct": false
+            },
+            {
+              "option_text": "REGENERATE",
+              "is_correct": true
+            },
+            {
+              "option_text": "REGRET",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "The word REGENERATE requires the letter $N$, which does not appear in REFRIGERATE."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the word that cannot be formed using only the letters of the given word: INTERNATIONAL",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "LATTER",
+              "is_correct": false
+            },
+            {
+              "option_text": "TERMINAL",
+              "is_correct": true
+            },
+            {
+              "option_text": "RATIONALE",
+              "is_correct": false
+            },
+            {
+              "option_text": "ORIENTAL",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "The word TERMINAL requires the letter $M$, which does not appear in INTERNATIONAL."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Find the word that cannot be formed using only the letters of the given word: REPRESENTATIVES",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "PRESENT",
+              "is_correct": false
+            },
+            {
+              "option_text": "REPORT",
+              "is_correct": true
+            },
+            {
+              "option_text": "SENT",
+              "is_correct": false
+            },
+            {
+              "option_text": "NATIVE",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "The word REPORT requires the letter $O$, which does not appear in REPRESENTATIVES."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "If it is possible to form a meaningful word using the 1st, 4th, 7th, and 10th letters of the word 'SUPERFLOUS', find the first letter of that word (otherwise choose N).",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "S",
+              "is_correct": false
+            },
+            {
+              "option_text": "O",
+              "is_correct": false
+            },
+            {
+              "option_text": "L",
+              "is_correct": true
+            },
+            {
+              "option_text": "N",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "The 1st, 4th, 7th, and 10th letters of 'SUPERFLOUS' are $S, E, L,$ and $S$. These form the word LESS, whose first letter is $L$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Considering the English alphabet from A to Z, which letter is 4th to the left of the letter that is 6th to the right of I?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "J",
+              "is_correct": false
+            },
+            {
+              "option_text": "K",
+              "is_correct": true
+            },
+            {
+              "option_text": "G",
+              "is_correct": false
+            },
+            {
+              "option_text": "L",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Moving $6$ right from $I(9)$ reaches $O(15)$, and moving $4$ left from $O(15)$ reaches position $11$, which is $K$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Considering the English alphabet from A to Z, which letter is 6th to the right of the letter that is 10th to the left of R?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "N",
+              "is_correct": true
+            },
+            {
+              "option_text": "V",
+              "is_correct": false
+            },
+            {
+              "option_text": "M",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Moving $10$ left from $R(18)$ reaches $H(8)$, and moving $6$ right from $H(8)$ reaches position $14$, which is $N$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Considering the English alphabet from A to Z, which letter is 4th to the right of the letter that is 7th to the right of H?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "K",
+              "is_correct": false
+            },
+            {
+              "option_text": "R",
+              "is_correct": false
+            },
+            {
+              "option_text": "E",
+              "is_correct": false
+            },
+            {
+              "option_text": "S",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Total shift to the right of $H(8)$ is $7 + 4 = 11$, giving position $8 + 11 = 19$, which is $S$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Considering all letters of the English alphabet written in reverse order from Z to A (Z on the left, A on the right), what is the 7th letter to the left of the letter which is 7th to the left of J?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Y",
+              "is_correct": false
+            },
+            {
+              "option_text": "X",
+              "is_correct": true
+            },
+            {
+              "option_text": "J",
+              "is_correct": false
+            },
+            {
+              "option_text": "W",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "In reverse order ($Z$ left to $A$ right), moving left increases the normal A–Z position. Shifting $7 + 7 = 14$ steps left from $J(10)$ reaches position $10 + 14 = 24$ from $A$, which is $X$."
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Six students A, B, C, D, E, and F are sitting in a field. A and B are from Delhi while the rest are from Bengaluru. D and F are tall while others are short. A, C, and D are girls while others are boys. Which is the tall girl from Bengaluru?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "D",
+              "is_correct": true
+            },
+            {
+              "option_text": "E",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "From Bengaluru: $C, D, E, F$. Tall among them: $D, F$. Girls among $C, D$: only $D$. Thus $D$ is the tall girl from Bengaluru."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Five persons A, B, C, D, and E are sitting in a row facing you such that (with respect to you) D is on the left of C and B is on the right of E. A is on the right of C and B is on the left of D. Who is sitting in the centre?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A",
+              "is_correct": false
+            },
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "D",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Ordering left-to-right from your viewpoint: $B$ is right of $E$ ($E, B$), $B$ is left of $D$ ($E, B, D$), $D$ is left of $C$ ($E, B, D, C$), and $A$ is right of $C$ ($E, B, D, C, A$). Hence $D$ is in the centre."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Mr. A, Miss B, Mr. C, and Miss D are sitting around a square table discussing their trades: (i) Mr. A sits opposite the cook; (ii) Miss B sits to the right of the barber; (iii) the washerman sits on the left of the tailor; (iv) Miss D sits opposite Mr. C. What are the trades of A and B respectively?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tailor and barber",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tailor and cook",
+              "is_correct": true
+            },
+            {
+              "option_text": "Barber and cook",
+              "is_correct": false
+            },
+            {
+              "option_text": "Washerman and cook",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Since $C$ and $D$ sit opposite each other, $A$ and $B$ must sit opposite each other; by (i), $B$ is the cook. By (ii), the barber sits to the left of $B$, so the remaining seat (to $B$'s right) is the washerman, who sits left of the tailor by (iii)—making $A$ the tailor. Thus $A$ is the tailor and $B$ is the cook."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "A, B, C, D, E, and F, not necessarily in that order, are sitting on six chairs regularly placed around a round table. A is between D and F, C is opposite D, and D and E are not on neighbouring chairs. Which of the following pairs must be sitting on neighbouring chairs?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A and B",
+              "is_correct": false
+            },
+            {
+              "option_text": "A and C",
+              "is_correct": false
+            },
+            {
+              "option_text": "B and F",
+              "is_correct": false
+            },
+            {
+              "option_text": "C and E",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Place $D$ opposite $C$. Since $A$ is between $D$ and $F$, $A$ is adjacent to $D$, leaving the other neighbour of $D$ to $B$ (since $D$ and $E$ are not adjacent). Thus $E$ must sit next to $C$ (and $F$), so $C$ and $E$ sit on neighbouring chairs."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Shekhar is taller than Kunal. Atul is taller than Pawan but not as tall as Kunal. Prashant is taller than Shekhar. Who among them is the shortest?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Pawan",
+              "is_correct": true
+            },
+            {
+              "option_text": "Kunal",
+              "is_correct": false
+            },
+            {
+              "option_text": "Shekhar",
+              "is_correct": false
+            },
+            {
+              "option_text": "Atul",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Combining the comparisons gives $\\text{Prashant} > \\text{Shekhar} > \\text{Kunal} > \\text{Atul} > \\text{Pawan}$, so Pawan is the shortest."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Compare the knowledge of X, Y, Z, A, B, and C: (a) X knows more than A; (b) Y knows as much as B; (c) Z knows less than C; (d) A knows more than Y; (e) B knows more than C. Who is the most knowledgeable person?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "X",
+              "is_correct": true
+            },
+            {
+              "option_text": "Y",
+              "is_correct": false
+            },
+            {
+              "option_text": "A",
+              "is_correct": false
+            },
+            {
+              "option_text": "C",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Ordering from most to least knowledgeable gives $X > A > Y = B > C > Z$. Hence $X$ knows the most."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "There are five different houses A to E in a row. A is to the right of B, and E is to the left of C and right of A. B is to the right of D. Which house is in the middle?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A",
+              "is_correct": true
+            },
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "D",
+              "is_correct": false
+            },
+            {
+              "option_text": "E",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Placing them from left to right gives $D, B, A, E, C$. Therefore house $A$ is in the middle."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If $A * B$ means $A$ and $B$ are of the same age, $A - B$ means $B$ is younger than $A$, and $A + B$ means $A$ is younger than $B$, then what does $\\text{Sachin} * \\text{Madan} - \\text{Reena}$ mean?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Reena is the youngest",
+              "is_correct": true
+            },
+            {
+              "option_text": "Reena is the oldest",
+              "is_correct": false
+            },
+            {
+              "option_text": "Madan is younger than Reena",
+              "is_correct": false
+            },
+            {
+              "option_text": "None of these",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "From $\\text{Sachin} * \\text{Madan}$, Sachin and Madan are the same age. From $\\text{Madan} - \\text{Reena}$, Reena is younger than Madan. Hence Reena is the youngest."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Five people sit in a row in front of a camera. Mr. X is on the left of the person sitting in the centre, and on the right of Mr. Y. Mr. P is on the right of Mr. Z, and Mr. R is on the right of Mr. P. Mr. R is the second person from the person sitting in the centre. Who is sitting in the centre?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Mr. X",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mr. Y",
+              "is_correct": false
+            },
+            {
+              "option_text": "Mr. Z",
+              "is_correct": true
+            },
+            {
+              "option_text": "Mr. R",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Left-to-right positions: $Y$ is position $1$, $X$ is position $2$ (left of centre), and $P$ is left of $R$ ($4$ and $5$), leaving Mr. $Z$ in the centre (position $3$)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "A group of eight members sits in a circle. D is between A and F and is opposite G. E is to the right of A and to the left of C, whose right-hand neighbour is G. B enjoys having H to his left. Which member is diagonally opposite A?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "G",
+              "is_correct": false
+            },
+            {
+              "option_text": "H",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Placing seats $1$–$8$ counter-clockwise (facing the centre): $A(1), E(2), C(3), G(4), D(8)$ (opposite $G(4)$), $F(7)$ (with $D$ between $A$ and $F$). Since $B$ has $H$ on his left (clockwise side), $H = 5$ and $B = 6$. Thus $H(5)$ sits diagonally opposite $A(1)$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In a march-past, seven persons are standing in a row. Q is standing left of R and right of P. O is standing right of N and left of P. Similarly, S is standing right of R and left of T. Who is standing in the middle?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "P",
+              "is_correct": false
+            },
+            {
+              "option_text": "Q",
+              "is_correct": true
+            },
+            {
+              "option_text": "R",
+              "is_correct": false
+            },
+            {
+              "option_text": "O",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "Arranging left to right gives $N, O, P, Q, R, S, T$, so $Q$ is standing in the middle."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Hitesh is richer than Jaya, whereas Mohan is richer than Pritam. Lalit is as rich as Jaya. Amit is richer than Hitesh. Which conclusion definitely follows?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Amit is poorer than Pritam",
+              "is_correct": false
+            },
+            {
+              "option_text": "Amit is richer than Mohan",
+              "is_correct": false
+            },
+            {
+              "option_text": "Lalit is poorer than Hitesh",
+              "is_correct": true
+            },
+            {
+              "option_text": "Lalit is richer than Pritam",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "Since Hitesh is richer than Jaya and Lalit is as rich as Jaya, Lalit is definitely poorer than Hitesh."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "A is elder than B, while C and D are elder than E, who lies between A and C. If C is elder than B, which statement is necessarily true?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "A is elder to C",
+              "is_correct": false
+            },
+            {
+              "option_text": "C is elder to D",
+              "is_correct": false
+            },
+            {
+              "option_text": "D is elder to C",
+              "is_correct": false
+            },
+            {
+              "option_text": "E is elder to B",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "Since $C$ is elder than $E$, and $E$ lies between $A$ and $C$ (so $C > E > A$), while $A > B$, it follows that $E > B$."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the day before yesterday was Saturday, what will be the day after tomorrow?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Friday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Saturday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": true
+            },
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Day before yesterday = Saturday $\\implies$ today = Monday $\\implies$ day after tomorrow = Wednesday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the day before yesterday was Thursday, when will Sunday be?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Today",
+              "is_correct": false
+            },
+            {
+              "option_text": "Two days after today",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tomorrow",
+              "is_correct": true
+            },
+            {
+              "option_text": "Day after tomorrow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Day before yesterday = Thursday $\\implies$ today = Saturday, so Sunday is tomorrow."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the day before yesterday was Friday, when will Sunday be?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tomorrow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Day after tomorrow",
+              "is_correct": false
+            },
+            {
+              "option_text": "Today",
+              "is_correct": true
+            },
+            {
+              "option_text": "Two days after tomorrow",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Day before yesterday = Friday $\\implies$ today = Sunday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the third day of a month is Monday, which day will fall on the 5th day from the 21st of that month?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": true
+            },
+            {
+              "option_text": "Thursday",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "The 5th day from the 21st is the 26th ($21 + 5 = 26$). From the 3rd to the 26th is $23$ days, and $23 \\equiv 2 \\pmod 7$. Two days after Monday is Wednesday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the seventh day of a month is 3 days earlier than Friday, which day will fall on the nineteenth day of that month?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": true
+            },
+            {
+              "option_text": "Sunday",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Three days earlier than Friday is Tuesday, so the 7th is Tuesday. From the 7th to the 19th is $12$ days ($12 \\equiv 5 \\pmod 7$). Five days after Tuesday is Sunday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "A bus for Delhi leaves every 30 minutes from a bus stand. An enquiry clerk told a passenger that the bus had already left 10 minutes ago and the next bus will leave at 9:35 am. At what time did the enquiry clerk give this information?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "9:10 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "9:15 am",
+              "is_correct": true
+            },
+            {
+              "option_text": "8:55 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "9:08 am",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "The previous bus left $30$ minutes before 9:35 am, i.e., at 9:05 am. Since it left $10$ minutes before the clerk spoke, the time was $9:05 + 10\\text{ min} = 9:15\\text{ am}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "A monkey climbs 5 metres at the beginning of each minute and slips back 2 metres in the next minute before starting to climb again. If it starts ascending at 8:00 am, at what time will it first touch a flag 17 metres above the ground?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "8:10:40 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "8:06 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "8:09 am",
+              "is_correct": true
+            },
+            {
+              "option_text": "8:12 am",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Each 2-minute cycle yields a net climb of $5 - 2 = 3\\text{ m}$. After $4$ cycles ($8$ minutes, at 8:08 am), the monkey is at $4 \\times 3 = 12\\text{ m}$. In the 9th minute, it climbs $5\\text{ m}$ to reach $12 + 5 = 17\\text{ m}$ by 8:09 am."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Manish left home for the bus stop 15 minutes earlier than usual. It takes 10 minutes to reach the bus stop, and he arrived there at 8:40 am. At what time does he usually leave home for the bus stop?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "8:30 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "8:40 am",
+              "is_correct": false
+            },
+            {
+              "option_text": "8:45 am",
+              "is_correct": true
+            },
+            {
+              "option_text": "Data is insufficient",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Arriving at 8:40 am after a $10$-minute walk means he left home at 8:30 am. Since that was $15$ minutes earlier than usual, he usually leaves at $8:30 + 15\\text{ min} = 8:45\\text{ am}$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "If the third day of a month is Monday, which day will fall on the fourth day from the 21st of that month?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tuesday",
+              "is_correct": true
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Friday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "The 4th day from the 21st is the 25th ($21 + 4 = 25$). From the 3rd to the 25th is $22$ days ($22 \\equiv 1 \\pmod 7$). One day after Monday is Tuesday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Sarika was born on 18th November 1986, and Shiny was born 7 days before Sarika. If Children's Day (14th November) of that year fell on Sunday, on which day was Shiny's birthday?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Friday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Thursday",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Since 14th November was Sunday, 18th November ($+4$ days) was Thursday. Because Shiny was born exactly $7$ days ($1$ full week) earlier, Shiny's birthday was also on Thursday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "What was the day of the week on 15th August 1947?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Friday",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1011,
+          "solution_text": "Total odd days up to 15 Aug 1947: $1600$ ($0$) + $300$ ($1$) + $46$ yrs ($11$ leap + $35$ ordinary $= 57 \\equiv 1$) + Jan–Aug 15 ($3+0+3+2+3+2+3+15 = 31 \\equiv 3$). Total $= 0 + 1 + 1 + 3 = 5$, which corresponds to Friday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "What day of the week will 1st March 2018 fall on?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "Tuesday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Monday",
+              "is_correct": false
+            },
+            {
+              "option_text": "Thursday",
+              "is_correct": true
+            },
+            {
+              "option_text": "Wednesday",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1012,
+          "solution_text": "Counting odd days up to 1 Mar 2018: $2000$ ($0$) + $17$ yrs ($4$ leap + $13$ ordinary $= 21 \\equiv 0$) + Jan ($3$) + Feb ($0$) + $1$ day $= 4$, which corresponds to Thursday."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "At what time between 9 and 10 o'clock will the hands of a clock be in the same straight line but opposite (not together)?",
+          "question_image": null,
+          "options": [
+            {
+              "option_text": "$15\\frac{4}{11}$ minutes past 9",
+              "is_correct": false
+            },
+            {
+              "option_text": "$16\\frac{4}{11}$ minutes past 9",
+              "is_correct": true
+            },
+            {
+              "option_text": "$15$ minutes past 9",
+              "is_correct": false
+            },
+            {
+              "option_text": "$15\\frac{2}{11}$ minutes past 9",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1013,
+          "solution_text": "At 9:00, the hour hand is at $45$ minute-spaces. To be directly opposite ($30$ spaces away), the minute hand must reach $45 - 30 = 15$ spaces ahead of 12 o'clock's mark relative to the hour hand's motion, taking $15 \\times \\frac{12}{11} = \\frac{180}{11} = 16\\frac{4}{11}$ minutes past 9."
+        }
+      ]
+    }
+  ]
+}

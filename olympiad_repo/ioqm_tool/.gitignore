@@ -1,0 +1,8 @@
+# Isolated IOQM runtime outputs, logs, checkpoints, and browser profiles live outside git
+ioqm_output/
+logs/
+checkpoints/
+.browser_profile_ioqm/
+*.pdf
+__pycache__/
+*.pyc

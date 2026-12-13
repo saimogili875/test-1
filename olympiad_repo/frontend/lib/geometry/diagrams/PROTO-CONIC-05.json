@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CONIC-05",
+  "diagram_metadata": {
+    "chapter": "Conic Section",
+    "topic": "Intersecting Conics",
+    "description": "Circle x² + y² = 5 and parabola y² = 4x intersecting at A(1, 2) and B(1, -2)"
+  },
+  "canvas": { "width": 560, "height": 460, "aspect_ratio": "28:23", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3.5,
+    "x_max": 5.5,
+    "y_min": -4,
+    "y_max": 4,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "circle_1",
+      "type": "circle",
+      "geometry": { "center": [0, 0], "radius": 2.236067977 },
+      "style": { "stroke": "#34d399", "stroke_width": 2.2, "fill": "none" },
+      "label": "x² + y² = 5"
+    },
+    {
+      "id": "parabola_1",
+      "type": "parabola",
+      "geometry": { "vertex": [0, 0], "a": 1, "orientation": "horizontal" },
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.4 },
+      "label": "y² = 4x",
+      "show_focus": false,
+      "show_directrix": false
+    },
+    {
+      "id": "pt_a",
+      "type": "point",
+      "geometry": { "coordinates": [1, 2] },
+      "style": { "fill": "#f43f5e", "marker_radius": 5 },
+      "label": "A (1, 2)",
+      "label_position": "top-right"
+    },
+    {
+      "id": "pt_b",
+      "type": "point",
+      "geometry": { "coordinates": [1, -2] },
+      "style": { "fill": "#f43f5e", "marker_radius": 5 },
+      "label": "B (1, -2)",
+      "label_position": "bottom-right"
+    },
+    {
+      "id": "common_chord",
+      "type": "segment",
+      "geometry": { "from": "pt_a", "to": "pt_b" },
+      "style": { "stroke": "#f43f5e", "stroke_width": 1.6, "stroke_dasharray": "4 4" },
+      "label": "x = 1"
+    }
+  ],
+  "constraints": [
+    { "type": "point_on_circle", "object_1": "pt_a", "object_2": "circle_1" },
+    { "type": "point_on_circle", "object_1": "pt_b", "object_2": "circle_1" }
+  ],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

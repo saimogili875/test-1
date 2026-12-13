@@ -1,0 +1,2755 @@
+{
+  "topics": [
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 11: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "The radial line carrying the solid circle and hollow circle rotates clockwise step by step while reversing at the half-turn, continuing cleanly to Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 12: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "The outer corner markers and inner symbols cycle clockwise step by step around the quadrants, yielding Figure (2) next."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 13: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "The hexagonal frame opens side-by-side around the perimeter while parallel inner tick segments add up cyclically, matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 14: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Each ray of the radiating spokes alternates arrow orientation and segment length step by step, continuing to Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 15: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "On each horizontal bar, the four symbols cyclically shift rows downward and reverse end directions at each step, giving Figure (1) next."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 16: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "The shaded circular sector expands and rotates clockwise step by step inside the outer ring; hence the missing figure (C) is Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 17: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "The diagonal stroke and horizontal Z-segments step vertically and flip symmetrically across the series; thus missing step (C) is Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 18: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "The triangular wedge corners (`M`/`W` strokes) rotate successively by $90^\\circ$ quadrant by quadrant; continuing from (A) and (B) places step (C) in Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 19: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q21.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "The two shaded triangular sectors inside the divided square advance around the perimeter step by step, placing missing step (C) in Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Series Pattern 20: Which answer figure (1), (2), (3), or (4) will continue or complete the problem series (A), (B), (C), (D), (E)?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch16_figures\\Ch16_Q22.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "The tangent arm outside the shaded hexagon steps counter-clockwise by one vertex per frame, so missing step (C) matches Figure (1)."
+        }
+      ]
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 11: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "From (A) to (B), the rightmost hollow shape enlarges into the outer frame while the two inner shapes stack inside it with inverted shading; applying the same rule to (C) yields Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 12: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "From (A) to (B), the waved curves and projecting flag invert vertically (water reflection) while reversing horizontal direction; applying this to (C) gives Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 13: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "From (A) to (B), the partitioned triangle flips vertically upside down and reverses the shaded sector; applying this transformation to (C) matches Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 14: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "From (A) to (B), the figure splits along its middle dividing chord with the lower half shifted slightly down; applying the same split to the tilted parallelogram in (C) yields Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 15: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "From (A) to (B), the parallel L-stems rotate/invert with the open arc switching side and open dot reversing end; applying this to (C) gives Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 16: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "From (A) to (B), the bent arm reflects across the diagonal and the hollow corner shape moves to the opposite diagonal corner; applying the same shift to (C) produces Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 17: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "From (A) to (B), the double-concentric element turns square and swaps corners while the L-frame reverses into a corner bracket with the hollow symbol shifted; applying this rule to (C) gives Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 18: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "In (A) to (B), a $6$-spoked star loses its inner lines and opens into a $6$-sided hexagon; similarly, the $4$-spoked cross inside a circle in (C) opens into a $4$-sided rhombus (square) in Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 19: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "In (A) to (B), the $5$-sided pentagon inverts upside down and gains $5$ dots at its vertices; inverting the $5$-pointed star in (C) and placing $5$ dots at its outer tips gives Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Figure Analogy 20: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch17_figures\\Ch17_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "From (A) to (B), all six symbols inside the divided hexagon rotate one sector clockwise while changing orientation around the perimeter; applying the same clockwise step to (C) gives Figure (3)."
+        }
+      ]
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 11: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Figures (1), (2), and (3) pair an asymmetric outer polygon with a flat-based inner polygon, whereas Figure (4) encloses a closed central hexagon symmetrically inside a rounded octagon."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 12: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Figures (2), (3), and (4) overlap two symmetric curved or polygonal frames along a central axis of symmetry, whereas Figure (1) places a small arch asymmetrically inside a large rectangle."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 13: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Figures (1), (2), and (4) each contain two closed square flags attached along the central bar, whereas Figure (3) attaches a diagonal/triangular loop instead of a closed square."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 14: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Figures (1), (3), and (4) keep the bent end-arrow and parallel shaded prongs aligned consistently around the shaft, whereas Figure (2) reverses the end-arrow direction."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 15: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Figures (1), (2), and (3) arrange the four open U-brackets in matching opposite/cyclic pairs, whereas Figure (4) breaks this symmetric pairing at the bottom row."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 16: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Figures (2), (3), and (4) show an hourglass/double-triangle configuration whose interior cross-bars remain perpendicular to the side edges, whereas Figure (1) skews the inner partition."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 17: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Figures (2), (3), and (4) curve both arcs concavely toward the angle vertex, whereas Figure (1) turns the inner arc away from the vertex."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 18: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Figures (1), (2), and (3) rotate the Y-junction together with its attached marker symmetrically, whereas Figure (4) flips the side marker position relative to the rotated Y-arms."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 19: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q21.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Figures (1), (2), and (3) show open cylindrical bases with an elliptical rim opening, whereas Figure (4) is a closed polygonal capsule without an open circular end."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Classification Figure 20: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch18_figures\\Ch18_Q22.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Figures (2), (3), and (4) position each dot distinctly in separated outer and overlap zones matching a rotated triangle–circle–square set, whereas Figure (1) stacks both dots vertically inside the central overlap."
+        }
+      ]
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Diagram Puzzle 16: How many straight line segments are used in the given figure?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch19_figures\\Ch19_Ex1.png",
+          "options": [
+            {
+              "option_text": "19",
+              "is_correct": true
+            },
+            {
+              "option_text": "20",
+              "is_correct": false
+            },
+            {
+              "option_text": "18",
+              "is_correct": false
+            },
+            {
+              "option_text": "25",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Counting vertical segments gives $11$ distinct straight vertical lines and counting horizontal segments gives $8$ distinct straight horizontal lines. Total straight line segments $= 11 + 8 = 19$."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Diagram Puzzle 17: How many triangles are there in the given figure?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch19_figures\\Ch19_Ex2.png",
+          "options": [
+            {
+              "option_text": "8",
+              "is_correct": false
+            },
+            {
+              "option_text": "12",
+              "is_correct": false
+            },
+            {
+              "option_text": "16",
+              "is_correct": true
+            },
+            {
+              "option_text": "20",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "The square is partitioned into $8$ small right-angled triangles around the centre. Using the standard $2n$ rule for intersected diagonal grids, total triangles $= 8 \\times 2 = 16$."
+        },
+        {
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Diagram Puzzle 18: How many squares are there in the given $3\\times 3$ grid?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch19_figures\\Ch19_Ex3.png",
+          "numerical_lower_bound": "14",
+          "numerical_upper_bound": "14",
+          "options": [],
+          "source_q": 1003,
+          "solution_text": "For an $n\\times n$ grid with $n = 3$, the total number of squares is $1^2 + 2^2 + 3^2 = 1 + 4 + 9 = 14$."
+        },
+        {
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Diagram Puzzle 19: How many squares are there in the given $4\\times 3$ grid?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch19_figures\\Ch19_Ex4.png",
+          "numerical_lower_bound": "20",
+          "numerical_upper_bound": "20",
+          "options": [],
+          "source_q": 1004,
+          "solution_text": "For a grid of $4$ columns by $3$ rows, the total number of squares is $(4\\times 3) + (3\\times 2) + (2\\times 1) = 12 + 6 + 2 = 20$."
+        },
+        {
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Diagram Puzzle 20: How many rectangles (including squares) are there in the given $4\\times 3$ grid?",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch19_figures\\Ch19_Ex5.png",
+          "numerical_lower_bound": "60",
+          "numerical_upper_bound": "60",
+          "options": [],
+          "source_q": 1005,
+          "solution_text": "Multiplying the sum of row indices by the sum of column indices gives $(1 + 2 + 3)\\times (1 + 2 + 3 + 4) = 6 \\times 10 = 60$ rectangles in total."
+        }
+      ]
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 11: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 12: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 13: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 14: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 15: Select the correct water image (vertical top-to-bottom reflection) of the given word from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 16: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q26.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 17: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q27.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 18: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q28.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 19: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q29.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 20: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch21_figures\\Ch21_Q30.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "In a water image, top and bottom flip vertically while left and right keep the same order; vertically inverting every character/detail matches Figure (4)."
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 11: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 12: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 13: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 14: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 15: Select the correct mirror image of the given word from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 16: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q26.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 17: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q27.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 18: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q28.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 19: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q29.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 20: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch22_figures\\Ch22_Q30.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "When a vertical mirror is placed on the right, left and right interchange horizontally and each symbol reverses laterally while top and bottom remain upright; this yields Figure (4)."
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 11: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 12: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 13: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 14: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 15: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 16: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 17: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 18: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 19: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 20: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch23_figures\\Ch23_Q21.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Extending the radial lines, boundary chords, and symmetric sub-patterns smoothly into the missing quadrant (?) uniquely produces Figure (1)."
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 11: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 12: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 13: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 14: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 15: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 16: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 17: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 18: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 19: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 20: Choose the alternative figure (1), (2), (3), or (4) in which question figure (A) is embedded.",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch24_figures\\Ch24_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Tracing every line segment and corner angle of question figure (A) at the same orientation without distortion shows that it appears cleanly inside Figure (3)."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 9: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q09.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 12: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 13: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 14: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 15: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 16: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 17: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 18: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 19: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 20: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch25_figures\\Ch25_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Folding one half of the transparent sheet across the dotted crease superimposes its reflected strokes/dots onto the stationary half, matching Figure (3)."
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 11: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 12: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 13: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 14: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 15: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 16: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 17: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 18: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 19: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 20: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch26_figures\\Ch26_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Unfolding each punch/cut back across every crease in reverse order of folding ((Z) $\\to$ (Y) $\\to$ (X)) creates symmetric mirror copies matching Figure (1)."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "questions": [
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 11: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1001,
+          "solution_text": "Fitting the curved circular segments and triangular sectors from the question box together forms a complete circular disc divided by four chords, as shown in Figure (4)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 12: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q12.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1002,
+          "solution_text": "Combining all four congruent right-angled triangles side-by-side inside the central square forms two paired triangles meeting along the vertical axis, as shown in Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 13: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q13.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1003,
+          "solution_text": "Arranging the four D-shaped lobes around the four small triangles forms a symmetric four-petal clover around a crossed central square, matching Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 14: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q14.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1004,
+          "solution_text": "Assembling the four triangular and quadrilateral cut pieces forms a complete triangle divided into matching polygonal sections, as shown in Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 15: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q15.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1005,
+          "solution_text": "Joining the three triangular tiles edge-to-edge forms a larger triangle enclosing an inverted central triangle, matching Figure (1)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 16: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q16.png",
+          "options": [
+            {
+              "option_text": "ABDE",
+              "is_correct": false
+            },
+            {
+              "option_text": "CDEA",
+              "is_correct": false
+            },
+            {
+              "option_text": "CBAE",
+              "is_correct": false
+            },
+            {
+              "option_text": "EDCB",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1006,
+          "solution_text": "Among pieces (A)–(E), fitting shapes E, D, C, and B together closes every complementary notch and straight edge to form a complete square. Thus EDCB is correct."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 17: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q17.png",
+          "options": [
+            {
+              "option_text": "ABCD",
+              "is_correct": false
+            },
+            {
+              "option_text": "BCDE",
+              "is_correct": false
+            },
+            {
+              "option_text": "ADEB",
+              "is_correct": false
+            },
+            {
+              "option_text": "ACED",
+              "is_correct": true
+            }
+          ],
+          "source_q": 1007,
+          "solution_text": "Fitting pieces A, C, E, and D together matches all complementary angles and triangular edges to assemble a complete square. Thus ACED is correct."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 18: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1008,
+          "solution_text": "Superimposing grid (I) directly over grid (II) combines the concentric quarter-circle arcs from bottom-right with the radiating arcs from top-left, forming Figure (3)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 19: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1009,
+          "solution_text": "Superimposing square (I) onto square (II) merges the three rightward horizontal arrows with the top-bottom vertical arrows and both corner triangles, yielding Figure (2)."
+        },
+        {
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 20: Solve the visual reasoning puzzle shown and select the correct answer from (1), (2), (3), and (4).",
+          "question_image": "F:\\guhatech labs\\adept eduverse\\output\\ch27_figures\\Ch27_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "source_q": 1010,
+          "solution_text": "Superimposing panel (I) onto panel (II) combines the left inward circular arc with the right-side intersecting arcs along the boundaries, producing Figure (3)."
+        }
+      ]
+    }
+  ]
+}

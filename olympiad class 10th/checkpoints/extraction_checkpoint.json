@@ -1,0 +1,70 @@
+{
+  "sections": {
+    "1": {
+      "completed": true,
+      "book_title": "Sets",
+      "extracted": 15,
+      "expected": 15
+    },
+    "2": {
+      "completed": true,
+      "book_title": "Number Theory",
+      "extracted": 60,
+      "expected": 60
+    },
+    "3": {
+      "completed": true,
+      "book_title": "Polynomials",
+      "extracted": 40,
+      "expected": 40
+    },
+    "4": {
+      "completed": true,
+      "book_title": "Geometry",
+      "extracted": 40,
+      "expected": 40
+    },
+    "5": {
+      "completed": true,
+      "book_title": "Trigonometry",
+      "extracted": 15,
+      "expected": 15
+    },
+    "6": {
+      "completed": true,
+      "book_title": "Combinatorics",
+      "extracted": 35,
+      "expected": 35
+    },
+    "7": {
+      "completed": true,
+      "book_title": "Sequences and Series",
+      "extracted": 21,
+      "expected": 21
+    },
+    "8": {
+      "completed": true,
+      "book_title": "Probability",
+      "extracted": 10,
+      "expected": 10
+    },
+    "9": {
+      "completed": true,
+      "book_title": "Mock Tests",
+      "extracted": 120,
+      "expected": 120
+    },
+    "10": {
+      "completed": true,
+      "book_title": "PRMO Papers 2018 and 2019",
+      "extracted": 60,
+      "expected": 60
+    },
+    "11": {
+      "completed": true,
+      "book_title": "IOQM Papers 2020–2023",
+      "extracted": 66,
+      "expected": 66
+    }
+  }
+}

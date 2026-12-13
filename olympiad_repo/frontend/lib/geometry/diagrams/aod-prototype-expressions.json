@@ -1,0 +1,37 @@
+[
+  {
+    "expression_id": "AOD-PROTO-01-M1",
+    "function": { "variable": "x", "expression": "x^2" },
+    "derivative": { "order": 1, "expression": "2*x" },
+    "evaluation": { "at_x": 2, "function_value": 4, "derivative_value": 4 },
+    "tangent": { "point": [2, 4], "slope": 4, "equation": "y = 4x - 4" }
+  },
+  {
+    "expression_id": "AOD-PROTO-02-M1",
+    "function": { "variable": "x", "expression": "0.5*x^2" },
+    "derivative": { "order": 1, "expression": "x" },
+    "evaluation": { "at_x": 2, "function_value": 2, "derivative_value": 2 },
+    "tangent": { "point": [2, 2], "slope": 2, "equation": "y = 2x - 2" },
+    "normal": { "point": [2, 2], "slope": -0.5, "equation": "x + 2y = 6" }
+  },
+  {
+    "expression_id": "AOD-PROTO-03-M1",
+    "function": { "variable": "x", "expression": "x^2" },
+    "derivative": { "order": 1, "expression": "2*x" },
+    "evaluation": { "at_x": 1, "function_value": 1, "derivative_value": 2 },
+    "tangent": { "point": [1, 1], "slope": 2, "equation": "y = 2x - 1" }
+  },
+  {
+    "expression_id": "AOD-PROTO-04-M1",
+    "function": { "variable": "x", "expression": "x^3 - 3*x" },
+    "derivative": { "order": 1, "expression": "3*x^2 - 3" },
+    "second_derivative": { "expression": "6*x" },
+    "evaluation": { "at_x": -1, "function_value": 2, "derivative_value": 0, "second_derivative_value": -6 }
+  },
+  {
+    "expression_id": "AOD-PROTO-05-M1",
+    "function": { "variable": "x", "expression": "x^3 - 6*x^2 + 9*x + 1" },
+    "derivative": { "order": 1, "expression": "3*x^2 - 12*x + 9" },
+    "evaluation": { "at_x": 1, "function_value": 5, "derivative_value": 0 }
+  }
+]

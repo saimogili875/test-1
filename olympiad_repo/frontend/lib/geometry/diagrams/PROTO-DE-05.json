@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-DE-05",
+  "diagram_metadata": {
+    "chapter": "Differential Equation",
+    "topic": "Growth and Decay",
+    "description": "Exponential decay N(t) = 100·e^(-0.5t) for dN/dt = -0.5N, N(0) = 100"
+  },
+  "canvas": { "width": 600, "height": 440, "aspect_ratio": "30:22", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -0.5,
+    "x_max": 8,
+    "y_min": -10,
+    "y_max": 115,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": false
+  },
+  "objects": [
+    {
+      "id": "decay_curve",
+      "type": "function_graph",
+      "function": "100*exp(-0.5*x)",
+      "domain": [0, 7.8],
+      "style": { "stroke": "#f43f5e", "stroke_width": 2.6 },
+      "label": "N(t) = 100e^(-0.5t)"
+    },
+    {
+      "id": "n0_pt",
+      "type": "point",
+      "geometry": { "coordinates": [0, 100] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "N(0) = 100",
+      "label_position": "top-right"
+    },
+    {
+      "id": "half_life_pt",
+      "type": "point",
+      "geometry": { "coordinates": [1.3863, 50] },
+      "style": { "fill": "#34d399", "marker_radius": 5 },
+      "label": "t½ ≈ 1.39, N = 50",
+      "label_position": "top-right"
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

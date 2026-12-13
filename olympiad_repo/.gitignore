@@ -1,0 +1,84 @@
+# Environment files
+.env
+.env*
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+e2e/.env*
+e2e/clerk_audit_results.json
+e2e/mobile_audit_results.json
+e2e/screenshots/
+e2e/mobile-screenshots/
+e2e/extracted_design.html
+e2e/design_*
+Student home - mobile design.html
+*.html.bak
+/*.pdf
+!frontend/public/books/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+backend/env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+/backend/lib/
+/backend/lib64/
+!frontend/lib/
+!frontend/lib/**
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+backend/staticfiles/
+backend/media/
+backend/db.sqlite3
+
+# Node.js / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel
+.npm
+/tmp/npm-cache/
+
+# Backups
+backups/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Media uploads & local test recordings
+*.mov
+*.mp4
+problem.mov

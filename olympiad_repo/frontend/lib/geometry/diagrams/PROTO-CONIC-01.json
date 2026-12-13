@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CONIC-01",
+  "diagram_metadata": {
+    "chapter": "Conic Section",
+    "topic": "Parabola",
+    "description": "Parabola y² = 4x with vertex V(0,0), focus F(1,0), directrix x = -1, and axis y = 0"
+  },
+  "canvas": { "width": 560, "height": 460, "aspect_ratio": "28:23", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 6,
+    "y_min": -5,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "parabola_1",
+      "type": "parabola",
+      "geometry": { "vertex": [0, 0], "a": 1, "orientation": "horizontal" },
+      "label": "y² = 4x",
+      "show_focus": true,
+      "show_directrix": true,
+      "show_axis": true,
+      "show_latus_rectum": true
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

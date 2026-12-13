@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-AOD-02",
+  "diagram_metadata": {
+    "chapter": "Application of Derivative",
+    "topic": "Tangent and Normal",
+    "description": "Curve y = 0.5x^2 with tangent and normal at P(2, 2)"
+  },
+  "canvas": {
+    "width": 600,
+    "height": 460,
+    "aspect_ratio": "30:23",
+    "padding": 44
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 5,
+    "y_min": -2,
+    "y_max": 6,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "curve_1",
+      "type": "function_graph",
+      "function": "0.5*x^2",
+      "domain": [-3, 3.4],
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.5 },
+      "label": "y = 0.5x²"
+    },
+    {
+      "id": "tangent_1",
+      "type": "curve_tangent",
+      "geometry": {
+        "function_id": "curve_1",
+        "at_x": 2
+      },
+      "style": { "stroke": "#34d399", "stroke_width": 2.2 },
+      "label": "Tangent (m = 2)",
+      "show_contact_point": false
+    },
+    {
+      "id": "normal_1",
+      "type": "curve_normal",
+      "geometry": {
+        "function_id": "curve_1",
+        "at_x": 2
+      },
+      "style": { "stroke": "#f472b6", "stroke_width": 2.2, "stroke_dasharray": "5 4" },
+      "label": "Normal (m = -0.5)",
+      "show_right_angle": true
+    },
+    {
+      "id": "point_p",
+      "type": "point",
+      "geometry": { "coordinates": [2, 2] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "P (2, 2)",
+      "label_position": "top-left"
+    }
+  ],
+  "constraints": [
+    {
+      "type": "perpendicular",
+      "object_1": "tangent_1",
+      "object_2": "normal_1",
+      "at": "point_p"
+    }
+  ],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

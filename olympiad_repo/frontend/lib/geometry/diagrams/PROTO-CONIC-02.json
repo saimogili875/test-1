@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CONIC-02",
+  "diagram_metadata": {
+    "chapter": "Conic Section",
+    "topic": "Ellipse",
+    "description": "Ellipse x²/16 + y²/9 = 1 with centre O, foci F1, F2, major and minor axes"
+  },
+  "canvas": { "width": 560, "height": 440, "aspect_ratio": "28:22", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -5.5,
+    "x_max": 5.5,
+    "y_min": -4.5,
+    "y_max": 4.5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "ellipse_1",
+      "type": "ellipse",
+      "geometry": { "center": [0, 0], "a": 4, "b": 3 },
+      "label": "x²/16 + y²/9 = 1",
+      "show_foci": true,
+      "show_axes": true
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

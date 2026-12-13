@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CIRCLE-03",
+  "diagram_metadata": {
+    "chapter": "Circle",
+    "topic": "Chord and Perpendicular Bisector",
+    "description": "Circle with chord AB and its perpendicular bisector OM from centre O"
+  },
+  "canvas": {
+    "width": 520,
+    "height": 520,
+    "aspect_ratio": "1:1",
+    "padding": 48
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -5,
+    "x_max": 5,
+    "y_min": -5,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "circle_1",
+      "type": "circle",
+      "geometry": {
+        "center": [0, 0],
+        "radius": 4
+      },
+      "style": {
+        "stroke": "#38bdf8",
+        "stroke_width": 2.4,
+        "fill": "none"
+      },
+      "label": "C"
+    },
+    {
+      "id": "center_o",
+      "type": "point",
+      "geometry": {
+        "coordinates": [0, 0]
+      },
+      "style": {
+        "fill": "#f8fafc",
+        "marker_radius": 4.5
+      },
+      "label": "O",
+      "label_position": "bottom-left"
+    },
+    {
+      "id": "point_a",
+      "type": "point",
+      "geometry": {
+        "coordinates": [-3.2, 2.4]
+      },
+      "style": {
+        "fill": "#f472b6",
+        "marker_radius": 5
+      },
+      "label": "A",
+      "label_position": "top-left"
+    },
+    {
+      "id": "point_b",
+      "type": "point",
+      "geometry": {
+        "coordinates": [3.2, 2.4]
+      },
+      "style": {
+        "fill": "#f472b6",
+        "marker_radius": 5
+      },
+      "label": "B",
+      "label_position": "top-right"
+    },
+    {
+      "id": "chord_ab",
+      "type": "chord",
+      "geometry": {
+        "circle_id": "circle_1",
+        "from": "point_a",
+        "to": "point_b"
+      },
+      "style": {
+        "stroke": "#f472b6",
+        "stroke_width": 2.4
+      },
+      "label": "Chord AB",
+      "show_midpoint": true,
+      "show_perpendicular_from_center": true
+    }
+  ],
+  "constraints": [
+    {
+      "type": "point_on_circle",
+      "object_1": "point_a",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "point_on_circle",
+      "object_1": "point_b",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "perpendicular",
+      "object_1": "chord_ab_perp",
+      "object_2": "chord_ab",
+      "at": "chord_ab_midpoint"
+    }
+  ],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}
