@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-DE-03",
+  "diagram_metadata": {
+    "chapter": "Differential Equation",
+    "topic": "Family of Curves",
+    "description": "Family y = C·e^x with particular solution y = e^x highlighted"
+  },
+  "canvas": { "width": 600, "height": 440, "aspect_ratio": "30:22", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -2.5,
+    "x_max": 2.5,
+    "y_min": -6,
+    "y_max": 6,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "fam_c_neg2",
+      "type": "function_graph",
+      "function": "-2*exp(x)",
+      "domain": [-2.4, 2.4],
+      "style": { "stroke": "#64748b", "stroke_width": 1.4, "stroke_dasharray": "4 4" }
+    },
+    {
+      "id": "fam_c_neg1",
+      "type": "function_graph",
+      "function": "-1*exp(x)",
+      "domain": [-2.4, 2.4],
+      "style": { "stroke": "#64748b", "stroke_width": 1.4, "stroke_dasharray": "4 4" }
+    },
+    {
+      "id": "fam_c_05",
+      "type": "function_graph",
+      "function": "0.5*exp(x)",
+      "domain": [-2.4, 2.4],
+      "style": { "stroke": "#64748b", "stroke_width": 1.4, "stroke_dasharray": "4 4" }
+    },
+    {
+      "id": "fam_c_2",
+      "type": "function_graph",
+      "function": "2*exp(x)",
+      "domain": [-2.4, 2.4],
+      "style": { "stroke": "#64748b", "stroke_width": 1.4, "stroke_dasharray": "4 4" }
+    },
+    {
+      "id": "particular_c1",
+      "type": "function_graph",
+      "function": "exp(x)",
+      "domain": [-2.4, 2.4],
+      "style": { "stroke": "#34d399", "stroke_width": 2.8 },
+      "label": "y = eˣ (C = 1)"
+    },
+    {
+      "id": "pt_0_1",
+      "type": "point",
+      "geometry": { "coordinates": [0, 1] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "(0, 1)",
+      "label_position": "top-left"
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

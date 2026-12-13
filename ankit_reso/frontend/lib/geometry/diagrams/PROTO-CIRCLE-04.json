@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CIRCLE-04",
+  "diagram_metadata": {
+    "chapter": "Circle",
+    "topic": "Secant Intersection",
+    "description": "Circle intersected by a secant with two labelled intersection points P and Q"
+  },
+  "canvas": {
+    "width": 520,
+    "height": 520,
+    "aspect_ratio": "1:1",
+    "padding": 48
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -5,
+    "x_max": 5,
+    "y_min": -5,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "circle_1",
+      "type": "circle",
+      "geometry": {
+        "center": [0, 0],
+        "radius": 3.5
+      },
+      "style": {
+        "stroke": "#38bdf8",
+        "stroke_width": 2.4,
+        "fill": "none"
+      },
+      "label": "C"
+    },
+    {
+      "id": "center_o",
+      "type": "point",
+      "geometry": {
+        "coordinates": [0, 0]
+      },
+      "style": {
+        "fill": "#f8fafc",
+        "marker_radius": 4.5
+      },
+      "label": "O",
+      "label_position": "bottom-right"
+    },
+    {
+      "id": "secant_1",
+      "type": "secant",
+      "geometry": {
+        "circle_id": "circle_1",
+        "line": {
+          "slope_intercept": {
+            "m": 0.75,
+            "c": 1.0
+          }
+        }
+      },
+      "style": {
+        "stroke": "#a78bfa",
+        "stroke_width": 2.2
+      },
+      "label": "y = 0.75x + 1",
+      "intersection_labels": ["P", "Q"]
+    }
+  ],
+  "constraints": [],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

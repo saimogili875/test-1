@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-DE-01",
+  "diagram_metadata": {
+    "chapter": "Differential Equation",
+    "topic": "Variable Separable",
+    "description": "Solution curve y = x² + 1 for dy/dx = 2x, y(0) = 1"
+  },
+  "canvas": { "width": 600, "height": 440, "aspect_ratio": "30:22", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 3,
+    "y_min": -1,
+    "y_max": 8,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "sol_curve",
+      "type": "function_graph",
+      "function": "x^2 + 1",
+      "domain": [-2.6, 2.6],
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.6 },
+      "label": "y = x² + 1"
+    },
+    {
+      "id": "ic_pt",
+      "type": "point",
+      "geometry": { "coordinates": [0, 1] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "(0, 1)",
+      "label_position": "bottom-right"
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

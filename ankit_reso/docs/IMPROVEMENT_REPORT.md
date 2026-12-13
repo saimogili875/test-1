@@ -1,0 +1,23 @@
+# AdeptEduverse Architecture & Bug Improvement Report
+
+## 1. Bugs Found & Fixed
+
+| Severity | Area | Root Cause & Location | Fix Applied |
+| :--- | :--- | :--- | :--- |
+| **Critical** | Dual Auth (Google then Password) | `frontend/lib/api-client.ts` sent stale Clerk `Bearer` JWT on `/auth/login/`; `LoginView` (`backend/apps/accounts/views.py`) didn't clear `active_clerk_session_id`; `CurrentUserView.get` returned `signed_in_elsewhere` before checking `request.user.is_authenticated`; `use-auth.tsx` `fetchUser` returned `null` on concurrent calls. | Set `authentication_classes = []` on public auth views; revoked Clerk session on password login and Django session on Clerk login; fixed `CurrentUserView` order; made `fetchUser` await in-flight promises; signed out Clerk before password login. |
+| **Critical** | Course Pricing (`is_free` vs `price`) | `Course.is_free` defaulted to `True` (`backend/apps/academics/models.py:110`) and admin UI never toggled it, causing paid courses (`price > 0`) to allow free enrollment (`views.py:303`) and show "FREE" on `/courses`. | Derived `is_free = (price <= 0)` in `Course.save()`, `CourseSerializer.get_is_free`, `EnrollCourseView`, `/courses`, `/courses/[slug]`, `/`, and `EnrollmentModal`. |
+| **High** | Video Playback Failure | `streaming.py:build_playback_urls` generated fake `.m3u8` URLs for YouTube videos when `VIDEO_STREAMING_DOMAIN` was set, ignored `original_key` fallback, `hls-player.tsx` fed `.mp4` URLs into `hls.js`, and `learn/page.tsx` swallowed playback errors. | Separated YouTube vs Cloud URL generation, added `original_key` fallback, played non-`.m3u8` streams natively on `<video>`, and surfaced human-readable errors with Retry. |
+| **High** | Exam Expiry Bypass | `TestStartView` (`backend/apps/tests/views.py`) checked `start_time` but never enforced `end_time` expiry. | Added `end_time` expiry check returning `403` on expired tests. |
+| **High** | Exam Delete & Attempt Loss | `AdminTestViewSet.destroy` (`backend/apps/adminpanel/views.py`) blocked deletion when linked and hard-deleted tests, risking attempt history. | Added `Test.is_deleted` / `deleted_at` soft-delete when attempts exist, preserving `TestAttempt` and analytics. |
+| **Medium** | PDF Viewer & Anti-Piracy | `SecureDocumentViewer.tsx` lacked jump-to-page, rotate, thumbnails, fit-width, resume-page, and DOM watermark guard; page tokens lasted 300s. | Upgraded `SecureDocumentViewer` toolbar + `MutationObserver` watermark guard + `localStorage` resume; tightened page token TTL to `120s` and added `no-store` headers on meta endpoint. |
+| **Medium** | DPP Practice Gaps | `DPPSubmitView` lacked `NUMERICAL` tolerance grading, `MULTIPLE_CHOICE` set grading, and server-side autosave/timer enforcement. | Added `DPPAttempt` autosave fields (`IN_PROGRESS` / `started_at` / `marked_for_review` / `time_spent_by_question`), `/autosave/` endpoint, numerical keypad + tolerance grading. |
+
+---
+
+## 2. Architectural Risks & Recommendations
+
+1. **Dual Authentication Complexity (`accounts/authentication.py` & `use-auth.tsx`)**: Running Clerk JWT + Django Session side-by-side requires strict mutual exclusion on login/logout. **Recommendation:** Long-term, consolidate student identity on Clerk or exchange Clerk tokens for short-lived Django sessions at `/auth/clerk-exchange/` so all APIs validate one session mechanism.
+2. **Large Monolithic View & Page Files**: `backend/apps/adminpanel/views.py` (~3,000+ lines) and `frontend/app/admin/(panel)/courses/page.tsx` (~2,200+ lines) mix multiple resource domains. **Deferred:** Split into per-domain modules (`courses_views.py`, `tests_views.py`, `questions_views.py`) and smaller React feature components.
+3. **Celery Broker Availability in Synchronous Fallbacks**: `sync_student_code_to_clerk` and `recompute_test_ranks_and_percentiles` fall back or retry against Redis; when Redis is down, `result_backend` retries can stall requests. **Recommendation:** Configure `broker_transport_options = {'max_retries': 2}` and short socket timeouts on Celery in `base.py` / `prod.py`.
+4. **Rank Recomputation Scaling**: `recompute_test_ranks_and_percentiles` now locks the `Test` row inside `transaction.atomic()` for correctness, which is safe for small-to-medium cohorts. **Deferred:** For 10,000+ concurrent test submissions, move to periodic batched SQL window-function updates (`RANK() OVER (ORDER BY score DESC, time_taken_seconds ASC)`).
+5. **Anti-Piracy Realism**: Server-watermarked JPEG streaming (`120s` signed tokens, `no-store`, `Content-Disposition: inline`), `controlsList="nodownload"`, and `ContentItemAccessLog` anomaly flagging deter casual downloading and make leaks traceable, though OS-level screen recording cannot be prevented in a browser.

@@ -1,0 +1,83 @@
+{
+  "allPassed": true,
+  "generatedAt": "2026-12-12T18:33:59.187Z",
+  "expressions": [
+    {
+      "expression_id": "AOD-PROTO-01-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "AOD-PROTO-02-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "AOD-PROTO-03-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "AOD-PROTO-04-M1",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "expression_id": "AOD-PROTO-05-M1",
+      "valid": true,
+      "errors": []
+    }
+  ],
+  "graphs": [
+    {
+      "diagram_id": "PROTO-AOD-01",
+      "valid": true,
+      "curves": 1,
+      "lines": 1,
+      "points": 2,
+      "angles": 0,
+      "issues": [],
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-AOD-01.svg"
+    },
+    {
+      "diagram_id": "PROTO-AOD-02",
+      "valid": true,
+      "curves": 1,
+      "lines": 2,
+      "points": 1,
+      "angles": 1,
+      "issues": [],
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-AOD-02.svg"
+    },
+    {
+      "diagram_id": "PROTO-AOD-03",
+      "valid": true,
+      "curves": 2,
+      "lines": 2,
+      "points": 1,
+      "angles": 1,
+      "issues": [],
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-AOD-03.svg"
+    },
+    {
+      "diagram_id": "PROTO-AOD-04",
+      "valid": true,
+      "curves": 1,
+      "lines": 0,
+      "points": 2,
+      "angles": 0,
+      "issues": [],
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-AOD-04.svg"
+    },
+    {
+      "diagram_id": "PROTO-AOD-05",
+      "valid": true,
+      "curves": 4,
+      "lines": 0,
+      "points": 2,
+      "angles": 0,
+      "issues": [],
+      "svg_path": "/Users/saikumar/Desktop/p_ankit/ankit_reso/frontend/lib/geometry/diagrams/output/PROTO-AOD-05.svg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Browser profile / session data (contains cookies and auth state)
+.browser_profile/
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+Thumbs.db

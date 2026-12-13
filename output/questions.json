@@ -1,0 +1,3041 @@
+{
+  "source_pdf": "MAT X.pdf",
+  "total_expected": 160,
+  "total_cropped": 152,
+  "chapter_stats": [
+    {
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "expected": 55,
+      "cropped": 55,
+      "missing": []
+    },
+    {
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "expected": 50,
+      "cropped": 49,
+      "missing": [
+        22
+      ]
+    },
+    {
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "expected": 25,
+      "cropped": 23,
+      "missing": [
+        11,
+        12
+      ]
+    },
+    {
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "expected": 30,
+      "cropped": 25,
+      "missing": [
+        4,
+        5,
+        6,
+        7,
+        27
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "id": "Ch01_dir_Q52_Q55",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "range": [
+        52,
+        55
+      ],
+      "source_page": 10,
+      "image": "output/directions/Ch01_dir_Q52_Q55.png",
+      "text": "Directions (Qs. 52 to 55) : In the following series,"
+    },
+    {
+      "id": "Ch08_dir_p42_i0",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": null,
+      "source_page": 42,
+      "image": "output/directions/Ch08_dir_p42_i0.png",
+      "text": "pirections : Questions 7 to 3 are based on th"
+    },
+    {
+      "id": "Ch08_dir_Q4_Q8",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        4,
+        8
+      ],
+      "source_page": 42,
+      "image": "output/directions/Ch08_dir_Q4_Q8.png",
+      "text": "Directions (for Q. 4 to 8) : Based on the Venn diagram"
+    },
+    {
+      "id": "Ch08_dir_Q9_Q13",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        9,
+        13
+      ],
+      "source_page": 42,
+      "image": "output/directions/Ch08_dir_Q9_Q13.png",
+      "text": "Directions (for Q. 9 to 13) : Based on the following"
+    },
+    {
+      "id": "Ch08_dir_Q14_Q18",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        14,
+        18
+      ],
+      "source_page": 43,
+      "image": "output/directions/Ch08_dir_Q14_Q18.png",
+      "text": "Directions (for Q. 14 to 18) : In the following diagram,"
+    },
+    {
+      "id": "Ch08_dir_Q19_Q21",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        19,
+        21
+      ],
+      "source_page": 43,
+      "image": "output/directions/Ch08_dir_Q19_Q21.png",
+      "text": "Directions (for Q. 19 to 21) : Based on the following"
+    },
+    {
+      "id": "Ch08_dir_Q22_Q24",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        22,
+        24
+      ],
+      "source_page": 44,
+      "image": "output/directions/Ch08_dir_Q22_Q24.png",
+      "text": "pirections (for Q. 22 to 24) : Based on the following"
+    },
+    {
+      "id": "Ch08_dir_Q25_Q29",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        25,
+        29
+      ],
+      "source_page": 44,
+      "image": "output/directions/Ch08_dir_Q25_Q29.png",
+      "text": "Directions (for Q. 25 to 29) : You are to choose from"
+    },
+    {
+      "id": "Ch08_dir_Q30_Q34",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        30,
+        34
+      ],
+      "source_page": 44,
+      "image": "output/directions/Ch08_dir_Q30_Q34.png",
+      "text": "Directions (for Q. 30 to 34) : Out of the four figures that"
+    },
+    {
+      "id": "Ch08_dir_Q35_Q40",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        35,
+        40
+      ],
+      "source_page": 44,
+      "image": "output/directions/Ch08_dir_Q35_Q40.png",
+      "text": "Directions (for Q. 35 to Q. 40) : Of the four alternatives"
+    },
+    {
+      "id": "Ch08_dir_Q41_Q44",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        41,
+        44
+      ],
+      "source_page": 45,
+      "image": "output/directions/Ch08_dir_Q41_Q44.png",
+      "text": "Directions (Q. 41 to Q. 44) : Each of the"
+    },
+    {
+      "id": "Ch08_dir_Q45_Q50",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "range": [
+        45,
+        50
+      ],
+      "source_page": 45,
+      "image": "output/directions/Ch08_dir_Q45_Q50.png",
+      "text": "Directions (Q. 45 to Q. 50) : In each of the followin"
+    },
+    {
+      "id": "Ch20_dir_Q19_Q23",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "range": [
+        19,
+        23
+      ],
+      "source_page": 103,
+      "image": "output/directions/Ch20_dir_Q19_Q23.png",
+      "text": "Directions (for Q. 19 to Q. 23) : A cube is painted red"
+    },
+    {
+      "id": "Ch23_dir_Q1_Q30",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "range": [
+        1,
+        30
+      ],
+      "source_page": 116,
+      "image": "output/directions/Ch23_dir_Q1_Q30.png",
+      "text": "Directions (for Q. 1 to 30) : in each of the following"
+    }
+  ],
+  "questions": [
+    {
+      "id": "Ch01_Q01",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 1,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q01.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q02",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 2,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q02.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q03",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 3,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q03.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch01_Q04",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 4,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q04.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q05",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 5,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q05.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q06",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 6,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q06.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q07",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 7,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q07.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q08",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 8,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q08.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q09",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 9,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q09.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q10",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 10,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q10.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q11",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 11,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q11.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q12",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 12,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 8,
+      "image": "output/images/Ch01_Q12.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q13",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 13,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q13.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q14",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 14,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q14.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q15",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 15,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q15.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q16",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 16,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q16.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q17",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 17,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q17.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch01_Q18",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 18,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q18.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q19",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 19,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q19.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q20",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 20,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q20.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q21",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 21,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q21.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q22",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 22,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q22.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch01_Q23",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 23,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q23.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q24",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 24,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q24.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q25",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 25,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q25.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q26",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 26,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q26.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap",
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch01_Q27",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 27,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q27.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q28",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 28,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q28.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q29",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 29,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q29.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q30",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 30,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q30.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q31",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 31,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q31.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q32",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 32,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q32.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q33",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 33,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q33.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q34",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 34,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q34.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q35",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 35,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q35.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q36",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 36,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q36.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q37",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 37,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q37.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "disambiguated_by_sequence"
+      ]
+    },
+    {
+      "id": "Ch01_Q38",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 38,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 9,
+      "image": "output/images/Ch01_Q38.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q39",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 39,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q39.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q40",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 40,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q40.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q41",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 41,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q41.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q42",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 42,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q42.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q43",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 43,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q43.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q44",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 44,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q44.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q45",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 45,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q45.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q46",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 46,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q46.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q47",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 47,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q47.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q48",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 48,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q48.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q49",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 49,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q49.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q50",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 50,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q50.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q51",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 51,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q51.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q52",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 52,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q52.png",
+      "directions_id": "Ch01_dir_Q52_Q55",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q53",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 53,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q53.png",
+      "directions_id": "Ch01_dir_Q52_Q55",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q54",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 54,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q54.png",
+      "directions_id": "Ch01_dir_Q52_Q55",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch01_Q55",
+      "chapter": 1,
+      "chapter_name": "Number Series",
+      "question_number": 55,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 10,
+      "image": "output/images/Ch01_Q55.png",
+      "directions_id": "Ch01_dir_Q52_Q55",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q01",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 1,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q01.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "disambiguated_by_sequence"
+      ]
+    },
+    {
+      "id": "Ch08_Q02",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 2,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q02.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q03",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 3,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q03.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q04",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 4,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q04.png",
+      "directions_id": "Ch08_dir_Q4_Q8",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q05",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 5,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q05.png",
+      "directions_id": "Ch08_dir_Q4_Q8",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q06",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 6,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q06.png",
+      "directions_id": "Ch08_dir_Q4_Q8",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q07",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 7,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q07.png",
+      "directions_id": "Ch08_dir_Q4_Q8",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q08",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 8,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 42,
+      "image": "output/images/Ch08_Q08.png",
+      "directions_id": "Ch08_dir_Q4_Q8",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q09",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 9,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q09.png",
+      "directions_id": "Ch08_dir_Q9_Q13",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q10",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 10,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q10.png",
+      "directions_id": "Ch08_dir_Q9_Q13",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q11",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 11,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q11.png",
+      "directions_id": "Ch08_dir_Q9_Q13",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q12",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 12,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q12.png",
+      "directions_id": "Ch08_dir_Q9_Q13",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q13",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 13,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q13.png",
+      "directions_id": "Ch08_dir_Q9_Q13",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "disambiguated_by_sequence"
+      ]
+    },
+    {
+      "id": "Ch08_Q14",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 14,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q14.png",
+      "directions_id": "Ch08_dir_Q14_Q18",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q15",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 15,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q15.png",
+      "directions_id": "Ch08_dir_Q14_Q18",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q16",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 16,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q16.png",
+      "directions_id": "Ch08_dir_Q14_Q18",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q17",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 17,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q17.png",
+      "directions_id": "Ch08_dir_Q14_Q18",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch08_Q18",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 18,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q18.png",
+      "directions_id": "Ch08_dir_Q14_Q18",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q19",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 19,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q19.png",
+      "directions_id": "Ch08_dir_Q19_Q21",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q20",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 20,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q20.png",
+      "directions_id": "Ch08_dir_Q19_Q21",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q21",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 21,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 43,
+      "image": "output/images/Ch08_Q21.png",
+      "directions_id": "Ch08_dir_Q19_Q21",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q23",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 23,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q23.png",
+      "directions_id": "Ch08_dir_Q22_Q24",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q24",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 24,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q24.png",
+      "directions_id": "Ch08_dir_Q22_Q24",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q25",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 25,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q25.png",
+      "directions_id": "Ch08_dir_Q25_Q29",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q26",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 26,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q26.png",
+      "directions_id": "Ch08_dir_Q25_Q29",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q27",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 27,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q27.png",
+      "directions_id": "Ch08_dir_Q25_Q29",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q28",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 28,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q28.png",
+      "directions_id": "Ch08_dir_Q25_Q29",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q29",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 29,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q29.png",
+      "directions_id": "Ch08_dir_Q25_Q29",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch08_Q30",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 30,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q30.png",
+      "directions_id": "Ch08_dir_Q30_Q34",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q31",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 31,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q31.png",
+      "directions_id": "Ch08_dir_Q30_Q34",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q32",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 32,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q32.png",
+      "directions_id": "Ch08_dir_Q30_Q34",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q33",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 33,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q33.png",
+      "directions_id": "Ch08_dir_Q30_Q34",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q34",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 34,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q34.png",
+      "directions_id": "Ch08_dir_Q30_Q34",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q35",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 35,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 44,
+      "image": "output/images/Ch08_Q35.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q36",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 36,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q36.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q37",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 37,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q37.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q38",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 38,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q38.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q39",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 39,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q39.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q40",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 40,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q40.png",
+      "directions_id": "Ch08_dir_Q35_Q40",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch08_Q41",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 41,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q41.png",
+      "directions_id": "Ch08_dir_Q41_Q44",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q42",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 42,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q42.png",
+      "directions_id": "Ch08_dir_Q41_Q44",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q43",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 43,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q43.png",
+      "directions_id": "Ch08_dir_Q41_Q44",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q44",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 44,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q44.png",
+      "directions_id": "Ch08_dir_Q41_Q44",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q45",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 45,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q45.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q46",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 46,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q46.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q47",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 47,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q47.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q48",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 48,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q48.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q49",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 49,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q49.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_small_crop"
+      ]
+    },
+    {
+      "id": "Ch08_Q50",
+      "chapter": 8,
+      "chapter_name": "Venn Diagram",
+      "question_number": 50,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 45,
+      "image": "output/images/Ch08_Q50.png",
+      "directions_id": "Ch08_dir_Q45_Q50",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q01",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 1,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q01.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch20_Q02",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 2,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q02.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q03",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 3,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q03.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q04",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 4,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q04.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q05",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 5,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q05.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q06",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 6,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q06.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q07",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 7,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q07.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q08",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 8,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 102,
+      "image": "output/images/Ch20_Q08.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch20_Q09",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 9,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q09.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch20_Q10",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 10,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q10.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q13",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 13,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q13.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q14",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 14,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q14.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch20_Q15",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 15,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q15.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q16",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 16,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q16.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q17",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 17,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q17.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q18",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 18,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q18.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q19",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 19,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q19.png",
+      "directions_id": "Ch20_dir_Q19_Q23",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q20",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 20,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q20.png",
+      "directions_id": "Ch20_dir_Q19_Q23",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q21",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 21,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q21.png",
+      "directions_id": "Ch20_dir_Q19_Q23",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q22",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 22,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 103,
+      "image": "output/images/Ch20_Q22.png",
+      "directions_id": "Ch20_dir_Q19_Q23",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q23",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 23,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 104,
+      "image": "output/images/Ch20_Q23.png",
+      "directions_id": "Ch20_dir_Q19_Q23",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch20_Q24",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 24,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 104,
+      "image": "output/images/Ch20_Q24.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_large_crop"
+      ]
+    },
+    {
+      "id": "Ch20_Q25",
+      "chapter": 20,
+      "chapter_name": "Cubes and Dice",
+      "question_number": 25,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 104,
+      "image": "output/images/Ch20_Q25.png",
+      "directions_id": null,
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block",
+        "unusually_large_crop"
+      ]
+    },
+    {
+      "id": "Ch23_Q01",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 1,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 116,
+      "image": "output/images/Ch23_Q01.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q02",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 2,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 116,
+      "image": "output/images/Ch23_Q02.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_option_gap"
+      ]
+    },
+    {
+      "id": "Ch23_Q03",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 3,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 116,
+      "image": "output/images/Ch23_Q03.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_large_crop"
+      ]
+    },
+    {
+      "id": "Ch23_Q08",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 8,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 117,
+      "image": "output/images/Ch23_Q08.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q09",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 9,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 117,
+      "image": "output/images/Ch23_Q09.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q10",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 10,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 117,
+      "image": "output/images/Ch23_Q10.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q11",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 11,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 117,
+      "image": "output/images/Ch23_Q11.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q12",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 12,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q12.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q13",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 13,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q13.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q14",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 14,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q14.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q15",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 15,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q15.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q16",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 16,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q16.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q17",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 17,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 118,
+      "image": "output/images/Ch23_Q17.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q18",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 18,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q18.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q19",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 19,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q19.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q20",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 20,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q20.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q21",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 21,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q21.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q22",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 22,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q22.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q23",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 23,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q23.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q24",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 24,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 119,
+      "image": "output/images/Ch23_Q24.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q25",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 25,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 120,
+      "image": "output/images/Ch23_Q25.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "inferred_from_layout_block"
+      ]
+    },
+    {
+      "id": "Ch23_Q26",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 26,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 120,
+      "image": "output/images/Ch23_Q26.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_large_crop"
+      ]
+    },
+    {
+      "id": "Ch23_Q28",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 28,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 120,
+      "image": "output/images/Ch23_Q28.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": []
+    },
+    {
+      "id": "Ch23_Q29",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 29,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 121,
+      "image": "output/images/Ch23_Q29.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_large_crop"
+      ]
+    },
+    {
+      "id": "Ch23_Q30",
+      "chapter": 23,
+      "chapter_name": "Incomplete Figures",
+      "question_number": 30,
+      "source_pdf": "MAT X.pdf",
+      "source_page": 121,
+      "image": "output/images/Ch23_Q30.png",
+      "directions_id": "Ch23_dir_Q1_Q30",
+      "options": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": ""
+      },
+      "correct": "",
+      "flags": [
+        "unusually_large_crop"
+      ]
+    }
+  ]
+}

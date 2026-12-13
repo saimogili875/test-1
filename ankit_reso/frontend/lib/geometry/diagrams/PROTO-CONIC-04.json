@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CONIC-04",
+  "diagram_metadata": {
+    "chapter": "Conic Section",
+    "topic": "Tangent and Normal to a Conic",
+    "description": "Parabola y² = 4x with tangent and normal at P(1, 2)"
+  },
+  "canvas": { "width": 560, "height": 460, "aspect_ratio": "28:23", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -2,
+    "x_max": 6,
+    "y_min": -4,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "parabola_1",
+      "type": "parabola",
+      "geometry": { "vertex": [0, 0], "a": 1, "orientation": "horizontal" },
+      "label": "y² = 4x",
+      "show_focus": true,
+      "show_directrix": false
+    },
+    {
+      "id": "tn_1",
+      "type": "conic_tangent_normal",
+      "geometry": { "conic_id": "parabola_1", "at_point": [1, 2] },
+      "show_tangent": true,
+      "show_normal": true,
+      "show_right_angle": true
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

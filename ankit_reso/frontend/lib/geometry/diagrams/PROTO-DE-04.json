@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-DE-04",
+  "diagram_metadata": {
+    "chapter": "Differential Equation",
+    "topic": "Initial Value Problem",
+    "description": "IVP dy/dx = -2xy, y(0) = 2 giving y = 2e^(-x²)"
+  },
+  "canvas": { "width": 600, "height": 440, "aspect_ratio": "30:22", "padding": 44 },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 3,
+    "y_min": -0.5,
+    "y_max": 3,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "ivp_curve",
+      "type": "function_graph",
+      "function": "2*exp(-x^2)",
+      "domain": [-2.8, 2.8],
+      "style": { "stroke": "#a78bfa", "stroke_width": 2.6 },
+      "label": "y = 2e^(-x²)"
+    },
+    {
+      "id": "ivp_pt",
+      "type": "point",
+      "geometry": { "coordinates": [0, 2] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5.5 },
+      "label": "Initial Point (0, 2)",
+      "label_position": "top-right"
+    }
+  ],
+  "constraints": [],
+  "rendering": { "format": "svg", "responsive": true, "preserve_aspect_ratio": true, "theme": "dark" }
+}

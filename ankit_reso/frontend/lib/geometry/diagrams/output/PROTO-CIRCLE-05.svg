@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;max-width:100%;display:block;" role="img" aria-label="Two intersecting circles C1 and C2 with calculated intersection points A and B">
+<defs>
+    <marker id="axis-arrow-PROTO-CIRCLE-05" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+  </defs>
+<rect x="0" y="0" width="560" height="520" rx="12" fill="#0b1120" />
+<g class="geometry-grid">
+<line x1="48.00" y1="66.67" x2="48.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="86.67" y1="66.67" x2="86.67" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="125.33" y1="66.67" x2="125.33" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="164.00" y1="66.67" x2="164.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="202.67" y1="66.67" x2="202.67" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="241.33" y1="66.67" x2="241.33" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="280.00" y1="66.67" x2="280.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="318.67" y1="66.67" x2="318.67" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="357.33" y1="66.67" x2="357.33" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="396.00" y1="66.67" x2="396.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="434.67" y1="66.67" x2="434.67" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="473.33" y1="66.67" x2="473.33" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="512.00" y1="66.67" x2="512.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="453.33" x2="512.00" y2="453.33" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="414.67" x2="512.00" y2="414.67" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="376.00" x2="512.00" y2="376.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="337.33" x2="512.00" y2="337.33" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="298.67" x2="512.00" y2="298.67" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="260.00" x2="512.00" y2="260.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="221.33" x2="512.00" y2="221.33" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="182.67" x2="512.00" y2="182.67" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="144.00" x2="512.00" y2="144.00" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="105.33" x2="512.00" y2="105.33" stroke="#1e293b" stroke-width="1" />
+<line x1="48.00" y1="66.67" x2="512.00" y2="66.67" stroke="#1e293b" stroke-width="1" />
+</g>
+<g class="geometry-axes">
+<line x1="48.00" y1="260.00" x2="512.00" y2="260.00" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CIRCLE-05)" />
+<text x="522.00" y="264.00" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">x</text>
+<line x1="241.33" y1="453.33" x2="241.33" y2="66.67" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CIRCLE-05)" />
+<text x="249.33" y="60.67" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">y</text>
+</g>
+<g class="geometry-shaded-regions">
+</g>
+<g class="geometry-circles">
+<circle cx="202.67" cy="260.00" r="116.00" stroke="#38bdf8" stroke-width="2.4" fill="#38bdf8" fill-opacity="0.05" />
+<text x="292.69" y="169.98" fill="#38bdf8" font-size="13" font-weight="600" font-family="ui-sans-serif, system-ui, sans-serif">C₁</text>
+<circle cx="338.00" cy="260.00" r="96.67" stroke="#34d399" stroke-width="2.4" fill="#34d399" fill-opacity="0.05" />
+<text x="414.35" y="183.65" fill="#34d399" font-size="13" font-weight="600" font-family="ui-sans-serif, system-ui, sans-serif">C₂</text>
+</g>
+<g class="geometry-arcs">
+</g>
+<g class="geometry-lines">
+</g>
+<g class="geometry-segments">
+<line x1="285.52" y1="178.82" x2="285.52" y2="341.18" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="5 4" />
+<text x="285.52" y="252.00" fill="#f8fafc" font-size="12" font-weight="600" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif">AB</text>
+</g>
+<g class="geometry-angles">
+</g>
+<g class="geometry-points">
+<circle cx="202.67" cy="260.00" r="4" fill="#38bdf8" stroke="#0b1120" stroke-width="1.5" />
+<text x="192.67" y="276.00" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="end" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">O₁</text>
+<circle cx="338.00" cy="260.00" r="4" fill="#34d399" stroke="#0b1120" stroke-width="1.5" />
+<text x="348.00" y="276.00" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">O₂</text>
+<circle cx="285.52" cy="178.82" r="5" fill="#f43f5e" stroke="#0b1120" stroke-width="1.5" />
+<text x="295.52" y="168.82" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">A</text>
+<circle cx="285.52" cy="341.18" r="5" fill="#f43f5e" stroke="#0b1120" stroke-width="1.5" />
+<text x="295.52" y="357.18" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">B</text>
+</g>
+</svg>

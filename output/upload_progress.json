@@ -1,0 +1,1873 @@
+{
+  "uploaded": [
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "How many dots lie opposite to the face having four dots, when the given figure is folded to form a cube?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F)."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F)."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F)."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Observe the dots on a dice (one to six dots) in the following figures. How many dots are contained on the face opposite to that containing two dots?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Three positions of a dice are given. Based on them, find out which number is found opposite the number 5 in the given cube."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "The six faces of a dice have been marked with alphabets P, Q, R, S, T and U respectively. This dice is rolled down two times. The two positions are shown below. The alphabet opposite the face with alphabet 'Q' is:"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "See these two different positions of a dice when rolled two times. Which number on the face lies opposite to the face with number '3' on it?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 14,
+      "question_type": "SINGLE",
+      "question_text": "Which of the following dice cannot be obtained on folding the given figure (X) along the edges?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 24,
+      "question_type": "SINGLE",
+      "question_text": "Count the number of smallest equal blocks in the following figure."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 1."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 6."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 11,
+      "question_type": "NUMERICAL",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 2."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "Study the given four different positions of a dice. Find the difference between the maximum and the minimum sum of the numbers on the opposite faces of the given dices."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "question_text": "Study the given four different positions of a dice. Find the difference between the numbers on the opposite faces in each case."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "question_text": "A cube is painted blue on all faces and divided into 125 smaller cubes of equal size. How many cubes are not painted on any face?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 16,
+      "question_type": "NUMERICAL",
+      "question_text": "A cube is painted blue on all faces and divided into 125 smaller cubes of equal size. How many cubes are painted on one face only?"
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 19,
+      "question_type": "NUMERICAL",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on three surfaces."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 20,
+      "question_type": "NUMERICAL",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on two surfaces."
+    },
+    {
+      "chapter": 20,
+      "topic": "Cubes and Dice",
+      "source_q": 21,
+      "question_type": "NUMERICAL",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on one surface."
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 2,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 5, 9, 6, 11, 7, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 3,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 4, 6, 12, 14, 28, 30, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 2, 9, 28, 65, 126, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 5, 11, 24, 51, 106, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 8, 24, 12, 36, 18, 54, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 7,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 3, 6, 18, 72, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 4, 9, 25, 49, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 14,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 2, 3, 6, 15, 42, ?, 366"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 18,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 3, 7, 13, 21, 31, ?"
+    },
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "source_q": 20,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the series: 256, 196, 144, 100, 64, ?"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 34,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $67 : 43 :: 48 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 36,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $63 : 31 :: ? : 21$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 39,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $25 : 37 :: 49 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 40,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $8 : 28 :: 27 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 41,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $121 : 12 :: 25 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 42,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $8 : 63 :: 15 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 43,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $123 : 444 :: 234 : ?$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 44,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $3 : 30 :: ? : 68$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 48,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $20 : 30 :: ? : 56$"
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "source_q": 53,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the missing number in the analogy: $\\text{AZ} : 126 :: \\text{MO} : 1315 :: \\text{KJ} : ?$"
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 24,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 288, 144, 225, 169."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 25,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 121, 1331, 165, 197."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 26,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 56, 103, 210, 49."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 27,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 83, 69, 77, 91."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 28,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 284, 198, 195, 236."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 29,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 64, 216, 729, 341."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 30,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 326, 122, 428, 510."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 31,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 358, 618, 639, 279."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 32,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 7, 9, 11, 13."
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "source_q": 33,
+      "question_type": "NUMERICAL",
+      "question_text": "Find the odd number among the following: 50, 75, 100, 150."
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "Roshan walked 10 metres to the east and then turned north and walked 15 metres, then he turned west and walked 12 metres. He again turned south and covered 15 metres. How far (in metres) is he from the starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "Rohan walks 20 m towards South. Then he turns left and walks 30 m. Then turning to his right he walks 20 m. Again turning to his right he walks 30 m. How far (in m) is he from the starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "One day, Ravi left home and cycled 10 km southwards, turned right and cycled 5 km; turned right again and cycled 10 km and now he turned left and cycled 10 km. How many kilometres will he have to cycle to reach his home straight?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "question_text": "A father is looking for his child. He went 80 metres in the east before turning to his right. He went 30 metres before turning to his right again to look for his child at his uncle's place 20 metres from this point. His child was not there. From there he went 110 metres to his north before meeting his child in a street. How far (in metres) did the father meet his child from the starting point?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 18,
+      "question_type": "NUMERICAL",
+      "question_text": "Mona moves towards south-east a distance of 10 km, then she moves towards west and travels 20 km. From here, she moves towards north-west for a distance of 10 km and finally she moves a distance of 10 km towards east and stood at that point. How far (in km) is the starting point from where she stood?"
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "source_q": 23,
+      "question_type": "NUMERICAL",
+      "question_text": "Two cars start from opposite points of a main road, 140 km apart. The first car runs for 20 km and takes a right turn and then runs for 5 km. It then turns left and runs for another 20 km and takes the direction back to reach the main road in shortest possible time. In the meantime, due to a minor breakdown, the other car has run only 35 km along the main road. What would be the distance (in km) between the two cars at this point?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 3,
+      "question_type": "NUMERICAL",
+      "question_text": "If GROWTH stands for 579312, then THROW stands for what code number?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "If RACE = 4793, FACT = 1795, and FORCE = 16493, what is REACT?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "If Z = 52 and ACT = 48, then BAT will be equal to what number?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "If PAINT is coded as 74128 and EXCEL is coded as 93596, then how is ACCEPT coded?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "If SLIGHT stands for 426875, then GIST stands for what code number?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 28,
+      "question_type": "NUMERICAL",
+      "question_text": "In a certain code language, '324' means 'light is bright', '629' means 'girl is beautiful' and '4758' means 'I prefer bright clothes'. Which digit means 'light' in that language?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 32,
+      "question_type": "NUMERICAL",
+      "question_text": "In a certain code language, '479' means 'fruit is sweet', '248' means 'very sweet voice' and '637' means 'eat fruit daily'. Which digit stands for 'is' in that code?"
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 40,
+      "question_type": "NUMERICAL",
+      "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for ARREST."
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 43,
+      "question_type": "NUMERICAL",
+      "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for TENANT."
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "source_q": 44,
+      "question_type": "NUMERICAL",
+      "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for SEDATE."
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "All the six members of a family A, B, C, D, E and F are travelling together. B is the son of C but C is not the mother of B. A and C are a married couple. E is the brother of C, D is the daughter of A, and F is the brother of B. How many male members are there in the family?"
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "question_text": "All the six members of a family A, B, C, D, E and F are travelling together. B is the son of C but C is not the mother of B. A and C are a married couple. E is the brother of C, D is the daughter of A, and F is the brother of B. How many children does A have?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 1,
+      "question_type": "NUMERICAL",
+      "question_text": "If $-$ means $\\times$, $\\times$ means $+$, $+$ means $\\div$ and $\\div$ means $-$, then find the value of $40 \\times 12 + 3 - 6 \\div 60$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 2,
+      "question_type": "NUMERICAL",
+      "question_text": "If $\\times$ means $\\div$, $-$ means $\\times$, $\\div$ means $+$ and $+$ means $-$, then find the value of $(3 - 15 \\div 19) \\times 8 + 6$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "If L denotes $\\times$, M denotes $\\div$, P denotes $+$ and Q denotes $-$, then find the value of $\\text{16 P 24 M 8 Q 6 M 2 L 3}$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "If A means $-$, B means $\\div$, C means $+$ and D means $\\times$, then find the value of $\\text{15 B 3 C 24 A 12 D 2}$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 7,
+      "question_type": "NUMERICAL",
+      "question_text": "If x stands for 'add', y stands for 'subtract', z stands for 'divide' and p stands for 'multiply', then what is the value of $(7\\text{ p }3)\\text{ y }6\\text{ x }5$?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "If a means 'plus', b means 'minus', c means 'multiplied by' and d means 'divided by', then find the value of $\\text{18 c 14 a 6 b 16 d 4}$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "question_text": "If $+$ means $-$, $-$ means $\\times$, $\\times$ means $\\div$ and $\\div$ means $+$, then find the value of $15 \\times 3 \\div 15 + 5 - 2$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "If A stands for $+$, B stands for $-$, and C stands for $\\times$, then what is the value of $(10\\text{ C }4)\\text{ A }(4\\text{ C }4)\\text{ B }6$?"
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "question_text": "If L stands for $+$, M stands for $-$, N stands for $\\times$, and P stands for $\\div$, then find the value of $\\text{14 N 10 L 42 P 2 M 8}$."
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "source_q": 14,
+      "question_type": "NUMERICAL",
+      "question_text": "If x stands for 'add', y stands for 'subtract', z stands for 'divide' and p stands for 'multiply', then find the value of $(7\\text{ p }3)\\text{ y }6\\text{ x }15\\text{ z }5$."
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 1,
+      "question_type": "NUMERICAL",
+      "question_text": "Kapil ranked thirteenth from the top and twenty-sixth from the bottom among those who have passed in the annual examination in a class. If six students have failed in the annual examination, how many students appeared?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 3,
+      "question_type": "NUMERICAL",
+      "question_text": "Meena is eleventh from either end of a row of girls. How many girls are there in that row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "In a class, Ajay is 15th in rank from the top and 21st from the bottom. How many students are there in the class?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "Atul finds that he is twelfth from the right in a line of boys and fourth from the left. How many boys should be added to the line such that there are 28 boys in the line?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "In a queue of children, Kashish is fifth from the left and Mona is sixth from the right. When they interchange their places among themselves, Kashish becomes thirteenth from the left. What will be Mona's position from the right?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "question_text": "In a row of girls, Shilpa is eighth from the left and Reena is seventeenth from the right. If they interchange their positions, Shilpa becomes fourteenth from the left. How many girls are there in the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "In a row of 21 boys, when Sohan was shifted by four places towards the right, he became 12th from the left end. What was his earlier position from the right end of the row?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 11,
+      "question_type": "NUMERICAL",
+      "question_text": "Ram is 10 ranks ahead of Shyam in a class of 50. If Shyam's rank is 15th from the last, what is Ram's rank from the start?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "In a class of 72, where boys are twice that of girls, Nidhi ranked 14th from the left. If there are 7 boys ahead of Nidhi, how many girls are after her in rank?"
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "question_text": "In a row of girls, Sita is 57th from left and Radha is 46th from right. If there are only 10 girls between Sita and Radha, what is the minimum strength of the row?"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 1,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 8's are there in the following sequence which are preceded by 5 but not immediately followed by 3?\n5 8 3 7 5 8 6 3 8 5 4 5 8 4 7 6 5 5 8 3 5 8 7 5 8 2 8 5"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 2,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 6's are there in the following sequence which are followed by 3 and preceded by 8?\n7 4 8 6 3 2 7 1 8 6 8 9 8 1 3 6 8 9 7 8 6 3 1 3 6 8 4 3 2 3 5"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 3,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 6's are there in the following sequence which are immediately preceded by 8 but not immediately followed by 4?\n4 7 5 6 3 7 8 6 9 1 6 8 4 7 3 4 8 6 3 9 6 7 8 6 4 7 3 5 8 6 1"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 7's are preceded by 9 and followed by 6 in the following sequence?\n7 8 9 7 6 5 3 4 2 8 9 7 2 4 5 9 2 9 7 6 4 7"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "How many even numbers are there in the following sequence of numbers which are immediately followed by an odd number as well as immediately preceded by an even number?\n8 6 7 6 8 9 3 2 7 5 3 4 2 2 3 5 5 2 2 8 1 1 9"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 5's are there in the following sequence which are preceded by 8 and succeeded by 0?\n1 8 5 0 2 3 4 8 5 0 0 8 5 1 0 5 8 8 5 0 5 8 1 2 7 8 5 0 9 8 9 7 8 5 0 5 8 0 5 8 7 1"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 7,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 3's are there in the sequence below which are followed by 55 and not preceded by 00?\n0 0 3 5 5 0 5 0 3 7 0 0 3 5 5 0 0 5 3 3 0 7 0 0 3 5 5 0 0 5 3 3 2 1 7 3 5 5 1 8 9 3 5 5 2 1"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 2's are there in the given sequence which are preceded by 101?\n8 5 1 0 1 2 2 1 1 1 0 1 2 2 1 1 0 1 2 8 5 7 9 1 0 1 2 6 2 1 8 1 1 0 1 2 2 1 3 4 5 1 0 1 2 5 2 1 8 1 0 1 2 1"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "question_text": "How many 8's in the given sequence are preceded and succeeded by a prime number?\n1 8 1 1 8 2 3 8 4 2 8 3 3 5 8 6 5 8 7 7 8 9 1 2 1 1 0 3 4 5 2 8 3 6 3 9 7 8 3 7 8 5 8 7 7"
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given series, how many 7's are there which are not immediately preceded by 5 but are immediately followed by either 2 or 3?\n5 7 2 6 5 7 3 8 3 7 3 2 5 7 2 7 3 4 8 2 6 7 8"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 2,
+      "question_type": "NUMERICAL",
+      "question_text": "Aruna cuts a cake into halves and cuts one half into smaller pieces of equal size. Each of the small pieces is twenty grams in weight. If she has seven pieces of the cake in all with her, how heavy (in grams) was the original cake?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "A certain number of horses and an equal number of men are going somewhere. Half of the owners are on their horses' backs while the remaining ones are walking along leading their horses. If the number of legs walking on the ground is 70, how many horses are there?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "question_text": "Reena is twice as old as Sunita. Three years ago, she was three times as old as Sunita. How old (in years) is Reena now?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 25,
+      "question_type": "NUMERICAL",
+      "question_text": "Kavish knows four different routes from Saket to Chanakyapuri. From Chanakyapuri to Barakhamba road he knows three different routes and from Barakhamba road to Hudson lane he knows two different routes. What is the total number of routes that Kavish knows from Saket to Hudson lane?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 44,
+      "question_type": "NUMERICAL",
+      "question_text": "Six friends are sitting around a circular table at equal distance from each other. Sita is sitting two places right of Gita who is exactly opposite to Nita. Nita is on the immediate left of Lata, who is exactly opposite to Rita. Mita is also sitting at the table. What is the angle (in degrees) subtended by Mita and Nita at the centre of the table?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 74,
+      "question_type": "NUMERICAL",
+      "question_text": "Six friends A, B, C, D, E and F are sitting around a circular table such that C and D are sitting opposite to each other while E is sitting adjacent to D and F. A is sitting second to the right of C. How many persons are sitting between A and F?"
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "source_q": 75,
+      "question_type": "NUMERICAL",
+      "question_text": "Six friends A, B, C, D, E and F are sitting around a circular table such that C and D are sitting opposite to each other while E is sitting adjacent to D and F. A is sitting second to the right of C. If a seventh person comes and sits in between C and F, then how many persons are sitting between B and D when counted in the clockwise direction?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "A clock shows the time as 3:30 pm. If the minute hand gains 2 minutes every hour, how many minutes will the clock gain by 4:00 am?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "At what angle (in degrees) are the hands of a clock inclined at 15 minutes past 5?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 14,
+      "question_type": "NUMERICAL",
+      "question_text": "Which year next to 2017 has the same calendar as that of the year 2017?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 18,
+      "question_type": "NUMERICAL",
+      "question_text": "At what angle (in degrees) are the hands of a clock inclined at 15 minutes past 6?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 20,
+      "question_type": "NUMERICAL",
+      "question_text": "How many times do the hands of a clock point towards each other (coincide) in a day?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 21,
+      "question_type": "NUMERICAL",
+      "question_text": "The calendar for the year 2004 will be the same for which next year?"
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "source_q": 23,
+      "question_type": "NUMERICAL",
+      "question_text": "After how many years does the calendar of a leap year within a century repeat?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the circle represents Hilly Region, the triangle represents Grasslands, the square represents Snow, and the five-sided figure represents Forests.\n\nNumber 4 represents the area that is:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich section does number 3 represent?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 14,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nMarried persons living in joint families but not working as school teachers are represented by:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 15,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nPersons who live in joint families, are unmarried and who do not work as school teachers are represented by:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 16,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nMarried teachers living in joint families are represented by:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 17,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nSchool teachers who are married but do not live in joint families are represented by:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 18,
+      "question_type": "SINGLE",
+      "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nSchool teachers who are neither married nor live in joint families are represented by:"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 22,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play all three games?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 23,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play Tennis and Volleyball but not Badminton?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 24,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play Tennis only (neither Badminton nor Volleyball)?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 3,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given Venn diagram, the circle represents Hilly Region, the triangle represents Grasslands, the square represents Snow, and the five-sided figure represents Forests.\n\nWhich number represents hilly region that has snow, but neither has forests nor grasslands?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents those poor boys who help in the family business, but are not educated or employed elsewhere?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents the group of educated poor boys who are employed somewhere, but do not help in the family business?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 7,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents that section of poor boys who are neither educated nor in any employment nor in any family business?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents boys who are neither educated nor poor, but have employment as well as a family business?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "question_text": "Based on the given Venn diagram, which number lies inside both the rectangular figures and the circle only (not in the triangle)?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "Based on the given Venn diagram, which number lies inside the triangle and the circle only (outside both rectangles)?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 11,
+      "question_type": "NUMERICAL",
+      "question_text": "Based on the given Venn diagram, which number lies inside only the two rectangles (outside both the circle and the triangle)?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "Based on the given Venn diagram, which number lies inside all four figures?"
+    },
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "question_text": "Based on the given Venn diagram, which number is found only inside the triangle?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given letter pyramid, find the missing group: JRQ : PXY :: FLK : ?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given letter pyramid, if 'HOX' is coded as 'FKR', then what will be the code for 'IPY'?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Based on the given letter pyramid, if KSTL is related to OWVN, then EKLF is related to:"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it (for example, $4 + 5 = 9$ and $x^3 + p = 13$). What is the value of $p$?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it. What is the value of $y$?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it. Find the value of $b + c$."
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it, so $p^2 = 13 + f$. What is the value of $f$?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 22,
+      "question_type": "SINGLE",
+      "question_text": "Find the missing number (?) in the second circle."
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 23,
+      "question_type": "SINGLE",
+      "question_text": "Which number will come in place of '?'?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 25,
+      "question_type": "SINGLE",
+      "question_text": "Which number will come in place of '?' in the given grid?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 4,
+      "question_type": "NUMERICAL",
+      "question_text": "In the cryptarithm $\\text{TWO} + \\text{TO} = \\text{ONCE}$, where each distinct letter stands for a distinct digit ($0$–$9$) and $T, O \\neq 0$, what will be the value of '$O$'?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "In the cryptarithm $\\text{TWO} + \\text{TO} = \\text{ONCE}$, where each distinct letter stands for a distinct digit ($0$–$9$) and $T, O \\neq 0$, what will be the value of '$\\text{ONCE}$' if $W > 7$?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "Nazia goes to the movie hall twice a day, in the morning and in the evening. The cost of a morning show is Rs 75 and that of an evening show is Rs 100. If Nazia watched a total of 12 movies and spent Rs 1075, how many evening movie tickets did she buy?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 14,
+      "question_type": "NUMERICAL",
+      "question_text": "A number is distributed into $4$ equal parts, then each of these into $3$ equal parts, and the resulting parts are split into $9$ equal groups each equal in value to the smallest prime number. Find the original number."
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "question_text": "A shepherd has 18 sheep. All but 8 die. How many sheep is he left with?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 16,
+      "question_type": "NUMERICAL",
+      "question_text": "In a chess tournament, each of six players plays every other player exactly once. How many matches will be played during the tournament?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 17,
+      "question_type": "NUMERICAL",
+      "question_text": "Between two bookends are five favourite puzzle books. If you arrange the five books in every possible order and make one arrangement per minute, how many hours would it take?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 18,
+      "question_type": "NUMERICAL",
+      "question_text": "P, Q, R, S and V play a game of cards. P says to Q, 'If you give me 3 cards, you will have as many as I have at this moment, while if S takes 5 cards from you, he will have as many as V has.' P and R together have twice as many cards as V has. Q and S together have the same number of cards as P and R together. If all five together have 150 cards, how many cards does R have?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 19,
+      "question_type": "NUMERICAL",
+      "question_text": "A number of friends decided to go on a picnic and planned to spend Rs 96 on eatables. Four of them did not turn up, so the remaining ones had to contribute Rs 4 each extra. How many friends attended the picnic?"
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "source_q": 20,
+      "question_type": "NUMERICAL",
+      "question_text": "In a group of persons travelling in a train, 6 can speak Marathi, 15 can speak Tamil and 6 can speak Hindi. None speaks any other language. If 2 persons in the group can speak two languages and 1 person can speak all three languages, how many persons are there in the group?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 1: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 2: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 3: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 4: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 5: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 6: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 7: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 8: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 9: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 16,
+      "topic": "Non-Verbal Series",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Series Pattern 10: Which answer figure (1), (2), (3), or (4) will continue the problem series (A), (B), (C), (D), (E)?"
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 1: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 2: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 3: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 4: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 5: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 6: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 7: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 8: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 9: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 17,
+      "topic": "Non-Verbal Analogy",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Figure Analogy 10: Find the answer figure (1), (2), (3), or (4) that bears the same relationship to (C) as (B) bears to (A)."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 1: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 2: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 3: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 4: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 5: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 6: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 7: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 8: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 9: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 18,
+      "topic": "Non-Verbal Classification",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Classification Figure 10: Out of the four given figures (1), (2), (3), and (4), three are similar in a certain way. Choose the odd figure out."
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 1: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 3: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 4: How many squares are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 7: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 9: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 11,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 11: How many hexagons are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 13,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 13: What is the total number of parallelograms in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 14,
+      "question_type": "SINGLE",
+      "question_text": "Diagram Puzzle 14: What are the numbers of triangles and squares respectively in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 2,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 2: How many squares are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 5,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 5: How many squares are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 6,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 6: What is the number of straight lines in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 8,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 8: How many triangles are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 10: How many squares are there in the given figure? [Note: book key gives 15]"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 12: How many pentagons are there in the given figure?"
+    },
+    {
+      "chapter": 19,
+      "topic": "Diagrammatic Puzzles",
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "question_text": "Diagram Puzzle 15: What is the number of circles in the given figure?"
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 16,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 16: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 17,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 17: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 18,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 18: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 19,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 19: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 20,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 20: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 21,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 21: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 22,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 22: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 23,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 23: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 24,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 24: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "source_q": 25,
+      "question_type": "SINGLE",
+      "question_text": "Water Image 25: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 16,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 16: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 17,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 17: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 18,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 18: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 19,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 19: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 20,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 20: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 21,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 21: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 22,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 22: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 23,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 23: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 24,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 24: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "source_q": 25,
+      "question_type": "SINGLE",
+      "question_text": "Mirror Image 25: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 1: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 3: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 4: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 5: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 6: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 7: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 8: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 9: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 10: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "source_q": 11,
+      "question_type": "SINGLE",
+      "question_text": "Incomplete Figure 11: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 1: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 2: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 3: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 4: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 5: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 6: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 7: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 8: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 9: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Embedded Figure 10: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 1: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 2: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 3: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 4: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 5: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 6: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 7: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 8: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 10: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "source_q": 11,
+      "question_type": "SINGLE",
+      "question_text": "Paper Folding 11: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 1: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 2: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 3: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 4: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 5: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 6: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 7: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 8: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 9: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Paper Cutting 10: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 1: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 2: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 3: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 4: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 5: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 6: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 7: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 8: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 9,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 9: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "source_q": 10,
+      "question_type": "SINGLE",
+      "question_text": "Non-Verbal Puzzle 10: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4)."
+    }
+  ]
+}

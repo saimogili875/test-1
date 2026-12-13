@@ -1,0 +1,10 @@
+*.pdf
+*.log
+.venv/
+__pycache__/
+output/
+mental_pdfs/
+*.storageState.json
+*cookies*
+*auth*
+*session*

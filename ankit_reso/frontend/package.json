@@ -1,0 +1,43 @@
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:e2e": "playwright test",
+    "check:connections": "python3 ../scripts/check_connections.py"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.10.7",
+    "@sentry/nextjs": "^8.0.0",
+    "@types/katex": "^0.16.8",
+    "axios": "^1.20.0",
+    "clsx": "^2.1.1",
+    "hls.js": "^1.7.4",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.48.0",
+    "next": "15.5.26",
+    "next-themes": "^0.4.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "recharts": "^3.11.1",
+    "tailwind-merge": "^3.7.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.26",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

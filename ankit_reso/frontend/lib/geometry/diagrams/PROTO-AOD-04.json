@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-AOD-04",
+  "diagram_metadata": {
+    "chapter": "Application of Derivative",
+    "topic": "Local Maxima and Minima",
+    "description": "Cubic f(x) = x^3 - 3x with local maximum (-1, 2) and local minimum (1, -2)"
+  },
+  "canvas": {
+    "width": 620,
+    "height": 460,
+    "aspect_ratio": "31:23",
+    "padding": 44
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -3,
+    "x_max": 3,
+    "y_min": -4,
+    "y_max": 4,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "cubic",
+      "type": "function_graph",
+      "function": "x^3 - 3*x",
+      "domain": [-2.2, 2.2],
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.5 },
+      "label": "y = x³ - 3x"
+    },
+    {
+      "id": "local_max_pt",
+      "type": "critical_point",
+      "geometry": {
+        "function_id": "cubic",
+        "at_x": -1,
+        "kind": "local_max"
+      },
+      "label": "Local Max (-1, 2)",
+      "label_position": "top"
+    },
+    {
+      "id": "local_min_pt",
+      "type": "critical_point",
+      "geometry": {
+        "function_id": "cubic",
+        "at_x": 1,
+        "kind": "local_min"
+      },
+      "label": "Local Min (1, -2)",
+      "label_position": "bottom"
+    }
+  ],
+  "constraints": [],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

@@ -1,0 +1,726 @@
+{
+  "topics": [
+    {
+      "chapter": 8,
+      "topic": "Venn Diagram",
+      "questions": [
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the circle represents Hilly Region, the triangle represents Grasslands, the square represents Snow, and the five-sided figure represents Forests.\n\nNumber 4 represents the area that is:",
+          "question_image": "output/ch08_figures/Ch08_D1_Q01_03.png",
+          "options": [
+            {
+              "option_text": "Hilly, has snow and grassland but not forests",
+              "is_correct": true
+            },
+            {
+              "option_text": "Hilly, has snow, grassland and forests",
+              "is_correct": false
+            },
+            {
+              "option_text": "Hilly, has snow, forests but no grassland",
+              "is_correct": false
+            },
+            {
+              "option_text": "Hilly, has forests, grassland but no snow",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Region 4 lies inside the circle (hilly), square (snow), and triangle (grasslands), but outside the pentagon (forests)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich section does number 3 represent?",
+          "question_image": "output/ch08_figures/Ch08_D2_Q04_08.png",
+          "options": [
+            {
+              "option_text": "Uneducated poor boys who do not help in family business",
+              "is_correct": false
+            },
+            {
+              "option_text": "Educated poor boys employed in service",
+              "is_correct": false
+            },
+            {
+              "option_text": "Uneducated boys who help in family business",
+              "is_correct": false
+            },
+            {
+              "option_text": "Educated poor boys who help in family business",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Region 3 is inside the circle (poor), square (educated), and rectangle (helps in family business), and outside the triangle (employed)."
+        },
+        {
+          "source_q": 14,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nMarried persons living in joint families but not working as school teachers are represented by:",
+          "question_image": "output/ch08_figures/Ch08_D4_Q14_18.png",
+          "options": [
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "D",
+              "is_correct": false
+            },
+            {
+              "option_text": "None of these",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "The overlap of circle (married) and triangle (joint family) contains only region B, which also lies inside the rectangle (school teachers). Hence none of the listed letters represents this region."
+        },
+        {
+          "source_q": 15,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nPersons who live in joint families, are unmarried and who do not work as school teachers are represented by:",
+          "question_image": "output/ch08_figures/Ch08_D4_Q14_18.png",
+          "options": [
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": true
+            },
+            {
+              "option_text": "D",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Triangle only (outside both circle and rectangle) corresponds to region F."
+        },
+        {
+          "source_q": 16,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nMarried teachers living in joint families are represented by:",
+          "question_image": "output/ch08_figures/Ch08_D4_Q14_18.png",
+          "options": [
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "B",
+              "is_correct": true
+            },
+            {
+              "option_text": "D",
+              "is_correct": false
+            },
+            {
+              "option_text": "A",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "The common intersection of circle, rectangle, and triangle is region B."
+        },
+        {
+          "source_q": 17,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nSchool teachers who are married but do not live in joint families are represented by:",
+          "question_image": "output/ch08_figures/Ch08_D4_Q14_18.png",
+          "options": [
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "A",
+              "is_correct": false
+            },
+            {
+              "option_text": "D",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Inside rectangle and circle, outside triangle corresponds to region D."
+        },
+        {
+          "source_q": 18,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the triangle represents persons living in joint families, the rectangle represents school teachers, and the circle represents married persons.\n\nSchool teachers who are neither married nor live in joint families are represented by:",
+          "question_image": "output/ch08_figures/Ch08_D4_Q14_18.png",
+          "options": [
+            {
+              "option_text": "F",
+              "is_correct": false
+            },
+            {
+              "option_text": "C",
+              "is_correct": false
+            },
+            {
+              "option_text": "B",
+              "is_correct": false
+            },
+            {
+              "option_text": "A",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Rectangle only (outside both circle and triangle) corresponds to region A."
+        },
+        {
+          "source_q": 22,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play all three games?",
+          "question_image": "output/ch08_figures/Ch08_D6_Q22_24.png",
+          "options": [
+            {
+              "option_text": "b",
+              "is_correct": false
+            },
+            {
+              "option_text": "c",
+              "is_correct": true
+            },
+            {
+              "option_text": "f",
+              "is_correct": false
+            },
+            {
+              "option_text": "g",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "The central intersection of all three circles P, Q, and R is region c."
+        },
+        {
+          "source_q": 23,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play Tennis and Volleyball but not Badminton?",
+          "question_image": "output/ch08_figures/Ch08_D6_Q22_24.png",
+          "options": [
+            {
+              "option_text": "g",
+              "is_correct": false
+            },
+            {
+              "option_text": "e",
+              "is_correct": false
+            },
+            {
+              "option_text": "c",
+              "is_correct": false
+            },
+            {
+              "option_text": "b",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Inside both Tennis (P) and Volleyball (R), outside Badminton (Q), is region b."
+        },
+        {
+          "source_q": 24,
+          "question_type": "SINGLE",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram for Tennis (P), Badminton (Q), and Volleyball (R), which letter represents the set of persons who play Tennis only (neither Badminton nor Volleyball)?",
+          "question_image": "output/ch08_figures/Ch08_D6_Q22_24.png",
+          "options": [
+            {
+              "option_text": "a",
+              "is_correct": true
+            },
+            {
+              "option_text": "b",
+              "is_correct": false
+            },
+            {
+              "option_text": "c",
+              "is_correct": false
+            },
+            {
+              "option_text": "d",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Inside Tennis (P) only, outside Q and R, is region a."
+        },
+        {
+          "source_q": 3,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the circle represents Hilly Region, the triangle represents Grasslands, the square represents Snow, and the five-sided figure represents Forests.\n\nWhich number represents hilly region that has snow, but neither has forests nor grasslands?",
+          "numerical_lower_bound": "3",
+          "numerical_upper_bound": "3",
+          "solution_text": "Region 3 lies inside the circle (hilly) and square (snow), outside both triangle and pentagon.",
+          "question_image": "output/ch08_figures/Ch08_D1_Q01_03.png"
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents those poor boys who help in the family business, but are not educated or employed elsewhere?",
+          "numerical_lower_bound": "5",
+          "numerical_upper_bound": "5",
+          "solution_text": "Inside the circle and rectangle, outside the square and triangle, lies number 5.",
+          "question_image": "output/ch08_figures/Ch08_D2_Q04_08.png"
+        },
+        {
+          "source_q": 5,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents the group of educated poor boys who are employed somewhere, but do not help in the family business?",
+          "numerical_lower_bound": "10",
+          "numerical_upper_bound": "10",
+          "solution_text": "Inside the square, circle, and triangle, outside the rectangle, lies number 10.",
+          "question_image": "output/ch08_figures/Ch08_D2_Q04_08.png"
+        },
+        {
+          "source_q": 7,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents that section of poor boys who are neither educated nor in any employment nor in any family business?",
+          "numerical_lower_bound": "12",
+          "numerical_upper_bound": "12",
+          "solution_text": "Inside the circle only, outside square, triangle, and rectangle, lies number 12.",
+          "question_image": "output/ch08_figures/Ch08_D2_Q04_08.png"
+        },
+        {
+          "source_q": 8,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given Venn diagram, the circle represents poor boys, the square represents educated boys, the triangle represents boys who are employed somewhere, and the rectangle represents those who help in the family business.\n\nWhich number represents boys who are neither educated nor poor, but have employment as well as a family business?",
+          "numerical_lower_bound": "7",
+          "numerical_upper_bound": "7",
+          "solution_text": "Inside the triangle and rectangle, outside both square and circle, lies number 7.",
+          "question_image": "output/ch08_figures/Ch08_D2_Q04_08.png"
+        },
+        {
+          "source_q": 9,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Based on the given Venn diagram, which number lies inside both the rectangular figures and the circle only (not in the triangle)?",
+          "numerical_lower_bound": "5",
+          "numerical_upper_bound": "5",
+          "solution_text": "Inside both rectangles and the circle, excluding the triangle (which holds 6), is number 5.",
+          "question_image": "output/ch08_figures/Ch08_D3_Q09_13.png"
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram, which number lies inside the triangle and the circle only (outside both rectangles)?",
+          "numerical_lower_bound": "12",
+          "numerical_upper_bound": "12",
+          "solution_text": "Inside the triangle and circle, outside both rectangles, lies number 12.",
+          "question_image": "output/ch08_figures/Ch08_D3_Q09_13.png"
+        },
+        {
+          "source_q": 11,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram, which number lies inside only the two rectangles (outside both the circle and the triangle)?",
+          "numerical_lower_bound": "8",
+          "numerical_upper_bound": "8",
+          "solution_text": "Inside the overlap of the two rectangles, outside circle and triangle, lies number 8.",
+          "question_image": "output/ch08_figures/Ch08_D3_Q09_13.png"
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Based on the given Venn diagram, which number lies inside all four figures?",
+          "numerical_lower_bound": "6",
+          "numerical_upper_bound": "6",
+          "solution_text": "The common intersection of the circle, triangle, and both rectangles contains number 6.",
+          "question_image": "output/ch08_figures/Ch08_D3_Q09_13.png"
+        },
+        {
+          "source_q": 13,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Based on the given Venn diagram, which number is found only inside the triangle?",
+          "numerical_lower_bound": "11",
+          "numerical_upper_bound": "11",
+          "solution_text": "The bottom-left tip of the triangle, outside all other shapes, contains number 11.",
+          "question_image": "output/ch08_figures/Ch08_D3_Q09_13.png"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "topic": "Verbal Reasoning Miscelleneous",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Based on the given letter pyramid, find the missing group: JRQ : PXY :: FLK : ?",
+          "question_image": "output/ch15_figures/Ch15_Q01_03.png",
+          "options": [
+            {
+              "option_text": "MGH",
+              "is_correct": false
+            },
+            {
+              "option_text": "EKJ",
+              "is_correct": false
+            },
+            {
+              "option_text": "HNO",
+              "is_correct": true
+            },
+            {
+              "option_text": "IPO",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Each letter maps to its mirror reflection across the pyramid's central vertical axis ($A$-$C$-$G$-$M$-$U$-$Z$): $F\\to H$, $L\\to N$, $K\\to O$, giving HNO."
+        },
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Based on the given letter pyramid, if 'HOX' is coded as 'FKR', then what will be the code for 'IPY'?",
+          "question_image": "output/ch15_figures/Ch15_Q01_03.png",
+          "options": [
+            {
+              "option_text": "NOW",
+              "is_correct": false
+            },
+            {
+              "option_text": "EJQ",
+              "is_correct": true
+            },
+            {
+              "option_text": "GML",
+              "is_correct": false
+            },
+            {
+              "option_text": "HNO",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Each letter reflects symmetrically across the pyramid's central vertical axis in its row: $I\\to E$ (row 3), $P\\to J$ (row 4), $Y\\to Q$ (row 5), giving EJQ."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Based on the given letter pyramid, if KSTL is related to OWVN, then EKLF is related to:",
+          "question_image": "output/ch15_figures/Ch15_Q01_03.png",
+          "options": [
+            {
+              "option_text": "MVUN",
+              "is_correct": false
+            },
+            {
+              "option_text": "STKL",
+              "is_correct": false
+            },
+            {
+              "option_text": "JRKS",
+              "is_correct": false
+            },
+            {
+              "option_text": "IONH",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Reflecting each letter across the central axis of the pyramid sends $E\\to I$, $K\\to O$, $L\\to N$, $F\\to H$, giving IONH."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it (for example, $4 + 5 = 9$ and $x^3 + p = 13$). What is the value of $p$?",
+          "question_image": "output/ch15_figures/Ch15_Q07_10.png",
+          "options": [
+            {
+              "option_text": "9",
+              "is_correct": false
+            },
+            {
+              "option_text": "6",
+              "is_correct": false
+            },
+            {
+              "option_text": "5",
+              "is_correct": true
+            },
+            {
+              "option_text": "8",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "From row 4, $(9 + x^3) + 13 = 30 \\implies x^3 = 8$. Since $x^3 + p = 13$, we get $p = 13 - 8 = 5$."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it. What is the value of $y$?",
+          "question_image": "output/ch15_figures/Ch15_Q07_10.png",
+          "options": [
+            {
+              "option_text": "55",
+              "is_correct": true
+            },
+            {
+              "option_text": "65",
+              "is_correct": false
+            },
+            {
+              "option_text": "75",
+              "is_correct": false
+            },
+            {
+              "option_text": "25",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Since $p = 5$, $p^2 = 25$. Therefore $y = 30 + p^2 = 30 + 25 = 55$."
+        },
+        {
+          "source_q": 9,
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it. Find the value of $b + c$.",
+          "question_image": "output/ch15_figures/Ch15_Q07_10.png",
+          "options": [
+            {
+              "option_text": "35",
+              "is_correct": false
+            },
+            {
+              "option_text": "53",
+              "is_correct": true
+            },
+            {
+              "option_text": "36",
+              "is_correct": false
+            },
+            {
+              "option_text": "49",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With $p=5$ and $x^3=8$: $p+4 = 9$, so $b = 9 + 9 = 18$, and $9 + x^3 = 17$, so $c = 18 + 17 = 35$. Hence $b + c = 18 + 35 = 53$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "In the given brick pyramid, the value of each brick equals the sum of the two bricks directly below it, so $p^2 = 13 + f$. What is the value of $f$?",
+          "question_image": "output/ch15_figures/Ch15_Q07_10.png",
+          "options": [
+            {
+              "option_text": "11",
+              "is_correct": false
+            },
+            {
+              "option_text": "12",
+              "is_correct": true
+            },
+            {
+              "option_text": "13",
+              "is_correct": false
+            },
+            {
+              "option_text": "3",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Since $p = 5$, $p^2 = 25$. Thus $f = 25 - 13 = 12$."
+        },
+        {
+          "source_q": 22,
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Find the missing number (?) in the second circle.",
+          "question_image": "output/ch15_figures/Ch15_Q22.png",
+          "options": [
+            {
+              "option_text": "2",
+              "is_correct": true
+            },
+            {
+              "option_text": "4",
+              "is_correct": false
+            },
+            {
+              "option_text": "6",
+              "is_correct": false
+            },
+            {
+              "option_text": "8",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Centre $= (\\text{Top}^2 + \\text{Bottom}^2) - (\\text{Left}^2 + \\text{Right}^2)$. First circle: $(5^2+4^2)-(3^2+2^2) = 41-13 = 28$. Second circle: $(8^2+4^2)-(5^2+?^2) = 51 \\implies 55 - ?^2 = 51 \\implies ? = 2$."
+        },
+        {
+          "source_q": 23,
+          "question_type": "SINGLE",
+          "difficulty": "HARD",
+          "question_text": "Which number will come in place of '?'?",
+          "question_image": "output/ch15_figures/Ch15_Q23.png",
+          "options": [
+            {
+              "option_text": "25",
+              "is_correct": true
+            },
+            {
+              "option_text": "129",
+              "is_correct": false
+            },
+            {
+              "option_text": "7",
+              "is_correct": false
+            },
+            {
+              "option_text": "49",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Centre $= (\\text{Top-Left} - \\text{Bottom-Right})^2 + (\\text{Top-Right} - \\text{Bottom-Left})^2$. First: $(16-6)^2+(5-2)^2 = 109$; second: $(22-15)^2+(21-19)^2 = 53$; third: $(17-13)^2+(51-48)^2 = 16 + 9 = 25$."
+        },
+        {
+          "source_q": 25,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Which number will come in place of '?' in the given grid?",
+          "question_image": "output/ch15_figures/Ch15_Q25.png",
+          "options": [
+            {
+              "option_text": "35",
+              "is_correct": false
+            },
+            {
+              "option_text": "34",
+              "is_correct": true
+            },
+            {
+              "option_text": "44",
+              "is_correct": false
+            },
+            {
+              "option_text": "45",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In each row, $(\\text{Col }1 \\times \\text{Col }4) - (\\text{Col }2 + \\text{Col }3) = \\text{Col }5$: Row 1 gives $(4\\times 2)-(5+3)=0$; Row 2 gives $(7\\times 4)-(3+4)=21$; Row 3 gives $(6\\times 5)-(4+4)=22$; Row 4 gives $(9\\times 5)-(6+5) = 45 - 11 = 34$."
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In the cryptarithm $\\text{TWO} + \\text{TO} = \\text{ONCE}$, where each distinct letter stands for a distinct digit ($0$–$9$) and $T, O \\neq 0$, what will be the value of '$O$'?",
+          "numerical_lower_bound": "1",
+          "numerical_upper_bound": "1",
+          "solution_text": "Adding a 3-digit number $\\text{TWO}$ and a 2-digit number $\\text{TO}$ gives a 4-digit number $\\text{ONCE}$, so the thousands carry must be $O = 1$ (with $T = 9$, $N = 0$)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "In the cryptarithm $\\text{TWO} + \\text{TO} = \\text{ONCE}$, where each distinct letter stands for a distinct digit ($0$–$9$) and $T, O \\neq 0$, what will be the value of '$\\text{ONCE}$' if $W > 7$?",
+          "numerical_lower_bound": "1072",
+          "numerical_upper_bound": "1072",
+          "solution_text": "From thousands place carry, $T=9, O=1, N=0$, and units give $O+O = 1+1 = 2 = E$. Since $W > 7$ and $W \\neq 9$, $W = 8$, giving $C = 7$ ($981 + 91 = 1072$)."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Nazia goes to the movie hall twice a day, in the morning and in the evening. The cost of a morning show is Rs 75 and that of an evening show is Rs 100. If Nazia watched a total of 12 movies and spent Rs 1075, how many evening movie tickets did she buy?",
+          "numerical_lower_bound": "7",
+          "numerical_upper_bound": "7",
+          "solution_text": "Let evening tickets be $e$ and morning tickets be $12 - e$. Then $100e + 75(12-e) = 1075 \\implies 25e + 900 = 1075 \\implies 25e = 175 \\implies e = 7$."
+        },
+        {
+          "source_q": 14,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "A number is distributed into $4$ equal parts, then each of these into $3$ equal parts, and the resulting parts are split into $9$ equal groups each equal in value to the smallest prime number. Find the original number.",
+          "numerical_lower_bound": "216",
+          "numerical_upper_bound": "216",
+          "solution_text": "Working backwards from the smallest prime number ($2$): original number $= 4 \\times 3 \\times 9 \\times 2 = 216$."
+        },
+        {
+          "source_q": 15,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "A shepherd has 18 sheep. All but 8 die. How many sheep is he left with?",
+          "numerical_lower_bound": "8",
+          "numerical_upper_bound": "8",
+          "solution_text": "'All but 8 die' means $8$ sheep survived, so he is left with $8$ sheep."
+        },
+        {
+          "source_q": 16,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "In a chess tournament, each of six players plays every other player exactly once. How many matches will be played during the tournament?",
+          "numerical_lower_bound": "15",
+          "numerical_upper_bound": "15",
+          "solution_text": "Total matches $= \\binom{6}{2} = \\frac{6\\times 5}{2} = 15$."
+        },
+        {
+          "source_q": 17,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Between two bookends are five favourite puzzle books. If you arrange the five books in every possible order and make one arrangement per minute, how many hours would it take?",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Total arrangements $= 5! = 120$. At $1$ minute per arrangement, total time $= 120\\text{ min} = 2\\text{ hours}$."
+        },
+        {
+          "source_q": 18,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "P, Q, R, S and V play a game of cards. P says to Q, 'If you give me 3 cards, you will have as many as I have at this moment, while if S takes 5 cards from you, he will have as many as V has.' P and R together have twice as many cards as V has. Q and S together have the same number of cards as P and R together. If all five together have 150 cards, how many cards does R have?",
+          "numerical_lower_bound": "28",
+          "numerical_upper_bound": "28",
+          "solution_text": "$P+R = Q+S = 2V$, so $2V + 2V + V = 5V = 150 \\implies V = 30$. Also $Q - 3 = P$ and $S + 5 = V = 30 \\implies S = 25$. Since $Q+S = 60$, $Q = 35$, so $P = 35 - 3 = 32$. Finally $P+R = 60 \\implies R = 60 - 32 = 28$."
+        },
+        {
+          "source_q": 19,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "A number of friends decided to go on a picnic and planned to spend Rs 96 on eatables. Four of them did not turn up, so the remaining ones had to contribute Rs 4 each extra. How many friends attended the picnic?",
+          "numerical_lower_bound": "8",
+          "numerical_upper_bound": "8",
+          "solution_text": "Let $n$ friends attend ($n+4$ planned). Then $\\frac{96}{n} - \\frac{96}{n+4} = 4 \\implies n(n+4) = 96 \\implies n = 8$."
+        },
+        {
+          "source_q": 20,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a group of persons travelling in a train, 6 can speak Marathi, 15 can speak Tamil and 6 can speak Hindi. None speaks any other language. If 2 persons in the group can speak two languages and 1 person can speak all three languages, how many persons are there in the group?",
+          "numerical_lower_bound": "23",
+          "numerical_upper_bound": "23",
+          "solution_text": "Total persons $= (6 + 15 + 6) - (\\text{exactly }2) - 2\\times(\\text{all }3) = 27 - 2 - 2(1) = 23$."
+        }
+      ]
+    }
+  ]
+}

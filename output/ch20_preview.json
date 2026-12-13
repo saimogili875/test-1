@@ -1,0 +1,470 @@
+{
+  "topic": "Cubes and Dice",
+  "chapter": 20,
+  "class": "Class 10",
+  "subject": "Mental Ability",
+  "pictorial_count": 10,
+  "numerical_count": 10,
+  "questions": [
+    {
+      "source_q": 1,
+      "question_type": "SINGLE",
+      "difficulty": "EASY",
+      "question_text": "How many dots lie opposite to the face having four dots, when the given figure is folded to form a cube?",
+      "question_image": "output/ch20_figures/Ch20_Q01_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "Five",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "option_text": "Four",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "Two",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "Six",
+          "is_correct": false
+        }
+      ],
+      "correct": "A",
+      "book_answer": "(1) Five",
+      "solution_text": "On folding the net, alternate faces in a straight strip are opposite: 6 is opposite 3, 1 is opposite 2, and 4 is opposite 5.",
+      "flags": []
+    },
+    {
+      "source_q": 2,
+      "question_type": "SINGLE",
+      "difficulty": "MEDIUM",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F).",
+      "question_image": "output/ch20_figures/Ch20_Q02_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "(B) & (C) only",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "(A), (C) & (D) only",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "option_text": "(B) & (D) only",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "(A) & (D) only",
+          "is_correct": false
+        }
+      ],
+      "correct": "B",
+      "book_answer": "(2) (A), (C) & (D) only",
+      "solution_text": "From the net (F), the top shaded face is opposite the circle-dot face, so they cannot appear together. Cube (B) shows the circle-dot face adjacent to both shaded faces, which is impossible. Cubes (A), (C), and (D) can be formed.",
+      "flags": []
+    },
+    {
+      "source_q": 3,
+      "question_type": "SINGLE",
+      "difficulty": "MEDIUM",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F).",
+      "question_image": "output/ch20_figures/Ch20_Q03_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "(A) & (B) only",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "(A), (B) & (D) only",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "option_text": "(A) & (D) only",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "(A), (B) & (C) only",
+          "is_correct": false
+        }
+      ],
+      "correct": "B",
+      "book_answer": "(2) (A), (B) & (D) only",
+      "solution_text": "Folding the net outward places the full shaded face, the dot face, and the middle blank face mutually adjacent with cyclic orientation matching (A), (B), and (D). Cube (C) has the reverse orientation around the dot face.",
+      "flags": []
+    },
+    {
+      "source_q": 4,
+      "question_type": "SINGLE",
+      "difficulty": "MEDIUM",
+      "question_text": "Choose the box that is similar to the box formed from the given sheet of paper (F).",
+      "question_image": "output/ch20_figures/Ch20_Q04_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "(A) only",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "(A), (B) & (C) only",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "(B) & (C) only",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "(A), (B), (C) & (D)",
+          "is_correct": true
+        }
+      ],
+      "correct": "D",
+      "book_answer": "(4) (A), (B), (C) & (D)",
+      "solution_text": "In net (F), each of the three marked faces (dot, +, and O) is opposite one of the three blank faces. Thus all three symbols are mutually adjacent and every cube (A), (B), (C), and (D) matches a valid corner orientation.",
+      "flags": []
+    },
+    {
+      "source_q": 5,
+      "question_type": "SINGLE",
+      "difficulty": "EASY",
+      "question_text": "Observe the dots on a dice (one to six dots) in the following figures. How many dots are contained on the face opposite to that containing two dots?",
+      "question_image": "output/ch20_figures/Ch20_Q05_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "Four",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "option_text": "Three",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "Six",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "Five",
+          "is_correct": false
+        }
+      ],
+      "correct": "A",
+      "book_answer": "(1) Four",
+      "solution_text": "Both positions (A) and (B) share faces with 1 dot and 5 dots. Hence the remaining visible faces—2 dots in (A) and 4 dots in (B)—are opposite each other.",
+      "flags": []
+    },
+    {
+      "source_q": 6,
+      "question_type": "SINGLE",
+      "difficulty": "MEDIUM",
+      "question_text": "Three positions of a dice are given. Based on them, find out which number is found opposite the number 5 in the given cube.",
+      "question_image": "output/ch20_figures/Ch20_Q06_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "1",
+          "is_correct": true
+        },
+        {
+          "label": "B",
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "3",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "6",
+          "is_correct": false
+        }
+      ],
+      "correct": "A",
+      "book_answer": "(1) 1",
+      "solution_text": "From (i) and (iii), 1 and 4 are common so 6 is opposite 2. Rotating from (i) to (ii) keeps 6 fixed as adjacent to 1, 4, 3, and 5; matching orientation around 6 places 5 opposite 1.",
+      "flags": []
+    },
+    {
+      "source_q": 7,
+      "question_type": "SINGLE",
+      "difficulty": "EASY",
+      "question_text": "The six faces of a dice have been marked with alphabets P, Q, R, S, T and U respectively. This dice is rolled down two times. The two positions are shown below. The alphabet opposite the face with alphabet 'Q' is:",
+      "question_image": "output/ch20_figures/Ch20_Q07_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "U",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "T",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "P",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "option_text": "S",
+          "is_correct": false
+        }
+      ],
+      "correct": "C",
+      "book_answer": "(3) P",
+      "solution_text": "T sits on the same front-right face in both views, so rotating 180 degrees around the T axis sends top P opposite top Q and front-left R opposite front-left U. Thus P is opposite Q.",
+      "flags": []
+    },
+    {
+      "source_q": 8,
+      "question_type": "SINGLE",
+      "difficulty": "EASY",
+      "question_text": "See these two different positions of a dice when rolled two times. Which number on the face lies opposite to the face with number '3' on it?",
+      "question_image": "output/ch20_figures/Ch20_Q08_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "4",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "5",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "2",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "option_text": "1",
+          "is_correct": false
+        }
+      ],
+      "correct": "C",
+      "book_answer": "(3) 2",
+      "solution_text": "From the two positions, 3 is adjacent to 6, 4, 1, and 5. The only remaining number, 2, must lie opposite 3.",
+      "flags": []
+    },
+    {
+      "source_q": 14,
+      "question_type": "SINGLE",
+      "difficulty": "EASY",
+      "question_text": "Which of the following dice cannot be obtained on folding the given figure (X) along the edges?",
+      "question_image": "output/ch20_figures/Ch20_Q14_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "Figure (1)",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "Figure (2)",
+          "is_correct": true
+        },
+        {
+          "label": "C",
+          "option_text": "Figure (3)",
+          "is_correct": false
+        },
+        {
+          "label": "D",
+          "option_text": "Figure (4)",
+          "is_correct": false
+        }
+      ],
+      "correct": "B",
+      "book_answer": "(2)",
+      "solution_text": "In net (X), @ and chi are alternate faces, so they lie on opposite faces and cannot be adjacent. Figure (2) shows both @ and chi together, so it cannot be formed.",
+      "flags": []
+    },
+    {
+      "source_q": 24,
+      "question_type": "SINGLE",
+      "difficulty": "MEDIUM",
+      "question_text": "Count the number of smallest equal blocks in the following figure.",
+      "question_image": "output/ch20_figures/Ch20_Q24_fig.png",
+      "options": [
+        {
+          "label": "A",
+          "option_text": "100",
+          "is_correct": false
+        },
+        {
+          "label": "B",
+          "option_text": "96",
+          "is_correct": false
+        },
+        {
+          "label": "C",
+          "option_text": "108",
+          "is_correct": true
+        },
+        {
+          "label": "D",
+          "option_text": "118",
+          "is_correct": false
+        }
+      ],
+      "correct": "C",
+      "book_answer": "(3) 108",
+      "solution_text": "Counting the three stepped rectangular sections: front section = $3 \\times 2 \\times 2 = 12$, middle section = $3 \\times 3 \\times 4 = 36$, and back section = $5 \\times 2 \\times 6 = 60$. Total = $12 + 36 + 60 = 108$.",
+      "flags": []
+    },
+    {
+      "source_q": 9,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 1.",
+      "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
+      "numerical_lower_bound": 4,
+      "numerical_upper_bound": 4,
+      "correct": "4",
+      "book_answer": "(4) 4",
+      "solution_text": "Comparing the first two positions, 2 and 3 are common faces, so 1 is opposite 4.",
+      "flags": []
+    },
+    {
+      "source_q": 10,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 6.",
+      "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
+      "numerical_lower_bound": 3,
+      "numerical_upper_bound": 3,
+      "correct": "3",
+      "book_answer": "(3) 3",
+      "solution_text": "Comparing the second and third positions, 2 and 4 are common faces, so 3 is opposite 6.",
+      "flags": []
+    },
+    {
+      "source_q": 11,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "Study the given four different positions of a dice and find the number opposite to number 2.",
+      "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
+      "numerical_lower_bound": 5,
+      "numerical_upper_bound": 5,
+      "correct": "5",
+      "book_answer": "(2) 5",
+      "solution_text": "Since 1 is opposite 4 and 3 is opposite 6, the remaining pair is 2 opposite 5.",
+      "flags": []
+    },
+    {
+      "source_q": 12,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "Study the given four different positions of a dice. Find the difference between the maximum and the minimum sum of the numbers on the opposite faces of the given dices.",
+      "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
+      "numerical_lower_bound": 4,
+      "numerical_upper_bound": 4,
+      "correct": "4",
+      "book_answer": "(4) 4",
+      "solution_text": "Opposite pairs are $(1,4)$, $(3,6)$, and $(2,5)$ with sums $1+4=5$, $3+6=9$, and $2+5=7$. Difference = $9 - 5 = 4$.",
+      "flags": []
+    },
+    {
+      "source_q": 13,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "Study the given four different positions of a dice. Find the difference between the numbers on the opposite faces in each case.",
+      "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
+      "numerical_lower_bound": 3,
+      "numerical_upper_bound": 3,
+      "correct": "3",
+      "book_answer": "(3) 3",
+      "solution_text": "For each opposite pair: $4 - 1 = 3$, $6 - 3 = 3$, and $5 - 2 = 3$.",
+      "flags": []
+    },
+    {
+      "source_q": 15,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "A cube is painted blue on all faces and divided into 125 smaller cubes of equal size. How many cubes are not painted on any face?",
+      "question_image": null,
+      "numerical_lower_bound": 27,
+      "numerical_upper_bound": 27,
+      "correct": "27",
+      "book_answer": "(1) 27",
+      "solution_text": "Here $n = \\sqrt[3]{125} = 5$. Unpainted inner cubes = $(n - 2)^3 = (5 - 2)^3 = 27$.",
+      "flags": []
+    },
+    {
+      "source_q": 16,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "A cube is painted blue on all faces and divided into 125 smaller cubes of equal size. How many cubes are painted on one face only?",
+      "question_image": null,
+      "numerical_lower_bound": 54,
+      "numerical_upper_bound": 54,
+      "correct": "54",
+      "book_answer": "(4) 54",
+      "solution_text": "With $n = 5$, cubes painted on one face only = $6(n - 2)^2 = 6(5 - 2)^2 = 54$.",
+      "flags": []
+    },
+    {
+      "source_q": 19,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on three surfaces.",
+      "question_image": null,
+      "numerical_lower_bound": 8,
+      "numerical_upper_bound": 8,
+      "correct": "8",
+      "book_answer": "(1) 8",
+      "solution_text": "Only the corner cubes have 3 painted faces, and every cube has $8$ corners.",
+      "flags": []
+    },
+    {
+      "source_q": 20,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on two surfaces.",
+      "question_image": null,
+      "numerical_lower_bound": 12,
+      "numerical_upper_bound": 12,
+      "correct": "12",
+      "book_answer": "(4) 12",
+      "solution_text": "Here $n = \\sqrt[3]{27} = 3$. Cubes with 2 painted surfaces = $12(n - 2) = 12(3 - 2) = 12$.",
+      "flags": []
+    },
+    {
+      "source_q": 21,
+      "question_type": "NUMERICAL",
+      "difficulty": "EASY",
+      "question_text": "A cube is painted red on all of its faces and then cut into 27 small cubes of equal size. Find the total number of small cubes which are painted red exactly on one surface.",
+      "question_image": null,
+      "numerical_lower_bound": 6,
+      "numerical_upper_bound": 6,
+      "correct": "6",
+      "book_answer": "(3) 6",
+      "solution_text": "With $n = 3$, cubes with 1 painted surface = $6(n - 2)^2 = 6(3 - 2)^2 = 6$.",
+      "flags": []
+    }
+  ]
+}

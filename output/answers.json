@@ -1,0 +1,3945 @@
+{
+  "1": {
+    "chapter": 1,
+    "chapter_name": "Number Series",
+    "expected": 55,
+    "found": 55,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 3,
+        "letter": "C"
+      },
+      "23": {
+        "num": 2,
+        "letter": "B"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      },
+      "26": {
+        "num": 3,
+        "letter": "C"
+      },
+      "27": {
+        "num": 1,
+        "letter": "A"
+      },
+      "28": {
+        "num": 2,
+        "letter": "B"
+      },
+      "29": {
+        "num": 1,
+        "letter": "A"
+      },
+      "30": {
+        "num": 3,
+        "letter": "C"
+      },
+      "31": {
+        "num": 2,
+        "letter": "B"
+      },
+      "32": {
+        "num": 3,
+        "letter": "C"
+      },
+      "33": {
+        "num": 2,
+        "letter": "B"
+      },
+      "34": {
+        "num": 1,
+        "letter": "A"
+      },
+      "35": {
+        "num": 1,
+        "letter": "A"
+      },
+      "36": {
+        "num": 1,
+        "letter": "A"
+      },
+      "37": {
+        "num": 3,
+        "letter": "C"
+      },
+      "38": {
+        "num": 2,
+        "letter": "B"
+      },
+      "39": {
+        "num": 1,
+        "letter": "A"
+      },
+      "40": {
+        "num": 4,
+        "letter": "D"
+      },
+      "41": {
+        "num": 2,
+        "letter": "B"
+      },
+      "42": {
+        "num": 2,
+        "letter": "B"
+      },
+      "43": {
+        "num": 3,
+        "letter": "C"
+      },
+      "44": {
+        "num": 2,
+        "letter": "B"
+      },
+      "45": {
+        "num": 3,
+        "letter": "C"
+      },
+      "46": {
+        "num": 1,
+        "letter": "A"
+      },
+      "47": {
+        "num": 2,
+        "letter": "B"
+      },
+      "48": {
+        "num": 1,
+        "letter": "A"
+      },
+      "49": {
+        "num": 3,
+        "letter": "C"
+      },
+      "50": {
+        "num": 2,
+        "letter": "B"
+      },
+      "51": {
+        "num": 3,
+        "letter": "C"
+      },
+      "52": {
+        "num": 2,
+        "letter": "B"
+      },
+      "53": {
+        "num": 2,
+        "letter": "B"
+      },
+      "54": {
+        "num": 1,
+        "letter": "A"
+      },
+      "55": {
+        "num": 3,
+        "letter": "C"
+      }
+    }
+  },
+  "2": {
+    "chapter": 2,
+    "chapter_name": "Alphabetical and Alphanumeric Series",
+    "expected": 50,
+    "found": 50,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 4,
+        "letter": "D"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 1,
+        "letter": "A"
+      },
+      "10": {
+        "num": 1,
+        "letter": "A"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 3,
+        "letter": "C"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 4,
+        "letter": "D"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 4,
+        "letter": "D"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      },
+      "26": {
+        "num": 1,
+        "letter": "A"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      },
+      "28": {
+        "num": 1,
+        "letter": "A"
+      },
+      "29": {
+        "num": 3,
+        "letter": "C"
+      },
+      "30": {
+        "num": 3,
+        "letter": "C"
+      },
+      "31": {
+        "num": 3,
+        "letter": "C"
+      },
+      "32": {
+        "num": 1,
+        "letter": "A"
+      },
+      "33": {
+        "num": 3,
+        "letter": "C"
+      },
+      "34": {
+        "num": 2,
+        "letter": "B"
+      },
+      "35": {
+        "num": 4,
+        "letter": "D"
+      },
+      "36": {
+        "num": 1,
+        "letter": "A"
+      },
+      "37": {
+        "num": 4,
+        "letter": "D"
+      },
+      "38": {
+        "num": 3,
+        "letter": "C"
+      },
+      "39": {
+        "num": 3,
+        "letter": "C"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      },
+      "41": {
+        "num": 1,
+        "letter": "A"
+      },
+      "42": {
+        "num": 2,
+        "letter": "B"
+      },
+      "43": {
+        "num": 3,
+        "letter": "C"
+      },
+      "44": {
+        "num": 2,
+        "letter": "B"
+      },
+      "45": {
+        "num": 3,
+        "letter": "C"
+      },
+      "46": {
+        "num": 4,
+        "letter": "D"
+      },
+      "47": {
+        "num": 1,
+        "letter": "A"
+      },
+      "48": {
+        "num": 3,
+        "letter": "C"
+      },
+      "49": {
+        "num": 4,
+        "letter": "D"
+      },
+      "50": {
+        "num": 2,
+        "letter": "B"
+      }
+    }
+  },
+  "3": {
+    "chapter": 3,
+    "chapter_name": "Analogy (Verbal)",
+    "expected": 55,
+    "found": 55,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 1,
+        "letter": "A"
+      },
+      "5": {
+        "num": 2,
+        "letter": "B"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 4,
+        "letter": "D"
+      },
+      "13": {
+        "num": 3,
+        "letter": "C"
+      },
+      "14": {
+        "num": 3,
+        "letter": "C"
+      },
+      "15": {
+        "num": 4,
+        "letter": "D"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 4,
+        "letter": "D"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 1,
+        "letter": "A"
+      },
+      "26": {
+        "num": 3,
+        "letter": "C"
+      },
+      "27": {
+        "num": 3,
+        "letter": "C"
+      },
+      "28": {
+        "num": 3,
+        "letter": "C"
+      },
+      "29": {
+        "num": 3,
+        "letter": "C"
+      },
+      "30": {
+        "num": 3,
+        "letter": "C"
+      },
+      "31": {
+        "num": 3,
+        "letter": "C"
+      },
+      "32": {
+        "num": 2,
+        "letter": "B"
+      },
+      "33": {
+        "num": 1,
+        "letter": "A"
+      },
+      "34": {
+        "num": 4,
+        "letter": "D"
+      },
+      "35": {
+        "num": 4,
+        "letter": "D"
+      },
+      "36": {
+        "num": 1,
+        "letter": "A"
+      },
+      "37": {
+        "num": 1,
+        "letter": "A"
+      },
+      "38": {
+        "num": 2,
+        "letter": "B"
+      },
+      "39": {
+        "num": 4,
+        "letter": "D"
+      },
+      "40": {
+        "num": 4,
+        "letter": "D"
+      },
+      "41": {
+        "num": 3,
+        "letter": "C"
+      },
+      "42": {
+        "num": 3,
+        "letter": "C"
+      },
+      "43": {
+        "num": 1,
+        "letter": "A"
+      },
+      "44": {
+        "num": 3,
+        "letter": "C"
+      },
+      "45": {
+        "num": 1,
+        "letter": "A"
+      },
+      "46": {
+        "num": 4,
+        "letter": "D"
+      },
+      "47": {
+        "num": 2,
+        "letter": "B"
+      },
+      "48": {
+        "num": 3,
+        "letter": "C"
+      },
+      "49": {
+        "num": 2,
+        "letter": "B"
+      },
+      "50": {
+        "num": 4,
+        "letter": "D"
+      },
+      "51": {
+        "num": 2,
+        "letter": "B"
+      },
+      "52": {
+        "num": 1,
+        "letter": "A"
+      },
+      "53": {
+        "num": 2,
+        "letter": "B"
+      },
+      "54": {
+        "num": 1,
+        "letter": "A"
+      },
+      "55": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "4": {
+    "chapter": 4,
+    "chapter_name": "Classification (Verbal)",
+    "expected": 40,
+    "found": 40,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 1,
+        "letter": "A"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 3,
+        "letter": "C"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 3,
+        "letter": "C"
+      },
+      "18": {
+        "num": 2,
+        "letter": "B"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 2,
+        "letter": "B"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 1,
+        "letter": "A"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 1,
+        "letter": "A"
+      },
+      "28": {
+        "num": 3,
+        "letter": "C"
+      },
+      "29": {
+        "num": 4,
+        "letter": "D"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      },
+      "31": {
+        "num": 2,
+        "letter": "B"
+      },
+      "32": {
+        "num": 2,
+        "letter": "B"
+      },
+      "33": {
+        "num": 2,
+        "letter": "B"
+      },
+      "34": {
+        "num": 4,
+        "letter": "D"
+      },
+      "35": {
+        "num": 3,
+        "letter": "C"
+      },
+      "36": {
+        "num": 1,
+        "letter": "A"
+      },
+      "37": {
+        "num": 3,
+        "letter": "C"
+      },
+      "38": {
+        "num": 1,
+        "letter": "A"
+      },
+      "39": {
+        "num": 4,
+        "letter": "D"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "5": {
+    "chapter": 5,
+    "chapter_name": "Direction Test",
+    "expected": 27,
+    "found": 27,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 1,
+        "letter": "A"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 2,
+        "letter": "B"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 4,
+        "letter": "D"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 4,
+        "letter": "D"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 1,
+        "letter": "A"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 1,
+        "letter": "A"
+      },
+      "26": {
+        "num": 1,
+        "letter": "A"
+      },
+      "27": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "6": {
+    "chapter": 6,
+    "chapter_name": "Coding-Decoding",
+    "expected": 75,
+    "found": 75,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 4,
+        "letter": "D"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 1,
+        "letter": "A"
+      },
+      "9": {
+        "num": 1,
+        "letter": "A"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 1,
+        "letter": "A"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 2,
+        "letter": "B"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      },
+      "26": {
+        "num": 4,
+        "letter": "D"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      },
+      "28": {
+        "num": 1,
+        "letter": "A"
+      },
+      "29": {
+        "num": 1,
+        "letter": "A"
+      },
+      "30": {
+        "num": 2,
+        "letter": "B"
+      },
+      "31": {
+        "num": 2,
+        "letter": "B"
+      },
+      "32": {
+        "num": 2,
+        "letter": "B"
+      },
+      "33": {
+        "num": 4,
+        "letter": "D"
+      },
+      "34": {
+        "num": 3,
+        "letter": "C"
+      },
+      "35": {
+        "num": 1,
+        "letter": "A"
+      },
+      "36": {
+        "num": 1,
+        "letter": "A"
+      },
+      "37": {
+        "num": 1,
+        "letter": "A"
+      },
+      "38": {
+        "num": 2,
+        "letter": "B"
+      },
+      "39": {
+        "num": 4,
+        "letter": "D"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      },
+      "41": {
+        "num": 2,
+        "letter": "B"
+      },
+      "42": {
+        "num": 3,
+        "letter": "C"
+      },
+      "43": {
+        "num": 4,
+        "letter": "D"
+      },
+      "44": {
+        "num": 4,
+        "letter": "D"
+      },
+      "45": {
+        "num": 2,
+        "letter": "B"
+      },
+      "46": {
+        "num": 4,
+        "letter": "D"
+      },
+      "47": {
+        "num": 2,
+        "letter": "B"
+      },
+      "48": {
+        "num": 3,
+        "letter": "C"
+      },
+      "49": {
+        "num": 3,
+        "letter": "C"
+      },
+      "50": {
+        "num": 3,
+        "letter": "C"
+      },
+      "51": {
+        "num": 2,
+        "letter": "B"
+      },
+      "52": {
+        "num": 4,
+        "letter": "D"
+      },
+      "53": {
+        "num": 3,
+        "letter": "C"
+      },
+      "54": {
+        "num": 2,
+        "letter": "B"
+      },
+      "55": {
+        "num": 3,
+        "letter": "C"
+      },
+      "56": {
+        "num": 2,
+        "letter": "B"
+      },
+      "57": {
+        "num": 4,
+        "letter": "D"
+      },
+      "58": {
+        "num": 4,
+        "letter": "D"
+      },
+      "59": {
+        "num": 1,
+        "letter": "A"
+      },
+      "60": {
+        "num": 4,
+        "letter": "D"
+      },
+      "61": {
+        "num": 4,
+        "letter": "D"
+      },
+      "62": {
+        "num": 4,
+        "letter": "D"
+      },
+      "63": {
+        "num": 2,
+        "letter": "B"
+      },
+      "64": {
+        "num": 3,
+        "letter": "C"
+      },
+      "65": {
+        "num": 2,
+        "letter": "B"
+      },
+      "66": {
+        "num": 2,
+        "letter": "B"
+      },
+      "67": {
+        "num": 4,
+        "letter": "D"
+      },
+      "68": {
+        "num": 1,
+        "letter": "A"
+      },
+      "69": {
+        "num": 2,
+        "letter": "B"
+      },
+      "70": {
+        "num": 3,
+        "letter": "C"
+      },
+      "71": {
+        "num": 3,
+        "letter": "C"
+      },
+      "72": {
+        "num": 4,
+        "letter": "D"
+      },
+      "73": {
+        "num": 1,
+        "letter": "A"
+      },
+      "74": {
+        "num": 2,
+        "letter": "B"
+      },
+      "75": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "7": {
+    "chapter": 7,
+    "chapter_name": "Blood Relation",
+    "expected": 24,
+    "found": 24,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 4,
+        "letter": "D"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 1,
+        "letter": "A"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 1,
+        "letter": "A"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 4,
+        "letter": "D"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 3,
+        "letter": "C"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 2,
+        "letter": "B"
+      },
+      "23": {
+        "num": 2,
+        "letter": "B"
+      },
+      "24": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "8": {
+    "chapter": 8,
+    "chapter_name": "Venn Diagram",
+    "expected": 50,
+    "found": 50,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 2,
+        "letter": "B"
+      },
+      "23": {
+        "num": 4,
+        "letter": "D"
+      },
+      "24": {
+        "num": 1,
+        "letter": "A"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 2,
+        "letter": "B"
+      },
+      "28": {
+        "num": 2,
+        "letter": "B"
+      },
+      "29": {
+        "num": 3,
+        "letter": "C"
+      },
+      "30": {
+        "num": 1,
+        "letter": "A"
+      },
+      "31": {
+        "num": 1,
+        "letter": "A"
+      },
+      "32": {
+        "num": 3,
+        "letter": "C"
+      },
+      "33": {
+        "num": 2,
+        "letter": "B"
+      },
+      "34": {
+        "num": 1,
+        "letter": "A"
+      },
+      "35": {
+        "num": 1,
+        "letter": "A"
+      },
+      "36": {
+        "num": 2,
+        "letter": "B"
+      },
+      "37": {
+        "num": 3,
+        "letter": "C"
+      },
+      "38": {
+        "num": 2,
+        "letter": "B"
+      },
+      "39": {
+        "num": 3,
+        "letter": "C"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      },
+      "41": {
+        "num": 2,
+        "letter": "B"
+      },
+      "42": {
+        "num": 3,
+        "letter": "C"
+      },
+      "43": {
+        "num": 1,
+        "letter": "A"
+      },
+      "44": {
+        "num": 4,
+        "letter": "D"
+      },
+      "45": {
+        "num": 4,
+        "letter": "D"
+      },
+      "46": {
+        "num": 3,
+        "letter": "C"
+      },
+      "47": {
+        "num": 2,
+        "letter": "B"
+      },
+      "48": {
+        "num": 3,
+        "letter": "C"
+      },
+      "49": {
+        "num": 2,
+        "letter": "B"
+      },
+      "50": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "9": {
+    "chapter": 9,
+    "chapter_name": "Syllogism",
+    "expected": 27,
+    "found": 27,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 1,
+        "letter": "A"
+      },
+      "5": {
+        "num": 2,
+        "letter": "B"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 2,
+        "letter": "B"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 3,
+        "letter": "C"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 4,
+        "letter": "D"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "10": {
+    "chapter": 10,
+    "chapter_name": "Mathematical Operations",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 4,
+        "letter": "D"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 3,
+        "letter": "C"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 1,
+        "letter": "A"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "11": {
+    "chapter": 11,
+    "chapter_name": "Ranking Test",
+    "expected": 15,
+    "found": 15,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      }
+    }
+  },
+  "12": {
+    "chapter": 12,
+    "chapter_name": "Number and Alphabet Test",
+    "expected": 28,
+    "found": 28,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 4,
+        "letter": "D"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 1,
+        "letter": "A"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 1,
+        "letter": "A"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 2,
+        "letter": "B"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 1,
+        "letter": "A"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 2,
+        "letter": "B"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      },
+      "28": {
+        "num": 3,
+        "letter": "C"
+      }
+    }
+  },
+  "13": {
+    "chapter": 13,
+    "chapter_name": "Analytical Reasoning",
+    "expected": 80,
+    "found": 80,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 1,
+        "letter": "A"
+      },
+      "8": {
+        "num": 1,
+        "letter": "A"
+      },
+      "9": {
+        "num": 1,
+        "letter": "A"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 2,
+        "letter": "B"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 1,
+        "letter": "A"
+      },
+      "26": {
+        "num": 1,
+        "letter": "A"
+      },
+      "27": {
+        "num": 3,
+        "letter": "C"
+      },
+      "28": {
+        "num": 4,
+        "letter": "D"
+      },
+      "29": {
+        "num": 4,
+        "letter": "D"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      },
+      "31": {
+        "num": 4,
+        "letter": "D"
+      },
+      "32": {
+        "num": 3,
+        "letter": "C"
+      },
+      "33": {
+        "num": 4,
+        "letter": "D"
+      },
+      "34": {
+        "num": 2,
+        "letter": "B"
+      },
+      "35": {
+        "num": 4,
+        "letter": "D"
+      },
+      "36": {
+        "num": 4,
+        "letter": "D"
+      },
+      "37": {
+        "num": 4,
+        "letter": "D"
+      },
+      "38": {
+        "num": 1,
+        "letter": "A"
+      },
+      "39": {
+        "num": 4,
+        "letter": "D"
+      },
+      "40": {
+        "num": 4,
+        "letter": "D"
+      },
+      "41": {
+        "num": 1,
+        "letter": "A"
+      },
+      "42": {
+        "num": 3,
+        "letter": "C"
+      },
+      "43": {
+        "num": 3,
+        "letter": "C"
+      },
+      "44": {
+        "num": 2,
+        "letter": "B"
+      },
+      "45": {
+        "num": 4,
+        "letter": "D"
+      },
+      "46": {
+        "num": 3,
+        "letter": "C"
+      },
+      "47": {
+        "num": 1,
+        "letter": "A"
+      },
+      "48": {
+        "num": 3,
+        "letter": "C"
+      },
+      "49": {
+        "num": 1,
+        "letter": "A"
+      },
+      "50": {
+        "num": 3,
+        "letter": "C"
+      },
+      "51": {
+        "num": 4,
+        "letter": "D"
+      },
+      "52": {
+        "num": 4,
+        "letter": "D"
+      },
+      "53": {
+        "num": 1,
+        "letter": "A"
+      },
+      "54": {
+        "num": 2,
+        "letter": "B"
+      },
+      "55": {
+        "num": 4,
+        "letter": "D"
+      },
+      "56": {
+        "num": 4,
+        "letter": "D"
+      },
+      "57": {
+        "num": 3,
+        "letter": "C"
+      },
+      "58": {
+        "num": 3,
+        "letter": "C"
+      },
+      "59": {
+        "num": 3,
+        "letter": "C"
+      },
+      "60": {
+        "num": 4,
+        "letter": "D"
+      },
+      "61": {
+        "num": 3,
+        "letter": "C"
+      },
+      "62": {
+        "num": 2,
+        "letter": "B"
+      },
+      "63": {
+        "num": 4,
+        "letter": "D"
+      },
+      "64": {
+        "num": 4,
+        "letter": "D"
+      },
+      "65": {
+        "num": 1,
+        "letter": "A"
+      },
+      "66": {
+        "num": 3,
+        "letter": "C"
+      },
+      "67": {
+        "num": 1,
+        "letter": "A"
+      },
+      "68": {
+        "num": 3,
+        "letter": "C"
+      },
+      "69": {
+        "num": 4,
+        "letter": "D"
+      },
+      "70": {
+        "num": 3,
+        "letter": "C"
+      },
+      "71": {
+        "num": 3,
+        "letter": "C"
+      },
+      "72": {
+        "num": 1,
+        "letter": "A"
+      },
+      "73": {
+        "num": 2,
+        "letter": "B"
+      },
+      "74": {
+        "num": 3,
+        "letter": "C"
+      },
+      "75": {
+        "num": 4,
+        "letter": "D"
+      },
+      "76": {
+        "num": 1,
+        "letter": "A"
+      },
+      "77": {
+        "num": 4,
+        "letter": "D"
+      },
+      "78": {
+        "num": 4,
+        "letter": "D"
+      },
+      "79": {
+        "num": 1,
+        "letter": "A"
+      },
+      "80": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "14": {
+    "chapter": 14,
+    "chapter_name": "Calendar, Clock and Time",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 3,
+        "letter": "C"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 1,
+        "letter": "A"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 3,
+        "letter": "C"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 3,
+        "letter": "C"
+      },
+      "22": {
+        "num": 2,
+        "letter": "B"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      }
+    }
+  },
+  "15": {
+    "chapter": 15,
+    "chapter_name": "Miscellaneous (Verbal)",
+    "expected": 40,
+    "found": 40,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 1,
+        "letter": "A"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 1,
+        "letter": "A"
+      },
+      "19": {
+        "num": 3,
+        "letter": "C"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 3,
+        "letter": "C"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 1,
+        "letter": "A"
+      },
+      "28": {
+        "num": 2,
+        "letter": "B"
+      },
+      "29": {
+        "num": 3,
+        "letter": "C"
+      },
+      "30": {
+        "num": 2,
+        "letter": "B"
+      },
+      "31": {
+        "num": 1,
+        "letter": "A"
+      },
+      "32": {
+        "num": 1,
+        "letter": "A"
+      },
+      "33": {
+        "num": 1,
+        "letter": "A"
+      },
+      "34": {
+        "num": 2,
+        "letter": "B"
+      },
+      "35": {
+        "num": 2,
+        "letter": "B"
+      },
+      "36": {
+        "num": 2,
+        "letter": "B"
+      },
+      "37": {
+        "num": 1,
+        "letter": "A"
+      },
+      "38": {
+        "num": 1,
+        "letter": "A"
+      },
+      "39": {
+        "num": 1,
+        "letter": "A"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "16": {
+    "chapter": 16,
+    "chapter_name": "Series (Non-Verbal)",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 2,
+        "letter": "B"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 1,
+        "letter": "A"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 2,
+        "letter": "B"
+      },
+      "25": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "17": {
+    "chapter": 17,
+    "chapter_name": "Analogy (Non-Verbal)",
+    "expected": 24,
+    "found": 24,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 1,
+        "letter": "A"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 2,
+        "letter": "B"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 1,
+        "letter": "A"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 2,
+        "letter": "B"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "18": {
+    "chapter": 18,
+    "chapter_name": "Classification (Non-Verbal)",
+    "expected": 40,
+    "found": 40,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 1,
+        "letter": "A"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 4,
+        "letter": "D"
+      },
+      "14": {
+        "num": 1,
+        "letter": "A"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 1,
+        "letter": "A"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 4,
+        "letter": "D"
+      },
+      "21": {
+        "num": 4,
+        "letter": "D"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 3,
+        "letter": "C"
+      },
+      "26": {
+        "num": 2,
+        "letter": "B"
+      },
+      "27": {
+        "num": 2,
+        "letter": "B"
+      },
+      "28": {
+        "num": 4,
+        "letter": "D"
+      },
+      "29": {
+        "num": 4,
+        "letter": "D"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      },
+      "31": {
+        "num": 4,
+        "letter": "D"
+      },
+      "32": {
+        "num": 4,
+        "letter": "D"
+      },
+      "33": {
+        "num": 3,
+        "letter": "C"
+      },
+      "34": {
+        "num": 2,
+        "letter": "B"
+      },
+      "35": {
+        "num": 3,
+        "letter": "C"
+      },
+      "36": {
+        "num": 3,
+        "letter": "C"
+      },
+      "37": {
+        "num": 2,
+        "letter": "B"
+      },
+      "38": {
+        "num": 4,
+        "letter": "D"
+      },
+      "39": {
+        "num": 1,
+        "letter": "A"
+      },
+      "40": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "19": {
+    "chapter": 19,
+    "chapter_name": "Diagrammatic Puzzles",
+    "expected": 15,
+    "found": 15,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 2,
+        "letter": "B"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 4,
+        "letter": "D"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 1,
+        "letter": "A"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 1,
+        "letter": "A"
+      },
+      "15": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "20": {
+    "chapter": 20,
+    "chapter_name": "Cubes and Dice",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 1,
+        "letter": "A"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 2,
+        "letter": "B"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 4,
+        "letter": "D"
+      },
+      "13": {
+        "num": 3,
+        "letter": "C"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 3,
+        "letter": "C"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 1,
+        "letter": "A"
+      },
+      "20": {
+        "num": 4,
+        "letter": "D"
+      },
+      "21": {
+        "num": 3,
+        "letter": "C"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 3,
+        "letter": "C"
+      }
+    }
+  },
+  "21": {
+    "chapter": 21,
+    "chapter_name": "Water Images",
+    "expected": 30,
+    "found": 30,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 2,
+        "letter": "B"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 2,
+        "letter": "B"
+      },
+      "7": {
+        "num": 1,
+        "letter": "A"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 3,
+        "letter": "C"
+      },
+      "14": {
+        "num": 3,
+        "letter": "C"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 3,
+        "letter": "C"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 1,
+        "letter": "A"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 2,
+        "letter": "B"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      },
+      "26": {
+        "num": 3,
+        "letter": "C"
+      },
+      "27": {
+        "num": 1,
+        "letter": "A"
+      },
+      "28": {
+        "num": 2,
+        "letter": "B"
+      },
+      "29": {
+        "num": 2,
+        "letter": "B"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "22": {
+    "chapter": 22,
+    "chapter_name": "Mirror Images",
+    "expected": 30,
+    "found": 30,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 2,
+        "letter": "B"
+      },
+      "4": {
+        "num": 1,
+        "letter": "A"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 4,
+        "letter": "D"
+      },
+      "10": {
+        "num": 1,
+        "letter": "A"
+      },
+      "11": {
+        "num": 1,
+        "letter": "A"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 1,
+        "letter": "A"
+      },
+      "17": {
+        "num": 3,
+        "letter": "C"
+      },
+      "18": {
+        "num": 2,
+        "letter": "B"
+      },
+      "19": {
+        "num": 4,
+        "letter": "D"
+      },
+      "20": {
+        "num": 2,
+        "letter": "B"
+      },
+      "21": {
+        "num": 3,
+        "letter": "C"
+      },
+      "22": {
+        "num": 4,
+        "letter": "D"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 1,
+        "letter": "A"
+      },
+      "26": {
+        "num": 4,
+        "letter": "D"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      },
+      "28": {
+        "num": 1,
+        "letter": "A"
+      },
+      "29": {
+        "num": 1,
+        "letter": "A"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "23": {
+    "chapter": 23,
+    "chapter_name": "Incomplete Figures",
+    "expected": 30,
+    "found": 30,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 1,
+        "letter": "A"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 3,
+        "letter": "C"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 4,
+        "letter": "D"
+      },
+      "7": {
+        "num": 1,
+        "letter": "A"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 1,
+        "letter": "A"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 1,
+        "letter": "A"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 3,
+        "letter": "C"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 1,
+        "letter": "A"
+      },
+      "22": {
+        "num": 3,
+        "letter": "C"
+      },
+      "23": {
+        "num": 1,
+        "letter": "A"
+      },
+      "24": {
+        "num": 4,
+        "letter": "D"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      },
+      "26": {
+        "num": 4,
+        "letter": "D"
+      },
+      "27": {
+        "num": 4,
+        "letter": "D"
+      },
+      "28": {
+        "num": 4,
+        "letter": "D"
+      },
+      "29": {
+        "num": 1,
+        "letter": "A"
+      },
+      "30": {
+        "num": 4,
+        "letter": "D"
+      }
+    }
+  },
+  "24": {
+    "chapter": 24,
+    "chapter_name": "Embedded Figures",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 4,
+        "letter": "D"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 1,
+        "letter": "A"
+      },
+      "7": {
+        "num": 1,
+        "letter": "A"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 3,
+        "letter": "C"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 4,
+        "letter": "D"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 3,
+        "letter": "C"
+      },
+      "15": {
+        "num": 2,
+        "letter": "B"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 4,
+        "letter": "D"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 1,
+        "letter": "A"
+      },
+      "23": {
+        "num": 3,
+        "letter": "C"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 2,
+        "letter": "B"
+      }
+    }
+  },
+  "25": {
+    "chapter": 25,
+    "chapter_name": "Transparent Paper Folding",
+    "expected": 20,
+    "found": 20,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 2,
+        "letter": "B"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 4,
+        "letter": "D"
+      },
+      "4": {
+        "num": 4,
+        "letter": "D"
+      },
+      "5": {
+        "num": 1,
+        "letter": "A"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 3,
+        "letter": "C"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 4,
+        "letter": "D"
+      },
+      "11": {
+        "num": 2,
+        "letter": "B"
+      },
+      "12": {
+        "num": 1,
+        "letter": "A"
+      },
+      "13": {
+        "num": 3,
+        "letter": "C"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 2,
+        "letter": "B"
+      },
+      "17": {
+        "num": 1,
+        "letter": "A"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 4,
+        "letter": "D"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      }
+    }
+  },
+  "26": {
+    "chapter": 26,
+    "chapter_name": "Paper Folding and Cutting",
+    "expected": 20,
+    "found": 20,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 1,
+        "letter": "A"
+      },
+      "2": {
+        "num": 3,
+        "letter": "C"
+      },
+      "3": {
+        "num": 3,
+        "letter": "C"
+      },
+      "4": {
+        "num": 3,
+        "letter": "C"
+      },
+      "5": {
+        "num": 2,
+        "letter": "B"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 2,
+        "letter": "B"
+      },
+      "8": {
+        "num": 2,
+        "letter": "B"
+      },
+      "9": {
+        "num": 2,
+        "letter": "B"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 3,
+        "letter": "C"
+      },
+      "12": {
+        "num": 3,
+        "letter": "C"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 4,
+        "letter": "D"
+      },
+      "15": {
+        "num": 3,
+        "letter": "C"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 4,
+        "letter": "D"
+      },
+      "19": {
+        "num": 4,
+        "letter": "D"
+      },
+      "20": {
+        "num": 1,
+        "letter": "A"
+      }
+    }
+  },
+  "27": {
+    "chapter": 27,
+    "chapter_name": "Miscellaneous (Non-Verbal)",
+    "expected": 25,
+    "found": 25,
+    "missing": [],
+    "answers": {
+      "1": {
+        "num": 3,
+        "letter": "C"
+      },
+      "2": {
+        "num": 2,
+        "letter": "B"
+      },
+      "3": {
+        "num": 1,
+        "letter": "A"
+      },
+      "4": {
+        "num": 3,
+        "letter": "C"
+      },
+      "5": {
+        "num": 3,
+        "letter": "C"
+      },
+      "6": {
+        "num": 3,
+        "letter": "C"
+      },
+      "7": {
+        "num": 4,
+        "letter": "D"
+      },
+      "8": {
+        "num": 3,
+        "letter": "C"
+      },
+      "9": {
+        "num": 3,
+        "letter": "C"
+      },
+      "10": {
+        "num": 2,
+        "letter": "B"
+      },
+      "11": {
+        "num": 4,
+        "letter": "D"
+      },
+      "12": {
+        "num": 2,
+        "letter": "B"
+      },
+      "13": {
+        "num": 2,
+        "letter": "B"
+      },
+      "14": {
+        "num": 2,
+        "letter": "B"
+      },
+      "15": {
+        "num": 1,
+        "letter": "A"
+      },
+      "16": {
+        "num": 4,
+        "letter": "D"
+      },
+      "17": {
+        "num": 4,
+        "letter": "D"
+      },
+      "18": {
+        "num": 3,
+        "letter": "C"
+      },
+      "19": {
+        "num": 2,
+        "letter": "B"
+      },
+      "20": {
+        "num": 3,
+        "letter": "C"
+      },
+      "21": {
+        "num": 2,
+        "letter": "B"
+      },
+      "22": {
+        "num": 3,
+        "letter": "C"
+      },
+      "23": {
+        "num": 2,
+        "letter": "B"
+      },
+      "24": {
+        "num": 3,
+        "letter": "C"
+      },
+      "25": {
+        "num": 3,
+        "letter": "C"
+      }
+    }
+  }
+}

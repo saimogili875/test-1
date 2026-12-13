@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-AOD-03",
+  "diagram_metadata": {
+    "chapter": "Application of Derivative",
+    "topic": "Angle Between Curves",
+    "description": "Intersecting curves y = x^2 and y = sqrt(x) at P(1, 1) with angle of intersection"
+  },
+  "canvas": {
+    "width": 580,
+    "height": 460,
+    "aspect_ratio": "29:23",
+    "padding": 44
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -0.5,
+    "x_max": 2.5,
+    "y_min": -0.5,
+    "y_max": 2.5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 0.5
+  },
+  "objects": [
+    {
+      "id": "curve_1",
+      "type": "function_graph",
+      "function": "x^2",
+      "domain": [-0.5, 1.55],
+      "style": { "stroke": "#38bdf8", "stroke_width": 2.5 },
+      "label": "y = x²"
+    },
+    {
+      "id": "curve_2",
+      "type": "function_graph",
+      "function": "sqrt(x)",
+      "domain": [0, 2.4],
+      "style": { "stroke": "#a78bfa", "stroke_width": 2.5 },
+      "label": "y = √x"
+    },
+    {
+      "id": "tan_1",
+      "type": "curve_tangent",
+      "geometry": { "function_id": "curve_1", "at_x": 1 },
+      "style": { "stroke": "#38bdf8", "stroke_width": 1.4, "stroke_dasharray": "4 4" },
+      "show_contact_point": false
+    },
+    {
+      "id": "tan_2",
+      "type": "curve_tangent",
+      "geometry": { "function_id": "curve_2", "at_x": 1 },
+      "style": { "stroke": "#a78bfa", "stroke_width": 1.4, "stroke_dasharray": "4 4" },
+      "show_contact_point": false
+    },
+    {
+      "id": "angle_p",
+      "type": "angle_between_curves",
+      "geometry": {
+        "function_1": "curve_1",
+        "function_2": "curve_2",
+        "at_x": 1,
+        "radius": 0.45
+      },
+      "style": { "stroke": "#fbbf24", "stroke_width": 2 },
+      "label": "θ ≈ 36.9°"
+    },
+    {
+      "id": "point_p",
+      "type": "point",
+      "geometry": { "coordinates": [1, 1] },
+      "style": { "fill": "#fbbf24", "marker_radius": 5 },
+      "label": "P (1, 1)",
+      "label_position": "top-left"
+    }
+  ],
+  "constraints": [],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

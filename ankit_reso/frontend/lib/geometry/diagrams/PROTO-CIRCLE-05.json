@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-CIRCLE-05",
+  "diagram_metadata": {
+    "chapter": "Circle",
+    "topic": "Intersecting Circles",
+    "description": "Two intersecting circles C1 and C2 with calculated intersection points A and B"
+  },
+  "canvas": {
+    "width": 560,
+    "height": 520,
+    "aspect_ratio": "14:13",
+    "padding": 48
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -5,
+    "x_max": 7,
+    "y_min": -5,
+    "y_max": 5,
+    "equal_axis_scale": true,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "circle_1",
+      "type": "circle",
+      "geometry": {
+        "center": [-1, 0],
+        "radius": 3
+      },
+      "style": {
+        "stroke": "#38bdf8",
+        "stroke_width": 2.4,
+        "fill": "#38bdf8",
+        "fill_opacity": 0.05
+      },
+      "label": "C₁"
+    },
+    {
+      "id": "circle_2",
+      "type": "circle",
+      "geometry": {
+        "center": [2.5, 0],
+        "radius": 2.5
+      },
+      "style": {
+        "stroke": "#34d399",
+        "stroke_width": 2.4,
+        "fill": "#34d399",
+        "fill_opacity": 0.05
+      },
+      "label": "C₂"
+    },
+    {
+      "id": "center_1",
+      "type": "point",
+      "geometry": {
+        "coordinates": [-1, 0]
+      },
+      "style": {
+        "fill": "#38bdf8",
+        "marker_radius": 4
+      },
+      "label": "O₁",
+      "label_position": "bottom-left"
+    },
+    {
+      "id": "center_2",
+      "type": "point",
+      "geometry": {
+        "coordinates": [2.5, 0]
+      },
+      "style": {
+        "fill": "#34d399",
+        "marker_radius": 4
+      },
+      "label": "O₂",
+      "label_position": "bottom-right"
+    },
+    {
+      "id": "intersections_1_2",
+      "type": "intersection",
+      "geometry": {
+        "object_1": "circle_1",
+        "object_2": "circle_2"
+      },
+      "style": {
+        "fill": "#f43f5e",
+        "marker_radius": 5
+      },
+      "labels": ["A", "B"],
+      "visible": true
+    },
+    {
+      "id": "point_a",
+      "type": "point",
+      "geometry": {
+        "from_intersection": "intersections_1_2",
+        "index": 0
+      },
+      "visible": false
+    },
+    {
+      "id": "point_b",
+      "type": "point",
+      "geometry": {
+        "from_intersection": "intersections_1_2",
+        "index": 1
+      },
+      "visible": false
+    },
+    {
+      "id": "common_chord",
+      "type": "segment",
+      "geometry": {
+        "from": "point_a",
+        "to": "point_b"
+      },
+      "style": {
+        "stroke": "#f43f5e",
+        "stroke_width": 1.8,
+        "stroke_dasharray": "5 4"
+      },
+      "label": "AB"
+    }
+  ],
+  "constraints": [
+    {
+      "type": "point_on_circle",
+      "object_1": "point_a",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "point_on_circle",
+      "object_1": "point_a",
+      "object_2": "circle_2"
+    },
+    {
+      "type": "point_on_circle",
+      "object_1": "point_b",
+      "object_2": "circle_1"
+    },
+    {
+      "type": "point_on_circle",
+      "object_1": "point_b",
+      "object_2": "circle_2"
+    }
+  ],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

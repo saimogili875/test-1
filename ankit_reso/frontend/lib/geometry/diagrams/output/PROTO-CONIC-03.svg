@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;max-width:100%;display:block;" role="img" aria-label="Hyperbola x²/4 - y²/4 = 1 with both branches, foci, and dashed asymptotes">
+<defs>
+    <marker id="axis-arrow-PROTO-CONIC-03" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#475569" />
+    </marker>
+  </defs>
+<rect x="0" y="0" width="560" height="460" rx="12" fill="#0b1120" />
+<g class="geometry-grid">
+<line x1="56.80" y1="44.00" x2="56.80" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="94.00" y1="44.00" x2="94.00" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="131.20" y1="44.00" x2="131.20" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="168.40" y1="44.00" x2="168.40" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="205.60" y1="44.00" x2="205.60" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="242.80" y1="44.00" x2="242.80" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="280.00" y1="44.00" x2="280.00" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="317.20" y1="44.00" x2="317.20" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="354.40" y1="44.00" x2="354.40" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="391.60" y1="44.00" x2="391.60" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="428.80" y1="44.00" x2="428.80" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="466.00" y1="44.00" x2="466.00" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="503.20" y1="44.00" x2="503.20" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="416.00" x2="503.20" y2="416.00" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="378.80" x2="503.20" y2="378.80" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="341.60" x2="503.20" y2="341.60" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="304.40" x2="503.20" y2="304.40" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="267.20" x2="503.20" y2="267.20" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="230.00" x2="503.20" y2="230.00" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="192.80" x2="503.20" y2="192.80" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="155.60" x2="503.20" y2="155.60" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="118.40" x2="503.20" y2="118.40" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="81.20" x2="503.20" y2="81.20" stroke="#1e293b" stroke-width="1" />
+<line x1="56.80" y1="44.00" x2="503.20" y2="44.00" stroke="#1e293b" stroke-width="1" />
+</g>
+<g class="geometry-axes">
+<line x1="56.80" y1="230.00" x2="503.20" y2="230.00" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CONIC-03)" />
+<text x="513.20" y="234.00" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">x</text>
+<line x1="280.00" y1="416.00" x2="280.00" y2="44.00" stroke="#475569" stroke-width="1.4" marker-end="url(#axis-arrow-PROTO-CONIC-03)" />
+<text x="288.00" y="38.00" fill="#94a3b8" font-size="13" font-style="italic" font-family="ui-serif, Georgia, serif">y</text>
+</g>
+<g class="geometry-shaded-regions">
+</g>
+<g class="geometry-circles">
+</g>
+<g class="geometry-arcs">
+</g>
+<g class="geometry-curves">
+<path d="M 549.40 488.93 L 540.66 479.81 L 532.22 470.99 L 524.08 462.46 L 516.23 454.20 L 508.65 446.21 L 501.35 438.47 L 494.31 430.98 L 487.52 423.73 L 480.98 416.71 L 474.68 409.90 L 468.61 403.31 L 462.76 396.93 L 457.12 390.74 L 451.70 384.74 L 446.48 378.93 L 441.45 373.29 L 436.62 367.82 L 431.97 362.52 L 427.50 357.37 L 423.21 352.37 L 419.09 347.51 L 415.13 342.80 L 411.33 338.22 L 407.68 333.76 L 404.19 329.43 L 400.84 325.22 L 397.64 321.12 L 394.57 317.13 L 391.64 313.24 L 388.85 309.45 L 386.18 305.75 L 383.63 302.14 L 381.21 298.62 L 378.91 295.18 L 376.73 291.82 L 374.66 288.53 L 372.70 285.30 L 370.86 282.15 L 369.12 279.05 L 367.48 276.02 L 365.95 273.04 L 364.52 270.10 L 363.19 267.22 L 361.96 264.38 L 360.83 261.58 L 359.79 258.82 L 358.84 256.09 L 357.99 253.40 L 357.23 250.73 L 356.57 248.08 L 355.99 245.46 L 355.50 242.86 L 355.11 240.27 L 354.80 237.69 L 354.58 235.12 L 354.44 232.56 L 354.40 230.00 L 354.44 227.44 L 354.58 224.88 L 354.80 222.31 L 355.11 219.73 L 355.50 217.14 L 355.99 214.54 L 356.57 211.92 L 357.23 209.27 L 357.99 206.60 L 358.84 203.91 L 359.79 201.18 L 360.83 198.42 L 361.96 195.62 L 363.19 192.78 L 364.52 189.90 L 365.95 186.96 L 367.48 183.98 L 369.12 180.95 L 370.86 177.85 L 372.70 174.70 L 374.66 171.47 L 376.73 168.18 L 378.91 164.82 L 381.21 161.38 L 383.63 157.86 L 386.18 154.25 L 388.85 150.55 L 391.64 146.76 L 394.57 142.87 L 397.64 138.88 L 400.84 134.78 L 404.19 130.57 L 407.68 126.24 L 411.33 121.78 L 415.13 117.20 L 419.09 112.49 L 423.21 107.63 L 427.50 102.63 L 431.97 97.48 L 436.62 92.18 L 441.45 86.71 L 446.48 81.07 L 451.70 75.26 L 457.12 69.26 L 462.76 63.07 L 468.61 56.69 L 474.68 50.10 L 480.98 43.29 L 487.52 36.27 L 494.31 29.02 L 501.35 21.53 L 508.65 13.79 L 516.23 5.80 L 524.08 -2.46 L 532.22 -10.99 L 540.66 -19.81 L 549.40 -28.93" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M 10.60 488.93 L 19.34 479.81 L 27.78 470.99 L 35.92 462.46 L 43.77 454.20 L 51.35 446.21 L 58.65 438.47 L 65.69 430.98 L 72.48 423.73 L 79.02 416.71 L 85.32 409.90 L 91.39 403.31 L 97.24 396.93 L 102.88 390.74 L 108.30 384.74 L 113.52 378.93 L 118.55 373.29 L 123.38 367.82 L 128.03 362.52 L 132.50 357.37 L 136.79 352.37 L 140.91 347.51 L 144.87 342.80 L 148.67 338.22 L 152.32 333.76 L 155.81 329.43 L 159.16 325.22 L 162.36 321.12 L 165.43 317.13 L 168.36 313.24 L 171.15 309.45 L 173.82 305.75 L 176.37 302.14 L 178.79 298.62 L 181.09 295.18 L 183.27 291.82 L 185.34 288.53 L 187.30 285.30 L 189.14 282.15 L 190.88 279.05 L 192.52 276.02 L 194.05 273.04 L 195.48 270.10 L 196.81 267.22 L 198.04 264.38 L 199.17 261.58 L 200.21 258.82 L 201.16 256.09 L 202.01 253.40 L 202.77 250.73 L 203.43 248.08 L 204.01 245.46 L 204.50 242.86 L 204.89 240.27 L 205.20 237.69 L 205.42 235.12 L 205.56 232.56 L 205.60 230.00 L 205.56 227.44 L 205.42 224.88 L 205.20 222.31 L 204.89 219.73 L 204.50 217.14 L 204.01 214.54 L 203.43 211.92 L 202.77 209.27 L 202.01 206.60 L 201.16 203.91 L 200.21 201.18 L 199.17 198.42 L 198.04 195.62 L 196.81 192.78 L 195.48 189.90 L 194.05 186.96 L 192.52 183.98 L 190.88 180.95 L 189.14 177.85 L 187.30 174.70 L 185.34 171.47 L 183.27 168.18 L 181.09 164.82 L 178.79 161.38 L 176.37 157.86 L 173.82 154.25 L 171.15 150.55 L 168.36 146.76 L 165.43 142.87 L 162.36 138.88 L 159.16 134.78 L 155.81 130.57 L 152.32 126.24 L 148.67 121.78 L 144.87 117.20 L 140.91 112.49 L 136.79 107.63 L 132.50 102.63 L 128.03 97.48 L 123.38 92.18 L 118.55 86.71 L 113.52 81.07 L 108.30 75.26 L 102.88 69.26 L 97.24 63.07 L 91.39 56.69 L 85.32 50.10 L 79.02 43.29 L 72.48 36.27 L 65.69 29.02 L 58.65 21.53 L 51.35 13.79 L 43.77 5.80 L 35.92 -2.46 L 27.78 -10.99 L 19.34 -19.81 L 10.60 -28.93" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="131.38" y="82.18" fill="#38bdf8" font-size="12" font-weight="600" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">x²/4 - y²/4 = 1</text>
+</g>
+<g class="geometry-lines">
+<line x1="94.00" y1="416.00" x2="466.00" y2="44.00" stroke="#f472b6" stroke-width="1.6" stroke-dasharray="6 4" />
+<text x="391.60" y="108.40" fill="#f472b6" font-size="12" font-weight="600" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif">Asymptote</text>
+<line x1="466.00" y1="416.00" x2="94.00" y2="44.00" stroke="#f472b6" stroke-width="1.6" stroke-dasharray="6 4" />
+</g>
+<g class="geometry-segments">
+</g>
+<g class="geometry-angles">
+</g>
+<g class="geometry-points">
+<circle cx="174.78" cy="230.00" r="4.5" fill="#fbbf24" stroke="#0b1120" stroke-width="1.5" />
+<text x="174.78" y="218.00" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">F₁</text>
+<circle cx="385.22" cy="230.00" r="4.5" fill="#fbbf24" stroke="#0b1120" stroke-width="1.5" />
+<text x="385.22" y="218.00" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#0b1120" stroke-width="3" stroke-linejoin="round" font-family="ui-sans-serif, system-ui, sans-serif">F₂</text>
+</g>
+</svg>

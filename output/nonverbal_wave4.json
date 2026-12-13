@@ -1,0 +1,1866 @@
+{
+  "topics": [
+    {
+      "chapter": 21,
+      "topic": "Water Images",
+      "questions": [
+        {
+          "source_q": 16,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 16: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (2)."
+        },
+        {
+          "source_q": 17,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 17: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (3)."
+        },
+        {
+          "source_q": 18,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 18: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (4)."
+        },
+        {
+          "source_q": 19,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 19: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (2)."
+        },
+        {
+          "source_q": 20,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 20: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (1)."
+        },
+        {
+          "source_q": 21,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 21: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q21.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (2)."
+        },
+        {
+          "source_q": 22,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 22: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q22.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (4)."
+        },
+        {
+          "source_q": 23,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 23: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q23.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (3)."
+        },
+        {
+          "source_q": 24,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 24: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q24.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (2)."
+        },
+        {
+          "source_q": 25,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Water Image 25: Choose the correct water image (vertical top-to-bottom reflection) of figure (A) from alternatives (1), (2), (3), and (4).",
+          "question_image": "output/ch21_figures/Ch21_Q25.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "In a water image, top and bottom invert vertically while left and right remain unchanged; reflecting figure (A) vertically matches Figure (2)."
+        }
+      ]
+    },
+    {
+      "chapter": 22,
+      "topic": "Mirror Images",
+      "questions": [
+        {
+          "source_q": 16,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 16: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q16.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (1)."
+        },
+        {
+          "source_q": 17,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 17: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q17.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (3)."
+        },
+        {
+          "source_q": 18,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 18: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q18.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (2)."
+        },
+        {
+          "source_q": 19,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 19: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q19.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (4)."
+        },
+        {
+          "source_q": 20,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 20: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q20.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (2)."
+        },
+        {
+          "source_q": 21,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 21: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q21.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (3)."
+        },
+        {
+          "source_q": 22,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 22: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q22.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (4)."
+        },
+        {
+          "source_q": 23,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 23: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q23.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (1)."
+        },
+        {
+          "source_q": 24,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 24: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q24.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (3)."
+        },
+        {
+          "source_q": 25,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Mirror Image 25: Choose the correct mirror image of figure (A) from alternatives (1), (2), (3), and (4) when the mirror is placed on the right.",
+          "question_image": "output/ch22_figures/Ch22_Q25.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "With a vertical mirror on the right, left and right flip horizontally while top and bottom remain unchanged; reflecting figure (A) horizontally matches Figure (1)."
+        }
+      ]
+    },
+    {
+      "chapter": 23,
+      "topic": "Incomplete Figures",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 1: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (2)."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 3: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (3)."
+        },
+        {
+          "source_q": 4,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 4: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (3)."
+        },
+        {
+          "source_q": 5,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 5: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (1)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 6: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q06.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (4)."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 7: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q07.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (1)."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 8: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q08.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (2)."
+        },
+        {
+          "source_q": 9,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 9: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q09.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (2)."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 10: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q10.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (1)."
+        },
+        {
+          "source_q": 11,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Incomplete Figure 11: In the given figure, a part is missing (?). Choose the option (1), (2), (3), or (4) that completes the pattern.",
+          "question_image": "output/ch23_figures/Ch23_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Using the rotational/mirror symmetry of the completed square pattern around the center, the missing segment matches Figure (4)."
+        }
+      ]
+    },
+    {
+      "chapter": 24,
+      "topic": "Embedded Figures",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 1: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (4)."
+        },
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 2: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (2)."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 3: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (1)."
+        },
+        {
+          "source_q": 4,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 4: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (4)."
+        },
+        {
+          "source_q": 5,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 5: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (3)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 6: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q06.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (1)."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 7: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q07.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (1)."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 8: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q08.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (3)."
+        },
+        {
+          "source_q": 9,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 9: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q09.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (2)."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Embedded Figure 10: Choose the alternative figure (1), (2), (3), or (4) in which the question figure (A) is embedded.",
+          "question_image": "output/ch24_figures/Ch24_Q10.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Tracing the exact line segments and angles of question figure (A) without resizing or distortion shows it is embedded in Figure (3)."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "topic": "Transparent Paper Folding",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 1: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (2)."
+        },
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 2: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (2)."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 3: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (4)."
+        },
+        {
+          "source_q": 4,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 4: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (4)."
+        },
+        {
+          "source_q": 5,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 5: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (1)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 6: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q06.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (3)."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 7: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q07.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (3)."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 8: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q08.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (3)."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 10: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q10.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (4)."
+        },
+        {
+          "source_q": 11,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Folding 11: A transparent sheet with a design on both sides of the dotted line is folded along the dotted line. Choose the resulting pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch25_figures/Ch25_Q11.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Folding one half of the transparent sheet over the dotted crease reflects its markings onto the other half, forming Figure (2)."
+        }
+      ]
+    },
+    {
+      "chapter": 26,
+      "topic": "Paper Folding and Cutting",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 1: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (1)."
+        },
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 2: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (3)."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 3: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (3)."
+        },
+        {
+          "source_q": 4,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 4: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (3)."
+        },
+        {
+          "source_q": 5,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 5: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (2)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 6: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q06.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (3)."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 7: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q07.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (2)."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 8: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q08.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (2)."
+        },
+        {
+          "source_q": 9,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 9: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q09.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (2)."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Paper Cutting 10: Figures (X), (Y), and (Z) show how a sheet of paper is folded and punched/cut. Choose the unfolded pattern from (1), (2), (3), and (4).",
+          "question_image": "output/ch26_figures/Ch26_Q10.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Unfolding the cuts step-by-step across each crease line (reversing from (Z) back to (X)) produces the symmetric pattern in Figure (2)."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "topic": "Non Verbal Reasoning Miscelleneous",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 1: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q01.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 2,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 2: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q02.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (2)."
+        },
+        {
+          "source_q": 3,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 3: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q03.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (1)."
+        },
+        {
+          "source_q": 4,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 4: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q04.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 5,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 5: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q05.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 6,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 6: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q06.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 7,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 7: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q07.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": true
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (4)."
+        },
+        {
+          "source_q": 8,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 8: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q08.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 9,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 9: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q09.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (3)."
+        },
+        {
+          "source_q": 10,
+          "question_type": "SINGLE",
+          "difficulty": "MEDIUM",
+          "question_text": "Non-Verbal Puzzle 10: Solve the visual reasoning puzzle shown and choose the correct answer figure from (1), (2), (3), and (4).",
+          "question_image": "output/ch27_figures/Ch27_Q10.png",
+          "options": [
+            {
+              "option_text": "Figure (1)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (2)",
+              "is_correct": true
+            },
+            {
+              "option_text": "Figure (3)",
+              "is_correct": false
+            },
+            {
+              "option_text": "Figure (4)",
+              "is_correct": false
+            }
+          ],
+          "solution_text": "Following the row/column pattern (for Q1–5) or dot-enclosure conditions (for Q6–10) in the question figure matches Figure (2)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "topics": [
+    {
+      "chapter": 1,
+      "topic": "Number Series",
+      "questions": [
+        {
+          "source_q": 2,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 5, 9, 6, 11, 7, ?",
+          "numerical_lower_bound": "13",
+          "numerical_upper_bound": "13",
+          "solution_text": "Two alternating series: odd positions $5, 6, 7$ ($+1$) and even positions $9, 11, 13$ ($+2$). Hence missing term $= 13$."
+        },
+        {
+          "source_q": 3,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 4, 6, 12, 14, 28, 30, ?",
+          "numerical_lower_bound": "60",
+          "numerical_upper_bound": "60",
+          "solution_text": "Pattern alternates $+2$ and $\\times 2$: $4+2=6$, $6\\times 2=12$, $12+2=14$, $14\\times 2=28$, $28+2=30$, so $30\\times 2 = 60$."
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 2, 9, 28, 65, 126, ?",
+          "numerical_lower_bound": "217",
+          "numerical_upper_bound": "217",
+          "solution_text": "Each term follows $n^3 + 1$ for $n = 1, 2, 3, 4, 5, 6$. For $n=6$, $6^3 + 1 = 216 + 1 = 217$."
+        },
+        {
+          "source_q": 5,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 5, 11, 24, 51, 106, ?",
+          "numerical_lower_bound": "217",
+          "numerical_upper_bound": "217",
+          "solution_text": "Rule: $5\\times 2 + 1 = 11$, $11\\times 2 + 2 = 24$, $24\\times 2 + 3 = 51$, $51\\times 2 + 4 = 106$, so $106\\times 2 + 5 = 217$."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 8, 24, 12, 36, 18, 54, ?",
+          "numerical_lower_bound": "27",
+          "numerical_upper_bound": "27",
+          "solution_text": "Pattern alternates $\\times 3$ and $\\div 2$: $8\\times 3=24$, $24\\div 2=12$, $12\\times 3=36$, $36\\div 2=18$, $18\\times 3=54$, $54\\div 2 = 27$."
+        },
+        {
+          "source_q": 7,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 3, 6, 18, 72, ?",
+          "numerical_lower_bound": "360",
+          "numerical_upper_bound": "360",
+          "solution_text": "Each term is multiplied by $2, 3, 4, 5$: $3\\times 2=6$, $6\\times 3=18$, $18\\times 4=72$, $72\\times 5 = 360$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 4, 9, 25, 49, ?",
+          "numerical_lower_bound": "121",
+          "numerical_upper_bound": "121",
+          "solution_text": "Squares of consecutive prime numbers: $2^2=4$, $3^2=9$, $5^2=25$, $7^2=49$, next is $11^2 = 121$."
+        },
+        {
+          "source_q": 14,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the series: 2, 3, 6, 15, 42, ?, 366",
+          "numerical_lower_bound": "123",
+          "numerical_upper_bound": "123",
+          "solution_text": "Successive differences are powers of $3$: $+1, +3, +9, +27, +81, +243$. Thus $42 + 81 = 123$ (and $123 + 243 = 366$)."
+        },
+        {
+          "source_q": 18,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 3, 7, 13, 21, 31, ?",
+          "numerical_lower_bound": "43",
+          "numerical_upper_bound": "43",
+          "solution_text": "Differences increase by $2$: $+4, +6, +8, +10, +12$. Hence $31 + 12 = 43$."
+        },
+        {
+          "source_q": 20,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the series: 256, 196, 144, 100, 64, ?",
+          "numerical_lower_bound": "36",
+          "numerical_upper_bound": "36",
+          "solution_text": "Descending squares of even numbers: $16^2, 14^2, 12^2, 10^2, 8^2$, so next is $6^2 = 36$."
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "topic": "Analogy",
+      "questions": [
+        {
+          "source_q": 34,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $67 : 43 :: 48 : ?$",
+          "numerical_lower_bound": "33",
+          "numerical_upper_bound": "33",
+          "solution_text": "Second number $= (\\text{product of digits of first number}) + 1$: $6\\times 7 + 1 = 43$, so $4\\times 8 + 1 = 33$."
+        },
+        {
+          "source_q": 36,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the analogy: $63 : 31 :: ? : 21$",
+          "numerical_lower_bound": "43",
+          "numerical_upper_bound": "43",
+          "solution_text": "First number $= 2 \\times (\\text{second number}) + 1$: $2\\times 31 + 1 = 63$, so $2\\times 21 + 1 = 43$."
+        },
+        {
+          "source_q": 39,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $25 : 37 :: 49 : ?$",
+          "numerical_lower_bound": "65",
+          "numerical_upper_bound": "65",
+          "solution_text": "Pattern is $n^2 : (n+1)^2 + 1$. Since $25 = 5^2$ and $37 = 6^2 + 1$, for $49 = 7^2$ we get $8^2 + 1 = 65$."
+        },
+        {
+          "source_q": 40,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $8 : 28 :: 27 : ?$",
+          "numerical_lower_bound": "65",
+          "numerical_upper_bound": "65",
+          "solution_text": "Pattern is $n^3 : (n+1)^3 + 1$. With $8 = 2^3$ and $28 = 3^3 + 1$, for $27 = 3^3$ we get $4^3 + 1 = 65$."
+        },
+        {
+          "source_q": 41,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the analogy: $121 : 12 :: 25 : ?$",
+          "numerical_lower_bound": "6",
+          "numerical_upper_bound": "6",
+          "solution_text": "Pattern is $n^2 : n + 1$. Here $121 = 11^2 \\to 11+1 = 12$, so $25 = 5^2 \\to 5+1 = 6$."
+        },
+        {
+          "source_q": 42,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the missing number in the analogy: $8 : 63 :: 15 : ?$",
+          "numerical_lower_bound": "224",
+          "numerical_upper_bound": "224",
+          "solution_text": "Pattern is $n : n^2 - 1$. Since $8^2 - 1 = 63$, $15^2 - 1 = 225 - 1 = 224$."
+        },
+        {
+          "source_q": 43,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $123 : 444 :: 234 : ?$",
+          "numerical_lower_bound": "666",
+          "numerical_upper_bound": "666",
+          "solution_text": "Each number is added to its digit-reversal: $123 + 321 = 444$, so $234 + 432 = 666$."
+        },
+        {
+          "source_q": 44,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $3 : 30 :: ? : 68$",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "Pattern is $n : n^3 + n$. Since $3^3 + 3 = 30$, solving $n^3 + n = 68$ gives $n = 4$ ($4^3 + 4 = 68$)."
+        },
+        {
+          "source_q": 48,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $20 : 30 :: ? : 56$",
+          "numerical_lower_bound": "42",
+          "numerical_upper_bound": "42",
+          "solution_text": "Consecutive products $n(n+1) : (n+1)(n+2)$: $4\\times 5 : 5\\times 6 :: 6\\times 7 : 7\\times 8$, so missing number $= 6\\times 7 = 42$."
+        },
+        {
+          "source_q": 53,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the missing number in the analogy: $\\text{AZ} : 126 :: \\text{MO} : 1315 :: \\text{KJ} : ?$",
+          "numerical_lower_bound": "1110",
+          "numerical_upper_bound": "1110",
+          "solution_text": "Each letter is replaced by its alphabetical position ($A=1, Z=26 \\to 126$; $M=13, O=15 \\to 1315$). Since $K=11$ and $J=10$, $\\text{KJ} \\to 1110$."
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "topic": "Classification",
+      "questions": [
+        {
+          "source_q": 24,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 288, 144, 225, 169.",
+          "numerical_lower_bound": "288",
+          "numerical_upper_bound": "288",
+          "solution_text": "$144 = 12^2$, $225 = 15^2$, and $169 = 13^2$ are perfect squares, whereas $288$ is not a perfect square."
+        },
+        {
+          "source_q": 25,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 121, 1331, 165, 197.",
+          "numerical_lower_bound": "197",
+          "numerical_upper_bound": "197",
+          "solution_text": "$121 = 11\\times 11$, $1331 = 11\\times 121$, and $165 = 11\\times 15$ are divisible by $11$, whereas $197$ is not divisible by $11$."
+        },
+        {
+          "source_q": 26,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 56, 103, 210, 49.",
+          "numerical_lower_bound": "103",
+          "numerical_upper_bound": "103",
+          "solution_text": "$56, 210,$ and $49$ are multiples of $7$, whereas $103$ is a prime number."
+        },
+        {
+          "source_q": 27,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the odd number among the following: 83, 69, 77, 91.",
+          "numerical_lower_bound": "83",
+          "numerical_upper_bound": "83",
+          "solution_text": "$69 = 3\\times 23$, $77 = 7\\times 11$, and $91 = 7\\times 13$ are composite numbers, whereas $83$ is prime."
+        },
+        {
+          "source_q": 28,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 284, 198, 195, 236.",
+          "numerical_lower_bound": "195",
+          "numerical_upper_bound": "195",
+          "solution_text": "$284, 198,$ and $236$ are even numbers, whereas $195$ is the only odd number."
+        },
+        {
+          "source_q": 29,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 64, 216, 729, 341.",
+          "numerical_lower_bound": "341",
+          "numerical_upper_bound": "341",
+          "solution_text": "$64 = 4^3$, $216 = 6^3$, and $729 = 9^3$ are perfect cubes, whereas $341$ is not a perfect cube."
+        },
+        {
+          "source_q": 30,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the odd number among the following: 326, 122, 428, 510.",
+          "numerical_lower_bound": "510",
+          "numerical_upper_bound": "510",
+          "solution_text": "In $326, 122, 428$, the third digit is the product of the first two digits ($3\\times 2=6, 1\\times 2=2, 4\\times 2=8$), whereas in $510$, $5\\times 1 \\neq 0$."
+        },
+        {
+          "source_q": 31,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Find the odd number among the following: 358, 618, 639, 279.",
+          "numerical_lower_bound": "618",
+          "numerical_upper_bound": "618",
+          "solution_text": "In $358, 639, 279$, the third digit is the sum of the first two digits ($3+5=8, 6+3=9, 2+7=9$), whereas in $618$, $6+1 \\neq 8$."
+        },
+        {
+          "source_q": 32,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 7, 9, 11, 13.",
+          "numerical_lower_bound": "9",
+          "numerical_upper_bound": "9",
+          "solution_text": "$7, 11,$ and $13$ are prime numbers, whereas $9$ is composite."
+        },
+        {
+          "source_q": 33,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Find the odd number among the following: 50, 75, 100, 150.",
+          "numerical_lower_bound": "75",
+          "numerical_upper_bound": "75",
+          "solution_text": "$50, 100,$ and $150$ are even multiples of $50$, whereas $75$ is the only odd number."
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "topic": "Direction Test",
+      "questions": [
+        {
+          "source_q": 5,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Roshan walked 10 metres to the east and then turned north and walked 15 metres, then he turned west and walked 12 metres. He again turned south and covered 15 metres. How far (in metres) is he from the starting point?",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Net East-West displacement $= 10 - 12 = -2\\text{ m}$ ($2\\text{ m}$ West). Net North-South displacement $= 15 - 15 = 0\\text{ m}$. Distance $= 2\\text{ m}$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Rohan walks 20 m towards South. Then he turns left and walks 30 m. Then turning to his right he walks 20 m. Again turning to his right he walks 30 m. How far (in m) is he from the starting point?",
+          "numerical_lower_bound": "40",
+          "numerical_upper_bound": "40",
+          "solution_text": "South $20\\text{ m} \\to$ left (East) $30\\text{ m} \\to$ right (South) $20\\text{ m} \\to$ right (West) $30\\text{ m}$. East and West cancel ($30-30=0$); net South $= 20+20 = 40\\text{ m}$."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "One day, Ravi left home and cycled 10 km southwards, turned right and cycled 5 km; turned right again and cycled 10 km and now he turned left and cycled 10 km. How many kilometres will he have to cycle to reach his home straight?",
+          "numerical_lower_bound": "15",
+          "numerical_upper_bound": "15",
+          "solution_text": "South $10\\text{ km} \\to$ right (West) $5\\text{ km} \\to$ right (North) $10\\text{ km} \\to$ left (West) $10\\text{ km}$. Final position is $5+10 = 15\\text{ km}$ West of home, so straight distance $= 15\\text{ km}$."
+        },
+        {
+          "source_q": 13,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "A father is looking for his child. He went 80 metres in the east before turning to his right. He went 30 metres before turning to his right again to look for his child at his uncle's place 20 metres from this point. His child was not there. From there he went 110 metres to his north before meeting his child in a street. How far (in metres) did the father meet his child from the starting point?",
+          "numerical_lower_bound": "100",
+          "numerical_upper_bound": "100",
+          "solution_text": "Net East displacement $= 80 - 20 = 60\\text{ m}$; net North displacement $= 110 - 30 = 80\\text{ m}$. Straight-line distance $= \\sqrt{60^2 + 80^2} = \\sqrt{10000} = 100\\text{ m}$."
+        },
+        {
+          "source_q": 18,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Mona moves towards south-east a distance of 10 km, then she moves towards west and travels 20 km. From here, she moves towards north-west for a distance of 10 km and finally she moves a distance of 10 km towards east and stood at that point. How far (in km) is the starting point from where she stood?",
+          "numerical_lower_bound": "10",
+          "numerical_upper_bound": "10",
+          "solution_text": "The $10\\text{ km}$ south-east and $10\\text{ km}$ north-west movements are opposite and cancel out. Net displacement is $20 - 10 = 10\\text{ km}$ West, so distance $= 10\\text{ km}$."
+        },
+        {
+          "source_q": 23,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Two cars start from opposite points of a main road, 140 km apart. The first car runs for 20 km and takes a right turn and then runs for 5 km. It then turns left and runs for another 20 km and takes the direction back to reach the main road in shortest possible time. In the meantime, due to a minor breakdown, the other car has run only 35 km along the main road. What would be the distance (in km) between the two cars at this point?",
+          "numerical_lower_bound": "65",
+          "numerical_upper_bound": "65",
+          "solution_text": "Car 1 covers $20 + 20 = 40\\text{ km}$ along the main road before returning to it. Car 2 covers $35\\text{ km}$ from the opposite end. Distance between them $= 140 - (40 + 35) = 65\\text{ km}$."
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "topic": "Coding-Decoding",
+      "questions": [
+        {
+          "source_q": 3,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If GROWTH stands for 579312, then THROW stands for what code number?",
+          "numerical_lower_bound": "12793",
+          "numerical_upper_bound": "12793",
+          "solution_text": "Direct letter-digit mapping: $G=5, R=7, O=9, W=3, T=1, H=2$. Thus $THROW \\to 12793$."
+        },
+        {
+          "source_q": 5,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If RACE = 4793, FACT = 1795, and FORCE = 16493, what is REACT?",
+          "numerical_lower_bound": "43795",
+          "numerical_upper_bound": "43795",
+          "solution_text": "Direct letter-digit mapping: $R=4, E=3, A=7, C=9, T=5$. Thus $REACT = 43795$."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "If Z = 52 and ACT = 48, then BAT will be equal to what number?",
+          "numerical_lower_bound": "46",
+          "numerical_upper_bound": "46",
+          "solution_text": "Each letter is weighted twice its alphabetical rank: $Z = 2\\times 26 = 52$, $ACT = 2(1+3+20) = 48$, so $BAT = 2(2+1+20) = 46$."
+        },
+        {
+          "source_q": 8,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If PAINT is coded as 74128 and EXCEL is coded as 93596, then how is ACCEPT coded?",
+          "numerical_lower_bound": "455978",
+          "numerical_upper_bound": "455978",
+          "solution_text": "From given codes: $A=4, C=5, E=9, P=7, T=8$. Hence $ACCEPT \\to 455978$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If SLIGHT stands for 426875, then GIST stands for what code number?",
+          "numerical_lower_bound": "8645",
+          "numerical_upper_bound": "8645",
+          "solution_text": "Direct mapping: $S=4, L=2, I=6, G=8, H=7, T=5$. Thus $GIST \\to 8645$."
+        },
+        {
+          "source_q": 28,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a certain code language, '324' means 'light is bright', '629' means 'girl is beautiful' and '4758' means 'I prefer bright clothes'. Which digit means 'light' in that language?",
+          "numerical_lower_bound": "3",
+          "numerical_upper_bound": "3",
+          "solution_text": "Comparing '324' and '629', common digit $2$ means 'is'. Comparing '324' and '4758', common digit $4$ means 'bright'. Therefore $3$ means 'light'."
+        },
+        {
+          "source_q": 32,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a certain code language, '479' means 'fruit is sweet', '248' means 'very sweet voice' and '637' means 'eat fruit daily'. Which digit stands for 'is' in that code?",
+          "numerical_lower_bound": "9",
+          "numerical_upper_bound": "9",
+          "solution_text": "From '479' and '248', $4$ stands for 'sweet'. From '479' and '637', $7$ stands for 'fruit'. Hence $9$ stands for 'is'."
+        },
+        {
+          "source_q": 40,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for ARREST.",
+          "numerical_lower_bound": "744193",
+          "numerical_upper_bound": "744193",
+          "solution_text": "Direct mapping: $A=7, R=4, E=1, S=9, T=3$. Hence $ARREST \\to 744193$."
+        },
+        {
+          "source_q": 43,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for TENANT.",
+          "numerical_lower_bound": "312723",
+          "numerical_upper_bound": "312723",
+          "solution_text": "Direct mapping: $T=3, E=1, N=2, A=7$. Hence $TENANT \\to 312723$."
+        },
+        {
+          "source_q": 44,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If in a certain code language ENTRY is coded as 12345 and STEADY is coded as 931785, then find the code for SEDATE.",
+          "numerical_lower_bound": "918731",
+          "numerical_upper_bound": "918731",
+          "solution_text": "Direct mapping: $S=9, E=1, D=8, A=7, T=3$. Hence $SEDATE \\to 918731$."
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "topic": "Blood Relation",
+      "questions": [
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "All the six members of a family A, B, C, D, E and F are travelling together. B is the son of C but C is not the mother of B. A and C are a married couple. E is the brother of C, D is the daughter of A, and F is the brother of B. How many male members are there in the family?",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "$B$ (son) is male; $C$ (father of $B$) is male; $A$ (wife of $C$, mother) is female; $E$ (brother of $C$) is male; $D$ (daughter) is female; $F$ (brother of $B$) is male. Total male members $= 4$ ($B, C, E, F$)."
+        },
+        {
+          "source_q": 15,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "All the six members of a family A, B, C, D, E and F are travelling together. B is the son of C but C is not the mother of B. A and C are a married couple. E is the brother of C, D is the daughter of A, and F is the brother of B. How many children does A have?",
+          "numerical_lower_bound": "3",
+          "numerical_upper_bound": "3",
+          "solution_text": "Since $A$ and $C$ are the married parents, their children are $B$ (son), $D$ (daughter), and $F$ (son, brother of $B$). Thus $A$ has $3$ children."
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "topic": "Mathematical Operations",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If $-$ means $\\times$, $\\times$ means $+$, $+$ means $\\div$ and $\\div$ means $-$, then find the value of $40 \\times 12 + 3 - 6 \\div 60$.",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "Substituting symbols: $40 + 12 \\div 3 \\times 6 - 60 = 40 + 4\\times 6 - 60 = 40 + 24 - 60 = 4$."
+        },
+        {
+          "source_q": 2,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If $\\times$ means $\\div$, $-$ means $\\times$, $\\div$ means $+$ and $+$ means $-$, then find the value of $(3 - 15 \\div 19) \\times 8 + 6$.",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Substituting symbols: $(3 \\times 15 + 19) \\div 8 - 6 = (45 + 19) \\div 8 - 6 = 64 \\div 8 - 6 = 8 - 6 = 2$."
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "If L denotes $\\times$, M denotes $\\div$, P denotes $+$ and Q denotes $-$, then find the value of $\\text{16 P 24 M 8 Q 6 M 2 L 3}$.",
+          "numerical_lower_bound": "10",
+          "numerical_upper_bound": "10",
+          "solution_text": "Substituting symbols: $16 + 24 \\div 8 - 6 \\div 2 \\times 3 = 16 + 3 - 3\\times 3 = 19 - 9 = 10$."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If A means $-$, B means $\\div$, C means $+$ and D means $\\times$, then find the value of $\\text{15 B 3 C 24 A 12 D 2}$.",
+          "numerical_lower_bound": "5",
+          "numerical_upper_bound": "5",
+          "solution_text": "Substituting symbols: $15 \\div 3 + 24 - 12 \\times 2 = 5 + 24 - 24 = 5$."
+        },
+        {
+          "source_q": 7,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If x stands for 'add', y stands for 'subtract', z stands for 'divide' and p stands for 'multiply', then what is the value of $(7\\text{ p }3)\\text{ y }6\\text{ x }5$?",
+          "numerical_lower_bound": "20",
+          "numerical_upper_bound": "20",
+          "solution_text": "Substituting operations: $(7 \\times 3) - 6 + 5 = 21 - 6 + 5 = 20$."
+        },
+        {
+          "source_q": 8,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "If a means 'plus', b means 'minus', c means 'multiplied by' and d means 'divided by', then find the value of $\\text{18 c 14 a 6 b 16 d 4}$.",
+          "numerical_lower_bound": "254",
+          "numerical_upper_bound": "254",
+          "solution_text": "Substituting operations: $18 \\times 14 + 6 - 16 \\div 4 = 252 + 6 - 4 = 254$."
+        },
+        {
+          "source_q": 9,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If $+$ means $-$, $-$ means $\\times$, $\\times$ means $\\div$ and $\\div$ means $+$, then find the value of $15 \\times 3 \\div 15 + 5 - 2$.",
+          "numerical_lower_bound": "10",
+          "numerical_upper_bound": "10",
+          "solution_text": "Substituting symbols: $15 \\div 3 + 15 - 5 \\times 2 = 5 + 15 - 10 = 10$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If A stands for $+$, B stands for $-$, and C stands for $\\times$, then what is the value of $(10\\text{ C }4)\\text{ A }(4\\text{ C }4)\\text{ B }6$?",
+          "numerical_lower_bound": "50",
+          "numerical_upper_bound": "50",
+          "solution_text": "Substituting operations: $(10 \\times 4) + (4 \\times 4) - 6 = 40 + 16 - 6 = 50$."
+        },
+        {
+          "source_q": 13,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "If L stands for $+$, M stands for $-$, N stands for $\\times$, and P stands for $\\div$, then find the value of $\\text{14 N 10 L 42 P 2 M 8}$.",
+          "numerical_lower_bound": "153",
+          "numerical_upper_bound": "153",
+          "solution_text": "Substituting operations: $14 \\times 10 + 42 \\div 2 - 8 = 140 + 21 - 8 = 153$."
+        },
+        {
+          "source_q": 14,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "If x stands for 'add', y stands for 'subtract', z stands for 'divide' and p stands for 'multiply', then find the value of $(7\\text{ p }3)\\text{ y }6\\text{ x }15\\text{ z }5$.",
+          "numerical_lower_bound": "18",
+          "numerical_upper_bound": "18",
+          "solution_text": "Substituting operations: $(7 \\times 3) - 6 + 15 \\div 5 = 21 - 6 + 3 = 18$."
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "topic": "Ranking Test",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Kapil ranked thirteenth from the top and twenty-sixth from the bottom among those who have passed in the annual examination in a class. If six students have failed in the annual examination, how many students appeared?",
+          "numerical_lower_bound": "44",
+          "numerical_upper_bound": "44",
+          "solution_text": "Number of passed students $= 13 + 26 - 1 = 38$. Adding $6$ failed students gives total appeared $= 38 + 6 = 44$."
+        },
+        {
+          "source_q": 3,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Meena is eleventh from either end of a row of girls. How many girls are there in that row?",
+          "numerical_lower_bound": "21",
+          "numerical_upper_bound": "21",
+          "solution_text": "Total girls in the row $= 11 + 11 - 1 = 21$."
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "In a class, Ajay is 15th in rank from the top and 21st from the bottom. How many students are there in the class?",
+          "numerical_lower_bound": "35",
+          "numerical_upper_bound": "35",
+          "solution_text": "Total students $= 15 + 21 - 1 = 35$."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Atul finds that he is twelfth from the right in a line of boys and fourth from the left. How many boys should be added to the line such that there are 28 boys in the line?",
+          "numerical_lower_bound": "13",
+          "numerical_upper_bound": "13",
+          "solution_text": "Current number of boys $= 12 + 4 - 1 = 15$. Boys to be added $= 28 - 15 = 13$."
+        },
+        {
+          "source_q": 8,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a queue of children, Kashish is fifth from the left and Mona is sixth from the right. When they interchange their places among themselves, Kashish becomes thirteenth from the left. What will be Mona's position from the right?",
+          "numerical_lower_bound": "14",
+          "numerical_upper_bound": "14",
+          "solution_text": "Total children $= 13 + 6 - 1 = 18$. After interchange, Mona occupies Kashish's original 5th position from the left, so her position from the right $= 18 - 5 + 1 = 14$."
+        },
+        {
+          "source_q": 9,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a row of girls, Shilpa is eighth from the left and Reena is seventeenth from the right. If they interchange their positions, Shilpa becomes fourteenth from the left. How many girls are there in the row?",
+          "numerical_lower_bound": "30",
+          "numerical_upper_bound": "30",
+          "solution_text": "Shilpa's new position (14th from left) was Reena's old position (17th from right), so total girls $= 14 + 17 - 1 = 30$."
+        },
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a row of 21 boys, when Sohan was shifted by four places towards the right, he became 12th from the left end. What was his earlier position from the right end of the row?",
+          "numerical_lower_bound": "14",
+          "numerical_upper_bound": "14",
+          "solution_text": "Earlier rank from left $= 12 - 4 = 8$. Earlier rank from right $= 21 - 8 + 1 = 14$."
+        },
+        {
+          "source_q": 11,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Ram is 10 ranks ahead of Shyam in a class of 50. If Shyam's rank is 15th from the last, what is Ram's rank from the start?",
+          "numerical_lower_bound": "26",
+          "numerical_upper_bound": "26",
+          "solution_text": "Shyam's rank from start $= 50 - 15 + 1 = 36$. Since Ram is $10$ ranks ahead, Ram's rank $= 36 - 10 = 26$."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "In a class of 72, where boys are twice that of girls, Nidhi ranked 14th from the left. If there are 7 boys ahead of Nidhi, how many girls are after her in rank?",
+          "numerical_lower_bound": "17",
+          "numerical_upper_bound": "17",
+          "solution_text": "Total girls $= 72/3 = 24$ (boys $= 48$). Among the $13$ students ahead of Nidhi, $7$ are boys so $6$ are girls. Including Nidhi, $7$ girls are up to rank 14, leaving $24 - 7 = 17$ girls after her."
+        },
+        {
+          "source_q": 15,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "In a row of girls, Sita is 57th from left and Radha is 46th from right. If there are only 10 girls between Sita and Radha, what is the minimum strength of the row?",
+          "numerical_lower_bound": "91",
+          "numerical_upper_bound": "91",
+          "solution_text": "For minimum strength, Sita and Radha overlap: $\\text{minimum} = 57 + 46 - 10 - 2 = 91$."
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "topic": "Number and Alphabet Test",
+      "questions": [
+        {
+          "source_q": 1,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many 8's are there in the following sequence which are preceded by 5 but not immediately followed by 3?\n5 8 3 7 5 8 6 3 8 5 4 5 8 4 7 6 5 5 8 3 5 8 7 5 8 2 8 5",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "Checking occurrences of `5 8 X` with `X != 3`: `5 8 6`, `5 8 4`, `5 8 7`, and `5 8 2`. Total $= 4$."
+        },
+        {
+          "source_q": 2,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "How many 6's are there in the following sequence which are followed by 3 and preceded by 8?\n7 4 8 6 3 2 7 1 8 6 8 9 8 1 3 6 8 9 7 8 6 3 1 3 6 8 4 3 2 3 5",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Occurrences of the pattern `8 6 3`: once near the start (`...8 6 3 2...`) and once later (`...7 8 6 3 1...`). Total $= 2$."
+        },
+        {
+          "source_q": 3,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many 6's are there in the following sequence which are immediately preceded by 8 but not immediately followed by 4?\n4 7 5 6 3 7 8 6 9 1 6 8 4 7 3 4 8 6 3 9 6 7 8 6 4 7 3 5 8 6 1",
+          "numerical_lower_bound": "3",
+          "numerical_upper_bound": "3",
+          "solution_text": "Occurrences of `8 6` not followed by `4`: `8 6 9`, `8 6 3`, and `8 6 1`. Total $= 3$."
+        },
+        {
+          "source_q": 4,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "How many 7's are preceded by 9 and followed by 6 in the following sequence?\n7 8 9 7 6 5 3 4 2 8 9 7 2 4 5 9 2 9 7 6 4 7",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Occurrences of `9 7 6`: once at `...8 9 7 6 5...` and once at `...2 9 7 6 4...`. Total $= 2$."
+        },
+        {
+          "source_q": 5,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many even numbers are there in the following sequence of numbers which are immediately followed by an odd number as well as immediately preceded by an even number?\n8 6 7 6 8 9 3 2 7 5 3 4 2 2 3 5 5 2 2 8 1 1 9",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "Checking `Even - Even - Odd` triplets: `(8,6,7)`, `(6,8,9)`, `(2,2,3)`, and `(2,8,1)`. Total $= 4$."
+        },
+        {
+          "source_q": 6,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many 5's are there in the following sequence which are preceded by 8 and succeeded by 0?\n1 8 5 0 2 3 4 8 5 0 0 8 5 1 0 5 8 8 5 0 5 8 1 2 7 8 5 0 9 8 9 7 8 5 0 5 8 0 5 8 7 1",
+          "numerical_lower_bound": "5",
+          "numerical_upper_bound": "5",
+          "solution_text": "Counting `8 5 0` substrings in the sequence gives $5$ occurrences."
+        },
+        {
+          "source_q": 7,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many 3's are there in the sequence below which are followed by 55 and not preceded by 00?\n0 0 3 5 5 0 5 0 3 7 0 0 3 5 5 0 0 5 3 3 0 7 0 0 3 5 5 0 0 5 3 3 2 1 7 3 5 5 1 8 9 3 5 5 2 1",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Checking all `3 5 5` substrings: the first three are preceded by `0 0`, while the last two (`7 3 5 5` and `9 3 5 5`) are not. Total $= 2$."
+        },
+        {
+          "source_q": 8,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "How many 2's are there in the given sequence which are preceded by 101?\n8 5 1 0 1 2 2 1 1 1 0 1 2 2 1 1 0 1 2 8 5 7 9 1 0 1 2 6 2 1 8 1 1 0 1 2 2 1 3 4 5 1 0 1 2 5 2 1 8 1 0 1 2 1",
+          "numerical_lower_bound": "7",
+          "numerical_upper_bound": "7",
+          "solution_text": "Counting every occurrence of `1 0 1 2` in the sequence gives $7$ occurrences."
+        },
+        {
+          "source_q": 9,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "How many 8's in the given sequence are preceded and succeeded by a prime number?\n1 8 1 1 8 2 3 8 4 2 8 3 3 5 8 6 5 8 7 7 8 9 1 2 1 1 0 3 4 5 2 8 3 6 3 9 7 8 3 7 8 5 8 7 7",
+          "numerical_lower_bound": "6",
+          "numerical_upper_bound": "6",
+          "solution_text": "Primes are $2, 3, 5, 7$. Checking `Prime - 8 - Prime`: `(2,8,3)`, `(3,8,7)`, `(2,8,3)`, `(7,8,3)`, `(7,8,5)`, `(5,8,7)` — Wait let's inspect indices: `(2,8,3)` at `...4 2 8 3...`, `(5,8,7)` at `...5 8 7...`, `(2,8,3)` at `...5 2 8 3...`, `(7,8,3)`, `(7,8,5)`, `(5,8,7)` = $6$ occurrences."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "In the given series, how many 7's are there which are not immediately preceded by 5 but are immediately followed by either 2 or 3?\n5 7 2 6 5 7 3 8 3 7 3 2 5 7 2 7 3 4 8 2 6 7 8",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Checking `X 7 (2|3)` with `X != 5`: `3 7 3` and `2 7 3`. Total $= 2$."
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "topic": "Analytical Reasoning",
+      "questions": [
+        {
+          "source_q": 2,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Aruna cuts a cake into halves and cuts one half into smaller pieces of equal size. Each of the small pieces is twenty grams in weight. If she has seven pieces of the cake in all with her, how heavy (in grams) was the original cake?",
+          "numerical_lower_bound": "240",
+          "numerical_upper_bound": "240",
+          "solution_text": "Out of $7$ pieces, $1$ is an uncut half and $6$ are small equal pieces of $20\\text{ g}$ each. Half cake $= 6\\times 20 = 120\\text{ g}$, so whole cake $= 240\\text{ g}$."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "A certain number of horses and an equal number of men are going somewhere. Half of the owners are on their horses' backs while the remaining ones are walking along leading their horses. If the number of legs walking on the ground is 70, how many horses are there?",
+          "numerical_lower_bound": "14",
+          "numerical_upper_bound": "14",
+          "solution_text": "Let the number of horses (and men) be $h$. All $h$ horses walk ($4h$ legs) and $h/2$ men walk ($2\\cdot \\frac{h}{2} = h$ legs). Thus $4h + h = 5h = 70 \\implies h = 14$."
+        },
+        {
+          "source_q": 13,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Reena is twice as old as Sunita. Three years ago, she was three times as old as Sunita. How old (in years) is Reena now?",
+          "numerical_lower_bound": "12",
+          "numerical_upper_bound": "12",
+          "solution_text": "Let Sunita's age be $S$, so Reena is $2S$. Then $2S - 3 = 3(S - 3) \\implies 2S - 3 = 3S - 9 \\implies S = 6$, and Reena is $2\\times 6 = 12$ years."
+        },
+        {
+          "source_q": 25,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "Kavish knows four different routes from Saket to Chanakyapuri. From Chanakyapuri to Barakhamba road he knows three different routes and from Barakhamba road to Hudson lane he knows two different routes. What is the total number of routes that Kavish knows from Saket to Hudson lane?",
+          "numerical_lower_bound": "24",
+          "numerical_upper_bound": "24",
+          "solution_text": "By the multiplication principle, total routes $= 4 \\times 3 \\times 2 = 24$."
+        },
+        {
+          "source_q": 44,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "Six friends are sitting around a circular table at equal distance from each other. Sita is sitting two places right of Gita who is exactly opposite to Nita. Nita is on the immediate left of Lata, who is exactly opposite to Rita. Mita is also sitting at the table. What is the angle (in degrees) subtended by Mita and Nita at the centre of the table?",
+          "numerical_lower_bound": "120",
+          "numerical_upper_bound": "120",
+          "solution_text": "In circular order ($60^\\circ$ per step, right = CCW): Gita $= 0$, Nita $= 3$, Sita $= 2$. Nita ($3$) is immediate left of Lata $\\implies$ Lata $= 4$, Rita $= 1$, leaving Mita $= 5$. Angle between Mita ($5$) and Nita ($3$) $= 2\\times 60^\\circ = 120^\\circ$."
+        },
+        {
+          "source_q": 74,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Six friends A, B, C, D, E and F are sitting around a circular table such that C and D are sitting opposite to each other while E is sitting adjacent to D and F. A is sitting second to the right of C. How many persons are sitting between A and F?",
+          "numerical_lower_bound": "2",
+          "numerical_upper_bound": "2",
+          "solution_text": "Order around the 6-seat circle (right = CCW): $C(0), B(1), A(2), D(3), E(4), F(5)$. $A$ and $F$ sit directly opposite each other, so there are $2$ persons between them along either arc."
+        },
+        {
+          "source_q": 75,
+          "question_type": "NUMERICAL",
+          "difficulty": "HARD",
+          "question_text": "Six friends A, B, C, D, E and F are sitting around a circular table such that C and D are sitting opposite to each other while E is sitting adjacent to D and F. A is sitting second to the right of C. If a seventh person comes and sits in between C and F, then how many persons are sitting between B and D when counted in the clockwise direction?",
+          "numerical_lower_bound": "4",
+          "numerical_upper_bound": "4",
+          "solution_text": "With the 7th person $G$ placed between $C$ and $F$, the counterclockwise order is $C - B - A - D - E - F - G$. Counting clockwise from $B$ to $D$ passes through $C, G, F, E$, which is $4$ persons."
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "topic": "Calendar, Clock and Time",
+      "questions": [
+        {
+          "source_q": 10,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "A clock shows the time as 3:30 pm. If the minute hand gains 2 minutes every hour, how many minutes will the clock gain by 4:00 am?",
+          "numerical_lower_bound": "25",
+          "numerical_upper_bound": "25",
+          "solution_text": "From 3:30 pm to 4:00 am is $12.5$ hours. Total gain $= 12.5 \\times 2 = 25$ minutes."
+        },
+        {
+          "source_q": 12,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "At what angle (in degrees) are the hands of a clock inclined at 15 minutes past 5?",
+          "numerical_lower_bound": "67.5",
+          "numerical_upper_bound": "67.5",
+          "solution_text": "Angle $\\theta = |30H - 5.5M| = |30(5) - 5.5(15)| = |150 - 82.5| = 67.5^\\circ$."
+        },
+        {
+          "source_q": 14,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "Which year next to 2017 has the same calendar as that of the year 2017?",
+          "numerical_lower_bound": "2023",
+          "numerical_upper_bound": "2023",
+          "solution_text": "Odd days from 2017: $2017(+1), 2018(+1), 2019(+1), 2020(+2), 2021(+1), 2022(+1)$, summing to $7 \\equiv 0 \\pmod 7$. Hence $2023$ repeats 2017."
+        },
+        {
+          "source_q": 18,
+          "question_type": "NUMERICAL",
+          "difficulty": "MEDIUM",
+          "question_text": "At what angle (in degrees) are the hands of a clock inclined at 15 minutes past 6?",
+          "numerical_lower_bound": "97.5",
+          "numerical_upper_bound": "97.5",
+          "solution_text": "Angle $\\theta = |30H - 5.5M| = |30(6) - 5.5(15)| = |180 - 82.5| = 97.5^\\circ$."
+        },
+        {
+          "source_q": 20,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "How many times do the hands of a clock point towards each other (coincide) in a day?",
+          "numerical_lower_bound": "22",
+          "numerical_upper_bound": "22",
+          "solution_text": "The hands coincide $11$ times in every $12$ hours, so $22$ times in a full $24$-hour day."
+        },
+        {
+          "source_q": 21,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "The calendar for the year 2004 will be the same for which next year?",
+          "numerical_lower_bound": "2032",
+          "numerical_upper_bound": "2032",
+          "solution_text": "A leap year calendar repeats after $28$ years when no non-leap century year intervenes: $2004 + 28 = 2032$."
+        },
+        {
+          "source_q": 23,
+          "question_type": "NUMERICAL",
+          "difficulty": "EASY",
+          "question_text": "After how many years does the calendar of a leap year within a century repeat?",
+          "numerical_lower_bound": "28",
+          "numerical_upper_bound": "28",
+          "solution_text": "Within a century (all years divisible by $4$ are leap years), a leap year's odd-day cycle repeats every $28$ years."
+        }
+      ]
+    }
+  ]
+}

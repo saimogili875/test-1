@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "diagram_id": "PROTO-AOD-05",
+  "diagram_metadata": {
+    "chapter": "Application of Derivative",
+    "topic": "Increasing and Decreasing Intervals",
+    "description": "Curve f(x) = x^3 - 6x^2 + 9x + 1 with increasing and decreasing intervals highlighted"
+  },
+  "canvas": {
+    "width": 640,
+    "height": 460,
+    "aspect_ratio": "32:23",
+    "padding": 44
+  },
+  "coordinate_system": {
+    "type": "cartesian",
+    "origin": [0, 0],
+    "x_min": -0.5,
+    "x_max": 4.5,
+    "y_min": -1,
+    "y_max": 7,
+    "equal_axis_scale": false,
+    "show_x_axis": true,
+    "show_y_axis": true,
+    "show_grid": true,
+    "grid_step": 1
+  },
+  "objects": [
+    {
+      "id": "cubic",
+      "type": "function_graph",
+      "function": "x^3 - 6*x^2 + 9*x + 1",
+      "domain": [-0.2, 4.2],
+      "style": { "stroke": "#475569", "stroke_width": 1.8 },
+      "label": "f(x)"
+    },
+    {
+      "id": "inc_left",
+      "type": "interval_highlight",
+      "geometry": {
+        "function_id": "cubic",
+        "from_x": -0.2,
+        "to_x": 1,
+        "behavior": "increasing"
+      },
+      "label": "Increasing"
+    },
+    {
+      "id": "dec_mid",
+      "type": "interval_highlight",
+      "geometry": {
+        "function_id": "cubic",
+        "from_x": 1,
+        "to_x": 3,
+        "behavior": "decreasing"
+      },
+      "label": "Decreasing"
+    },
+    {
+      "id": "inc_right",
+      "type": "interval_highlight",
+      "geometry": {
+        "function_id": "cubic",
+        "from_x": 3,
+        "to_x": 4.2,
+        "behavior": "increasing"
+      },
+      "label": "Increasing"
+    },
+    {
+      "id": "crit_1",
+      "type": "critical_point",
+      "geometry": { "function_id": "cubic", "at_x": 1, "kind": "local_max" },
+      "label": "x = 1",
+      "label_position": "top"
+    },
+    {
+      "id": "crit_3",
+      "type": "critical_point",
+      "geometry": { "function_id": "cubic", "at_x": 3, "kind": "local_min" },
+      "label": "x = 3",
+      "label_position": "bottom"
+    }
+  ],
+  "constraints": [],
+  "rendering": {
+    "format": "svg",
+    "responsive": true,
+    "preserve_aspect_ratio": true,
+    "theme": "dark"
+  }
+}

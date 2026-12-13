@@ -1,0 +1,222 @@
+{
+  "total": 267,
+  "chapters": [
+    {
+      "id": "97b2df7f-3d0e-4769-9006-8cdea3588d7d",
+      "name": "Number Series",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "d8daf812-fbfd-4b92-a8a9-ce2a7102e89d",
+      "name": "Alphabetical and Alphanumeric Series",
+      "count": 0,
+      "single": 0,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "7672ec8a-54e3-4321-8b09-0d851ca4a9c9",
+      "name": "Analogy",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "48dde3a9-190a-4069-bc55-ddd63dd47eeb",
+      "name": "Classification",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "fca51f67-db7a-493d-96d8-14a35098772e",
+      "name": "Direction Test",
+      "count": 6,
+      "single": 0,
+      "numerical": 6,
+      "dups": []
+    },
+    {
+      "id": "2ca3afda-2298-410a-bc9c-5368f0e964e2",
+      "name": "Coding-Decoding",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "d7d22f61-3954-41be-a384-b8c504670871",
+      "name": "Blood Relation",
+      "count": 2,
+      "single": 0,
+      "numerical": 2,
+      "dups": []
+    },
+    {
+      "id": "e2b88ad7-08ca-4545-a6cf-8b8d656685de",
+      "name": "Venn Diagram",
+      "count": 20,
+      "single": 10,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "b37a7d8f-14a9-42b1-afe0-d7bebb3a25be",
+      "name": "Syllogism",
+      "count": 0,
+      "single": 0,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "979a710d-4ef3-4dd1-ac8c-eb4d2141d483",
+      "name": "Mathematical Operations",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "5edf4184-2a7b-45e8-a692-b5f57a089602",
+      "name": "Ranking Test",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "2168e4c4-49bd-4180-bb6d-8fc4f2d6927f",
+      "name": "Number and Alphabet Test",
+      "count": 10,
+      "single": 0,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "da5890bc-3dd0-4179-9420-2c2941b87ff3",
+      "name": "Analytical Reasoning",
+      "count": 7,
+      "single": 0,
+      "numerical": 7,
+      "dups": []
+    },
+    {
+      "id": "c2d3eb7e-fc6b-4ca3-b8f3-435f0f8f1598",
+      "name": "Calendar, Clock and Time",
+      "count": 7,
+      "single": 0,
+      "numerical": 7,
+      "dups": []
+    },
+    {
+      "id": "ab99a972-96e5-41b8-b951-3857e9b1084f",
+      "name": "Verbal Reasoning Miscelleneous",
+      "count": 20,
+      "single": 10,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "be79890c-9dd1-4f4d-9d6d-41542ec05f59",
+      "name": "Non-Verbal Series",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "7729eb00-6a85-4908-8661-133ceec81c45",
+      "name": "Non-Verbal Analogy",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "b2f12891-c282-4f35-a689-851325181c4a",
+      "name": "Non-Verbal Classification",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "4f8dae13-baa2-4398-b5e5-b16598c274f3",
+      "name": "Diagrammatic Puzzles",
+      "count": 15,
+      "single": 8,
+      "numerical": 7,
+      "dups": []
+    },
+    {
+      "id": "0cb6cbde-0a17-4ffe-8005-9348a65570d7",
+      "name": "Cubes and Dice",
+      "count": 20,
+      "single": 10,
+      "numerical": 10,
+      "dups": []
+    },
+    {
+      "id": "c100f63c-8ee4-4a66-80e6-5719a3146b28",
+      "name": "Water Images",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "6c3c17da-5420-4719-9a6a-5a2515967761",
+      "name": "Mirror Images",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "c51a3a6a-d5c3-4a5b-9114-c2b7caaf3513",
+      "name": "Incomplete Figures",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "a50fb4ce-9063-42b9-9cbd-97e8c12db8c3",
+      "name": "Embedded Figures",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "efd4581a-cef1-4278-8b91-62ab49da49fd",
+      "name": "Transparent Paper Folding",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "59d350d0-7c37-4645-8315-6bb81c97ab1f",
+      "name": "Paper Folding and Cutting",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    },
+    {
+      "id": "d07b16ea-8bc5-46a7-a494-8e0bf9e81cf5",
+      "name": "Non Verbal Reasoning Miscelleneous",
+      "count": 10,
+      "single": 10,
+      "numerical": 0,
+      "dups": []
+    }
+  ],
+  "duplicates": []
+}
