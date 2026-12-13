@@ -284,7 +284,7 @@
           "question_text": "Find the odd number among the following: 50, 75, 100, 150.",
           "numerical_lower_bound": "75",
           "numerical_upper_bound": "75",
-          "solution_text": "$50, 100,$ and $150$ are even multiples of $50$, whereas $75$ is the only odd number."
+          "solution_text": "$50, 100,$ and $150$ are multiples of $50$ (and even numbers), whereas $75$ is neither."
         }
       ]
     },
@@ -743,7 +743,7 @@
           "question_text": "How many 8's in the given sequence are preceded and succeeded by a prime number?\n1 8 1 1 8 2 3 8 4 2 8 3 3 5 8 6 5 8 7 7 8 9 1 2 1 1 0 3 4 5 2 8 3 6 3 9 7 8 3 7 8 5 8 7 7",
           "numerical_lower_bound": "6",
           "numerical_upper_bound": "6",
-          "solution_text": "Primes are $2, 3, 5, 7$. Checking `Prime - 8 - Prime`: `(2,8,3)`, `(3,8,7)`, `(2,8,3)`, `(7,8,3)`, `(7,8,5)`, `(5,8,7)` — Wait let's inspect indices: `(2,8,3)` at `...4 2 8 3...`, `(5,8,7)` at `...5 8 7...`, `(2,8,3)` at `...5 2 8 3...`, `(7,8,3)`, `(7,8,5)`, `(5,8,7)` = $6$ occurrences."
+          "solution_text": "Primes are $2, 3, 5, 7$. Finding all `Prime - 8 - Prime` triplets in the sequence: `(2,8,3)`, `(5,8,7)`, `(2,8,3)`, `(7,8,3)`, `(7,8,5)`, and `(5,8,7)`, giving $6$ occurrences."
         },
         {
           "source_q": 12,

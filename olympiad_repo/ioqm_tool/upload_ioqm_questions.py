@@ -267,7 +267,7 @@ def upload_one_question_via_ui(
             part_labels.nth(idx).fill(str(lbl))
             part_vals.nth(idx).fill(str(val))
     elif qtype == "symbolic_numerical":
-        sym_input = form_modal.locator('input[placeholder*="\\\\frac"]')
+        sym_input = form_modal.locator('input[placeholder*="frac"]')
         sym_input.fill(str(q["symbolic_answer"]))
 
     sol_textarea = form_modal.locator('textarea[placeholder*="Detailed derivation"]')
@@ -290,6 +290,8 @@ def main() -> None:
     parser.add_argument("--profile-dir", default=str(IOQM_BROWSER_PROFILE))
     parser.add_argument("--mode", choices=["probe", "dry-run", "one", "chapter", "all"], default="dry-run")
     parser.add_argument("--chapter", type=int, default=0, help="Chapter order 1..11 for --mode chapter")
+    parser.add_argument("--max-chapter", type=int, default=0, help="Upload ready questions up to this chapter_order (inclusive)")
+    parser.add_argument("--limit", type=int, default=0, help="Max number of ready questions to upload in this run (0 = all)")
     parser.add_argument("--ensure-chapters", action="store_true", help="Create missing sections 9-11 under Class 10 Olympiad")
     args = parser.parse_args()
 
@@ -320,6 +322,10 @@ def main() -> None:
         candidates = [q for q in all_questions if q["id"] in ready_ids]
         if args.chapter:
             candidates = [q for q in candidates if int(q["chapter_order"]) == args.chapter]
+        if args.max_chapter:
+            candidates = [q for q in candidates if int(q["chapter_order"]) <= args.max_chapter]
+        if args.limit > 0:
+            candidates = candidates[: args.limit]
 
         if args.mode == "dry-run":
             logger.info(

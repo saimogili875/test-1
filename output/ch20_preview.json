@@ -300,7 +300,7 @@
       ],
       "correct": "B",
       "book_answer": "(2)",
-      "solution_text": "In net (X), @ and chi are alternate faces, so they lie on opposite faces and cannot be adjacent. Figure (2) shows both @ and chi together, so it cannot be formed.",
+      "solution_text": "In net (X), @ and $\\chi$ are alternate faces, so they lie on opposite faces and cannot be adjacent. Figure (2) shows both @ and $\\chi$ together, so it cannot be formed.",
       "flags": []
     },
     {
@@ -379,7 +379,7 @@
       "source_q": 12,
       "question_type": "NUMERICAL",
       "difficulty": "EASY",
-      "question_text": "Study the given four different positions of a dice. Find the difference between the maximum and the minimum sum of the numbers on the opposite faces of the given dices.",
+      "question_text": "Study the given four different positions of a dice. Find the difference between the maximum and the minimum sum of the numbers on the opposite faces of the given dice.",
       "question_image": "output/ch20_figures/Ch20_Q09_13_fig.png",
       "numerical_lower_bound": 4,
       "numerical_upper_bound": 4,
